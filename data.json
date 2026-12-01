@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-11-30",
-    "version": 1796014290,
+    "updated": "2026-12-01",
+    "version": 1796129000,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -21,6 +21,611 @@
     ]
   },
   "items": [
+    {
+      "id": "n1",
+      "type": "newproduct",
+      "section": "newproduct",
+      "date": "2026-08-06",
+      "title": "思念食品「微波即食小馄饨」系列",
+      "source": "天猫新品",
+      "sourceUrl": "https://xin.tmall.com/",
+      "image": "🥟",
+      "category": "冷冻食品",
+      "desc": "专利蒸汽自循环包装技术，微波加热90秒即食，无需加水，皮不干馅鲜嫩。定价19.9元/盒。",
+      "tags": [
+        "思念",
+        "微波即食",
+        "馄饨"
+      ],
+      "innovation": {
+        "type": "工艺创新",
+        "detail": "蒸汽自循环包装技术，解决微波面点干硬痛点"
+      }
+    },
+    {
+      "id": "p4",
+      "type": "packaging",
+      "section": "packaging",
+      "date": "2026-08-06",
+      "title": "透明防雾冷冻盖膜",
+      "source": "Dieline",
+      "sourceUrl": "https://www.dieline.com/",
+      "image": "🔍",
+      "category": "",
+      "desc": "PETG防雾改性膜，-25℃冷冻展示柜中保持透明无白雾。获2026 WorldStar包装大奖。",
+      "tags": [
+        "防雾",
+        "PETG",
+        "展示效果"
+      ],
+      "material": {
+        "name": "PETG防雾改性膜",
+        "feature": "-25℃保持透明，无白雾凝结",
+        "process": "共挤流延+防雾涂覆",
+        "supplier": "Sealed Air(意)/国内：浙江众成"
+      }
+    },
+    {
+      "id": "f1",
+      "type": "formulation",
+      "section": "formulation",
+      "date": "2026-08-06",
+      "title": "海藻糖在冷冻面点中的抗冻保护应用",
+      "source": "中国食品学报",
+      "sourceUrl": "https://kns.cnki.net/",
+      "image": "🧪",
+      "category": "速冻面点",
+      "desc": "添加2%-4%海藻糖可显著降低冷冻面筋蛋白冰晶损伤，冻融5次后硬度仅增12%(对照47%)。",
+      "tags": [
+        "海藻糖",
+        "抗冻",
+        "面点"
+      ],
+      "formula": {
+        "ingredient": "海藻糖",
+        "effect": "降低冰晶对面筋蛋白的损伤",
+        "applicable": "速冻面点全品类",
+        "mechanism": "海藻糖分子在冰晶表面形成玻璃态保护膜，抑制重结晶",
+        "supplier": "日本林原/国内：保龄宝生物"
+      }
+    },
+    {
+      "id": "p1",
+      "type": "packaging",
+      "section": "packaging",
+      "date": "2026-08-05",
+      "title": "可微波自排气包装袋",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://www.packagingoftheworld.com/",
+      "image": "📦",
+      "category": "",
+      "desc": "PP/PE复合材料内置单向排气阀，微波加热时自动释放蒸汽。日本Toppan印刷技术。",
+      "tags": [
+        "可微波",
+        "自排气",
+        "PP/PE"
+      ],
+      "material": {
+        "name": "PP/PE复合材料",
+        "feature": "单向排气阀，微波自排气",
+        "process": "凹版印刷+覆膜",
+        "supplier": "日本Toppan/国内：紫江企业"
+      }
+    },
+    {
+      "id": "f2",
+      "type": "formulation",
+      "section": "formulation",
+      "date": "2026-08-04",
+      "title": "微胶囊包埋花椒油在预制菜中的释放控制",
+      "source": "食品科学",
+      "sourceUrl": "https://kns.cnki.net/",
+      "image": "🌶️",
+      "category": "预制菜",
+      "desc": "β-环糊精包埋花椒精油，包埋率92.3%。冷冻6个月后风味保留率87%(直接添加仅41%)。",
+      "tags": [
+        "微胶囊",
+        "包埋",
+        "花椒油"
+      ],
+      "formula": {
+        "ingredient": "β-环糊精包埋花椒精油",
+        "effect": "6个月风味保留率87%，复热释放",
+        "applicable": "麻辣风味预制菜",
+        "mechanism": "β-环糊精空腔结构包裹花椒精油，加热触发释放",
+        "supplier": "河南中大恒源/国内：天宁香料"
+      }
+    },
+    {
+      "id": "n2",
+      "type": "newproduct",
+      "section": "newproduct",
+      "date": "2026-08-03",
+      "title": "日本味之素「冷冻寿司拼盘」",
+      "source": "味之素官网",
+      "sourceUrl": "https://www.ajinomoto.co.jp/",
+      "image": "🍣",
+      "category": "冷冻食品",
+      "desc": "-60℃超低温速冻技术保留刺身口感，解冻后媲美门店现做。6贯装/980日元。",
+      "tags": [
+        "日本",
+        "味之素",
+        "超低温速冻"
+      ],
+      "innovation": {
+        "type": "工艺创新",
+        "detail": "-60℃超低温速冻，解决冷冻寿司口感还原难题"
+      }
+    },
+    {
+      "id": "n3",
+      "type": "newproduct",
+      "section": "newproduct",
+      "date": "2026-08-02",
+      "title": "三全食品「空气炸锅小酥肉」",
+      "source": "三全旗舰店",
+      "sourceUrl": "https://www.sanquan.com/",
+      "image": "🥩",
+      "category": "预制菜",
+      "desc": "专为空气炸锅优化的裹粉配方，200℃ 8分钟外酥里嫩，含油量降低40%。300g/29.9元。",
+      "tags": [
+        "三全",
+        "空气炸锅",
+        "小酥肉"
+      ],
+      "innovation": {
+        "type": "配方创新",
+        "detail": "空气炸锅专用裹粉配方，减油40%口感不妥协"
+      }
+    },
+    {
+      "id": "p2",
+      "type": "packaging",
+      "section": "packaging",
+      "date": "2026-08-02",
+      "title": "PLA可降解冷冻食品托盘",
+      "source": "Dieline",
+      "sourceUrl": "https://www.dieline.com/",
+      "image": "🌿",
+      "category": "",
+      "desc": "100% PLA植物基材料，耐-40℃低温不变脆，可家庭堆肥降解。碳足迹减少72%。",
+      "tags": [
+        "PLA",
+        "可降解",
+        "环保"
+      ],
+      "material": {
+        "name": "PLA（聚乳酸）",
+        "feature": "耐低温-40℃，家庭堆肥可降解",
+        "process": "热成型+抗冻改性",
+        "supplier": "Good Natured(美)/国内：金发科技"
+      }
+    },
+    {
+      "id": "n6",
+      "type": "newproduct",
+      "section": "newproduct",
+      "date": "2026-08-01",
+      "title": "茶颜悦色「桂花酒酿冰汤圆」",
+      "source": "天猫新品",
+      "sourceUrl": "https://xin.tmall.com/",
+      "image": "🍡",
+      "category": "休闲零食",
+      "desc": "跨界甜品+冷冻技术，酒酿风味+冰爽口感，抢占夏季冷冻甜品新赛道。200g×2盒/32.8元。",
+      "tags": [
+        "茶颜悦色",
+        "甜品",
+        "跨界"
+      ],
+      "innovation": {
+        "type": "场景创新",
+        "detail": "夏季冷冻甜品新场景，酒酿+冰爽差异化定位"
+      }
+    },
+    {
+      "id": "f3",
+      "type": "formulation",
+      "section": "formulation",
+      "date": "2026-08-01",
+      "title": "抗性糊精在低GI速冻面点中的应用方案",
+      "source": "食品工业科技",
+      "sourceUrl": "https://kns.cnki.net/",
+      "image": "🌾",
+      "category": "速冻面点",
+      "desc": "抗性糊精替代10%-15%小麦粉，可使速冻包子GI值从72降至54，复热后体积增大8%。",
+      "tags": [
+        "抗性糊精",
+        "低GI",
+        "健康"
+      ],
+      "formula": {
+        "ingredient": "抗性糊精",
+        "effect": "GI值降低25%，复热体积增大8%",
+        "applicable": "速冻包子、馒头、花卷",
+        "mechanism": "膳食纤维部分替代淀粉，降低血糖应答+改善面团持水性",
+        "supplier": "罗盖特(法)/国内：山东百龙创园"
+      }
+    },
+    {
+      "id": "n4",
+      "type": "newproduct",
+      "section": "newproduct",
+      "date": "2026-07-31",
+      "title": "美国Beyond Meat「冷冻植物肉酱意面」",
+      "source": "FoodBev",
+      "sourceUrl": "https://www.foodbev.com/",
+      "image": "🍝",
+      "category": "预制菜",
+      "desc": "植物蛋白肉酱+全麦意面一体化冷冻方案，复热后肉酱不分离。350g/$7.99。",
+      "tags": [
+        "植物基",
+        "Beyond Meat",
+        "美国"
+      ],
+      "innovation": {
+        "type": "配方创新",
+        "detail": "植物肉酱与意面一体化冷冻，复热不分层"
+      }
+    },
+    {
+      "id": "p3",
+      "type": "packaging",
+      "section": "packaging",
+      "date": "2026-07-30",
+      "title": "铝箔锁鲜自立袋",
+      "source": "Behance",
+      "sourceUrl": "https://www.behance.net/",
+      "image": "✨",
+      "category": "",
+      "desc": "PET/AL/PE三层复合结构，铝箔层提供99.9%光阻隔，底部自立设计提升货架陈列效果。",
+      "tags": [
+        "铝箔",
+        "自立袋",
+        "海鲜"
+      ],
+      "material": {
+        "name": "PET/AL/PE三层复合",
+        "feature": "99.9%光阻隔，底部自立",
+        "process": "干式复合+易撕口激光切割",
+        "supplier": "安姆科(Amcor)/国内：黄山永新"
+      }
+    },
+    {
+      "id": "f4",
+      "type": "formulation",
+      "section": "formulation",
+      "date": "2026-07-29",
+      "title": "TG酶在冷冻鱼丸弹性保持中的应用",
+      "source": "水产学报",
+      "sourceUrl": "https://kns.cnki.net/",
+      "image": "🐟",
+      "category": "冷冻调理食品",
+      "desc": "添加0.3%TG酶可使冷冻鱼丸冻藏6个月后弹性仅降8.5%(对照降32%)。",
+      "tags": [
+        "TG酶",
+        "弹性保持",
+        "鱼丸"
+      ],
+      "formula": {
+        "ingredient": "TG酶（谷氨酰胺转氨酶）",
+        "effect": "冻藏6个月弹性仅降8.5%",
+        "applicable": "冷冻鱼丸、虾滑、肉丸",
+        "mechanism": "催化蛋白分子间共价交联",
+        "supplier": "日本味之素/国内：江苏一鸣生物"
+      }
+    },
+    {
+      "id": "n5",
+      "type": "newproduct",
+      "section": "newproduct",
+      "date": "2026-07-28",
+      "title": "安井食品「麻辣小龙虾水饺」",
+      "source": "FoodTalks",
+      "sourceUrl": "https://www.foodtalks.cn/",
+      "image": "🦞",
+      "category": "冷冻食品",
+      "desc": "整只小龙虾入馅的工业化量产技术，虾仁保水处理后复热Q弹不碎。240g×3袋/45.9元。",
+      "tags": [
+        "安井",
+        "小龙虾",
+        "水饺"
+      ],
+      "innovation": {
+        "type": "工艺创新",
+        "detail": "整只虾仁入馅的工业化量产技术，保水不碎"
+      }
+    },
+    {
+      "id": "3ddc1cecd47d",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Japan food innovation: 5 wacky products found at JFEX 2026",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/01/5-wacky-products-found-at-jfex-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "From tomato sake and seaweed ice cream to face-slimming gummies, discover five of Japan’s most unusual food and beverage innovations at JFEX 2026",
+      "tags": [
+        "日本",
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QD46HU2KIZHN3GUG3FQZZ5SZPI.jpg?auth=a697b5e2441db17bd0a18aa2aecfb64c4a3df6dd9e39f205b547b82392347688&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "775c11168924",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Nestlé brings baby formula closer to breast milk in industry first",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/01/nestle-adds-seventh-hmo-to-infant-formula-in-industry-first/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Nestlé has become the first infant formula maker to add seven human milk oligosaccharides (HMOs) to a commercial formula, bringing NAN Sinergity+ closer to the composition of human breast milk ahead of its 2027 launch.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/GHYLU4CYEBG3NKLTJW77INTTPQ.jpg?auth=473dc48466190c74fd8dc931177bd2a1c2c9897d9897e923bc9e773307da6ea8&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "0c34ad59ce21",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Japan food innovation: 5 wacky products found at JFEX 2026",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/01/5-wacky-products-found-at-jfex-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "From tomato sake and seaweed ice cream to face-slimming gummies, discover five of Japan’s most unusual food and beverage innovations at JFEX 2026",
+      "tags": [
+        "日本",
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QD46HU2KIZHN3GUG3FQZZ5SZPI.jpg?auth=a697b5e2441db17bd0a18aa2aecfb64c4a3df6dd9e39f205b547b82392347688&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "a4858d925ff5",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Cat Food Usually Depicts Our Feline Pals, But One Good Egg’s Box Shows You Br...",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/cat-food-usually-depicts-our-feline-pals-but-one-good-eggs-box-shows-you-breakfast-instead/",
+      "image": "📦",
+      "category": "",
+      "desc": "DXD Studio stretched one giant word across Tail Life's One Good Egg cat food, using a real photo of an egg yolk as the second O. The post Cat Food Usually Depicts Our Feline Pals, But One Good Egg&#8217;s Box Shows You Breakfast Instead appeared first on DIELINE.",
+      "tags": [],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/21.jpg"
+    },
+    {
+      "id": "e7cdf0ce83ed",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "The Dieline’s Best of November 2026",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/the-dielines-best-of-november-2026/",
+      "image": "📦",
+      "category": "",
+      "desc": "From JJ's archive-driven comeback to Kenji López-Alt's salt-and-MSG tin and McDonald's Home Alone meals, here are the best packaging stories of November 2026. The post The Dieline&#8217;s Best of November 2026 appeared first on DIELINE.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/Subheading-4.png"
+    },
+    {
+      "id": "1ffa165f02b7",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Ovalinia",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/ovalinia.html",
+      "image": "📦",
+      "category": "",
+      "desc": "A&#124;S Strategy, Branding &#38; Communication created the name, visual identity and packaging for Ovalinia, a Zouras Farms egg products brand for HoReCa. The name combines ova, Latin for eggs, with -linia to suggest a complete product line. The wordmark incorporates an egg-s...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-325f35c5-c306-4db3-82d8-9356a5b32b75.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "5898647feb2d",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Nectar of the Gods",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/nectar-of-the-gods-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "A story etched in gold. For Nectar of the Gods, we designed the packaging and created an illustration that invites the eye to linger. Monemvasia takes centre stage. Figures, rooftops and waves unfold around the bottle in a composition reminiscent of an old engraving. Gold meet...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/Ydromeli-Packaging-01-1-thumb-720x540.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "711690bedd82",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Potty Pot Tofu Cat Litter",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/potty-pot-tofu-cat-litter.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Potty Pot is a tofu cat litter sold in Eastern Europe. Cat litter packaging usually relies on category clichés: realistic photos of animals and soft, pale colors that signal cleanliness. It talks only about function and builds no emotional bond with owners, for whom a cat is a...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-c84b8ff6-47f4-4add-87a7-a96aac0d7800.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "8afae936f4d3",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Noah 12",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/noah-12.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Branding and design for Noah 12, a new premium arak brand by actor Zion Baruch. I created a surreal collage world of an astronaut riding a tiger, framed by bold color, to set the brand apart on a traditional shelf. The identity runs across labels for the core and flavored edit...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-cd1c7a4e-e329-4d72-bec0-202dfc986e78.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "5e959eb865a0",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "Alto Hard-Seltzer",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/alto-hard-seltzer.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Creating a distinctive identity within a category like hard seltzer, where virtually every product shares the same format, presents a significant design challenge. ALTO brings a strong personality to something as conventional as aluminium can through expressive graphics, a bol...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-f0578339-4184-4a80-818f-ac46cf23de20.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "3ddd5f8674c9",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "CINNELLA — Say It with Cinnamon: Cinnamon Roll Bakery",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/cinnella-say-it-with-cinnamon-cinnamon-roll-bakery.html",
+      "image": "📦",
+      "category": "",
+      "desc": "THE CONCEPT Not every feeling needs to be put into words. Sometimes, the sweetest messages aren&#8217;t written. They&#8217;re baked. CINNELLA is a conceptual visual identity for a cinnamon roll bakery, developed around the idea that food can become a personal form of expressi...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/behan-4-thumb-720x540.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "cc4871868790",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-01",
+      "title": "BIA 2026: Colin, craft challengers and category champions",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/01/baking-industry-awards-2026-winners-revealed/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "Meet the 15 Baking Industry Awards 2026 winners, including Mike Woods, Griddle Bakery, Bells of Lazonby and free-from Colin the Caterpillar.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/ZJVUW7J7KZHEVA2YF7DDEHHIMU.jpg?auth=843f11b05043fcd1e87b8c2dd1d92b9ade4cb7568952cc9e7a1b754a262ed892&smart=true&width=780&height=585"
+    },
+    {
+      "id": "cf0ad5f6b2c5",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-11-30",
+      "title": "Could falling birth rates spell doom for baby food?",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/30/baby-food-market-hit-by-falling-birth-rates/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Falling birth rates globally, but particularly in European and East Asian markets like South Korea, Japan, Germany and Spain, are hitting baby food volumes. The market is increasingly reliant on higher spending per child, and particularly premium formats, to maintain revenue.",
+      "tags": [
+        "日本"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/HB3FNUXZQRG3HH3ZSPRESK3JZM.jpg?auth=95ff97860a314fb6ab97a1e7252b16d135e255ee6bd2bc22f31ca0808c55b8be&smart=true&width=2120&height=1414"
+    },
+    {
+      "id": "8725ba5991a9",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-11-30",
+      "title": "Pack of the Month: Japan Meets Brazil Via Cafe Mori",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/pack-of-the-month-japan-meets-brazil-via-cafe-mori/",
+      "image": "📦",
+      "category": "",
+      "desc": "To bring Café Mori’s coffee packaging to life, the café enlisted Amsterdam-based studio Agarcia to redesign its pouches so they would be not only smaller but also more noticeable in retail. The post Pack of the Month: Japan Meets Brazil Via Cafe Mori appeared first on DIELINE.",
+      "tags": [
+        "日本",
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/mori_01.1-scaled.png"
+    },
+    {
+      "id": "004a08e121e6",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-11-30",
+      "title": "Vinho Verde Is Made to Drink Young, But This 20th Anniversary Bottle Is Made ...",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/vinho-verde-is-made-to-drink-young-but-this-20th-anniversary-bottle-is-made-to-keep/",
+      "image": "📦",
+      "category": "",
+      "desc": "Marbra Design Studio celebrates Quinta de Santa Cristina’s 20th anniversary with a black and gold sparkling wine in a wooden box, its translucent lid offering a peek at a hidden botanical lining. The post Vinho Verde Is Made to Drink Young, But This 20th Anniversary Bottle Is ...",
+      "tags": [],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/QtaSantaCristinaComemorativo-16-f4c06b063a41b7d9d4fae1180934ab27-scaled-1.jpg"
+    },
+    {
+      "id": "60ef820b80bb",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-11-30",
+      "title": "The chicken innovation challenge: what it really takes to win in today’s market",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/spons/the-chicken-innovation-challenge-what-it-really-takes-to-win-in-todays-ma/875577/",
+      "image": "📊",
+      "category": "",
+      "desc": "Chicken innovation is booming. Here's what manufacturers need to know to compete.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": ""
+    },
+    {
+      "id": "ab71dbead49d",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-11-30",
+      "title": "Coca-Cola HBC completes acquisition worth $2.6bn",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Coca-Cola HBC has completed its $2.6bn acquisition of Coca-Cola Beverages Africa, becoming the world's second-largest Coca-Cola bottler by volume",
+      "tags": [],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/GJVWMBTMOZDBFJAZRL7GJITMII.jpg?auth=ba50747a3953e5a88fe1e4111eb140b324848c4f73f810e11d51ba09929badfa&smart=true&width=3840&height=2160"
+    },
+    {
+      "id": "1657d1d2b749",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-11-30",
+      "title": "4 practical ways to make flexible working work in food manufacturing",
+      "source": "Food Manufacture",
+      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/11/30/how-to-make-flexible-working-work-in-food-manufacturing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "",
+      "tags": [],
+      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/K56N5QVKJRFNJAJHZWFMY26REI.jpg?auth=5ab798fd879d59a29cdd9d0c3d201416b29da49a854228103ec60364f298c004&smart=true&width=1920&height=1080"
+    },
     {
       "id": "6f48824c9efc",
       "type": "report",
@@ -1955,617 +2560,6 @@
       "desc": "As synthetic food dyes face growing scrutiny, bakery and snack producers must balance natural colours, flavour performance, costs and consumer expectations.",
       "tags": [],
       "_imageUrl": "https://www.foodnavigator.com/resizer/v2/LTAERPGU7VHCJK6LEQ7ONKL2KQ.jpg?auth=20c27985dd2951a4dd88fbd2f629549e3118124a68ae891b486751862fa08262&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "a9c7927c997c",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-19",
-      "title": "Once Upon A Farm sued over Tractor Wheels recall and toddler marketing",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/19/once-upon-a-farm-sued-over-tractor-wheels-safety-claims/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Once Upon A Farm faces a proposed class action alleging misleading toddler snack bar marketing and inadequate refunds following its Tractor Wheels recall.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/NUTNCDFA2BLKJNEEL2YIXW7LTA.jpg?auth=54562150404040f5e484e4add9a36e7e5fbb7961376e0c90208d4afcd7da0191&smart=true&width=726&height=408"
-    },
-    {
-      "id": "8da969b8536d",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-19",
-      "title": "Northern Irish bakery fined over multiple food safety breaches",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/11/19/northern-irish-bakery-fined-over-series-of-food-safety-breaches/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/ODGMYVNJ25ACVEENBSPSLGPUTU.jpg?auth=80c54aebe7a729f34e8141e865daa7d033195cc0002f096cce308c6b54e73e16&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "ba4ad8abab02",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Chomps deal: Sixth Street buys $350 million minority stake in meat snack co",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/18/chomps-deal-sixth-street-buys-350-million-minority-stake/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Sixth Street buys a $350 million minority stake in Chomps from existing shareholders as the meat snack company expands distribution and innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/DPPSNN3TWFA4DNY4KBHXFB6CXM.png?auth=cd15fb4ef29e934e9b847d81a81cac2e0dc8a849a9ecbb7a8d9d360ea5cfdddb&smart=true&width=1280&height=720"
-    },
-    {
-      "id": "615ae961249d",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Nestlé axes confectionery favourite after 20 years",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/18/nestle-discontinues-after-eight-bites-after-20-years/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Nestlé has discontinued After Eight Bites after 20 years, reflecting a wider confectionery trend towards portfolio simplification. While the popular mint chocolates are gone, the company is investing in new After Eight flavour innovations including Orange, Raspberry and Caramel.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/Z2ZRKBYJJVE2FCCHNZPPZSAASQ.jpg?auth=9ca5f1f3969325db58904e0b366a0d8710d01dba11043a98fee390ced9f75205&smart=true&width=800&height=566"
-    },
-    {
-      "id": "5048c8dca6cd",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Are confectionery brands ignoring their biggest spenders?",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/18/adult-confectionery-presents-major-growth-opportunity/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Are confectionery companies overlooking their most valuable consumers? As brands focus on Gen Z, Gen Alpha and Gen Beta, growing opportunities are emerging among older shoppers, from premium and functional confectionery to nostalgia-driven innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/HEIDAELIANEPBENCIRHBKRE7II.jpg?auth=b4255a7ae3ac9d33f507e807244dad370ce66c4bc5eb91861373f746ed72564d&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "3dcd7935dff4",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Chomps deal: Sixth Street buys $350 million minority stake in meat snack co",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/18/chomps-deal-sixth-street-buys-350-million-minority-stake/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Sixth Street buys a $350 million minority stake in Chomps from existing shareholders as the meat snack company expands distribution and innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/DPPSNN3TWFA4DNY4KBHXFB6CXM.png?auth=cd15fb4ef29e934e9b847d81a81cac2e0dc8a849a9ecbb7a8d9d360ea5cfdddb&smart=true&width=1280&height=720"
-    },
-    {
-      "id": "9c451599366d",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Nestlé axes confectionery favourite after 20 years",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/18/nestle-discontinues-after-eight-bites-after-20-years/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Nestlé has discontinued After Eight Bites after 20 years, reflecting a wider confectionery trend towards portfolio simplification. While the popular mint chocolates are gone, the company is investing in new After Eight flavour innovations including Orange, Raspberry and Caramel.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/Z2ZRKBYJJVE2FCCHNZPPZSAASQ.jpg?auth=9ca5f1f3969325db58904e0b366a0d8710d01dba11043a98fee390ced9f75205&smart=true&width=800&height=566"
-    },
-    {
-      "id": "c182be12a2de",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Are confectionery brands ignoring their biggest spenders?",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/18/adult-confectionery-presents-major-growth-opportunity/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Are confectionery companies overlooking their most valuable consumers? As brands focus on Gen Z, Gen Alpha and Gen Beta, growing opportunities are emerging among older shoppers, from premium and functional confectionery to nostalgia-driven innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/HEIDAELIANEPBENCIRHBKRE7II.jpg?auth=b4255a7ae3ac9d33f507e807244dad370ce66c4bc5eb91861373f746ed72564d&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "abc066141354",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Condiment Packaging Hasn’t Changed Much; This Concept Just Added a Button",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/condiment-packaging-hasnt-changed-much-this-concept-just-added-a-button/",
-      "image": "📦",
-      "category": "",
-      "desc": "Designer Liza Pokrovskaya’s PUSHE concept turns sauce packaging into its own dipping bowl. Press the lid and spicy ketchup, creamy garlic or cheddar rises into a clear dish on top. The post Condiment Packaging Hasn’t Changed Much; This Concept Just Added a Button appeared firs...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/1.png"
-    },
-    {
-      "id": "34bdd7b72787",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Kafka – A Narrative-Led Spirits Packaging Design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/kafka-a-narrative-led-spirits-packaging-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "What if a spirits brand could behave like a novel? Kafka is a conceptual premium spirits brand exploring the intersection of literature, narrative branding and packaging design. Inspired by the writings and philosophical world of Franz Kafka, the project translates themes of a...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-eabc0f07-b4c4-4c13-997f-47354fbea4bd.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "ee998f90bf1b",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Yōkai Noodle Brand Identity and Packaging Design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/yokai-noodle-brand-identity-and-packaging-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Yōkai Noodle is a ramen brand inspired by Japanese mythology and the idea that every flavor has a spirit of its own. The identity reimagines yōkai as vibrant characters, each representing a distinct flavor, mood, and personality. At the center is the brand’s mascot: a mischiev...",
-      "tags": [
-        "日本",
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-6373c84b-0561-4d77-832e-db0daaa59b6e.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "fa129ac30096",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Yunhuayan | Blue and Green Bird’s Nest Gift Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/yunhuayan-blue-and-green-birds-nest-gift-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "The brief for Yunhuayan’s ready-to-eat bird’s nest gift box centered on two ideas: an imperial character and a phoenix brand symbol. The palette draws inspiration from A Thousand Li of Rivers and Mountains. Deep blue provides the background, green brings contrast, and gold def...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-cae66285-9a68-4f29-9881-85c3f54b6c16.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "dfa2a3e61e03",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "TABBBB — Take A Bread",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/tabbbb-take-a-bread.html",
-      "image": "📦",
-      "category": "",
-      "desc": "OVERVIEW TABBBB is an online bake shop and creative venture by M — N Associates, made for the familiar mid-workday slump. Built around “Take A Bread”, the brand gives Vietnamese office workers a delicious reason to pause, share a snack and step away from the screen. The name p...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-47a1fa48-0684-4da9-8d06-272053b2b6de.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "aafdacf5423c",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Aventivo by West Avenue",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/aventivo-by-west-avenue.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Aventivo is a sparkling non-alcoholic beverage made by the clever and talented folks at West Avenue Cider. West Avenue wanted to produce a non-alc option for the many guests of their facility who needed a delicious, low sugar beverage option without alcohol. Not satisfied with...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-b4707fd4-7f85-42cf-a41c-b4fd0a5f81e8.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "8822c355dee7",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Red Fox American Spirits Co.",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/red-fox-american-spirits-co.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Red Fox American Spirits Co. is a new brand launched by New York City&#8217;s Insiglobex; featuring a core range of American Bourbon, Gin and Single Malt Whiskey. From initial brand creation and visual identity through to packaging, website design and social media, we develope...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-e082d818-7c91-4849-b69e-9e53a20693ce.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "0c67847e2450",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Fewer launches, bigger returns: Inside Europe’s €20.5bn innovation revival",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/18/europes-205bn-cpg-innovation-revival-whats-driving-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Europe’s CPG innovation market rebounds to €20.5bn despite 13% fewer launches. Circana reveals the impact of pricing, AI, private label and changing consumer tastes.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/YMZSA3QXUVH4VHKG3RIWSITF3M.jpg?auth=8bf0898eac230830e9bfe7da1dda6a576da45fbe7ccfc9b2d3108e5ecc002cd2&smart=true&width=750&height=500"
-    },
-    {
-      "id": "d5477b27ac10",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Craft tequila: How smaller brands can reach the next wave of drinkers",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/18/craft-tequila-how-smaller-brands-can-drive-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Craft tequila brands look beyond aficionados as they target mainstream drinkers through wider distribution, smaller formats and bartender recommendations to fuel future growth.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/5KRGKDVNBBCNTPQ2W3SPEOIGJA.jpg?auth=f7aff45249af1020eef0d60bb3c464d5faa36705ff8f0c77f8861c896bbb8fdf&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "7813d03d5c5e",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-18",
-      "title": "Fewer launches, bigger returns: Inside Europe’s €20.5bn innovation revival",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/18/europes-205bn-cpg-innovation-revival-whats-driving-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Europe’s CPG innovation market rebounds to €20.5bn despite 13% fewer launches. Circana reveals the impact of pricing, AI, private label and changing consumer tastes.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/YMZSA3QXUVH4VHKG3RIWSITF3M.jpg?auth=8bf0898eac230830e9bfe7da1dda6a576da45fbe7ccfc9b2d3108e5ecc002cd2&smart=true&width=750&height=500"
-    },
-    {
-      "id": "n1",
-      "type": "newproduct",
-      "section": "newproduct",
-      "date": "2026-08-06",
-      "title": "思念食品「微波即食小馄饨」系列",
-      "source": "天猫新品",
-      "sourceUrl": "https://xin.tmall.com/",
-      "image": "🥟",
-      "category": "冷冻食品",
-      "desc": "专利蒸汽自循环包装技术，微波加热90秒即食，无需加水，皮不干馅鲜嫩。定价19.9元/盒。",
-      "tags": [
-        "思念",
-        "微波即食",
-        "馄饨"
-      ],
-      "innovation": {
-        "type": "工艺创新",
-        "detail": "蒸汽自循环包装技术，解决微波面点干硬痛点"
-      }
-    },
-    {
-      "id": "p4",
-      "type": "packaging",
-      "section": "packaging",
-      "date": "2026-08-06",
-      "title": "透明防雾冷冻盖膜",
-      "source": "Dieline",
-      "sourceUrl": "https://www.dieline.com/",
-      "image": "🔍",
-      "category": "",
-      "desc": "PETG防雾改性膜，-25℃冷冻展示柜中保持透明无白雾。获2026 WorldStar包装大奖。",
-      "tags": [
-        "防雾",
-        "PETG",
-        "展示效果"
-      ],
-      "material": {
-        "name": "PETG防雾改性膜",
-        "feature": "-25℃保持透明，无白雾凝结",
-        "process": "共挤流延+防雾涂覆",
-        "supplier": "Sealed Air(意)/国内：浙江众成"
-      }
-    },
-    {
-      "id": "f1",
-      "type": "formulation",
-      "section": "formulation",
-      "date": "2026-08-06",
-      "title": "海藻糖在冷冻面点中的抗冻保护应用",
-      "source": "中国食品学报",
-      "sourceUrl": "https://kns.cnki.net/",
-      "image": "🧪",
-      "category": "速冻面点",
-      "desc": "添加2%-4%海藻糖可显著降低冷冻面筋蛋白冰晶损伤，冻融5次后硬度仅增12%(对照47%)。",
-      "tags": [
-        "海藻糖",
-        "抗冻",
-        "面点"
-      ],
-      "formula": {
-        "ingredient": "海藻糖",
-        "effect": "降低冰晶对面筋蛋白的损伤",
-        "applicable": "速冻面点全品类",
-        "mechanism": "海藻糖分子在冰晶表面形成玻璃态保护膜，抑制重结晶",
-        "supplier": "日本林原/国内：保龄宝生物"
-      }
-    },
-    {
-      "id": "p1",
-      "type": "packaging",
-      "section": "packaging",
-      "date": "2026-08-05",
-      "title": "可微波自排气包装袋",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://www.packagingoftheworld.com/",
-      "image": "📦",
-      "category": "",
-      "desc": "PP/PE复合材料内置单向排气阀，微波加热时自动释放蒸汽。日本Toppan印刷技术。",
-      "tags": [
-        "可微波",
-        "自排气",
-        "PP/PE"
-      ],
-      "material": {
-        "name": "PP/PE复合材料",
-        "feature": "单向排气阀，微波自排气",
-        "process": "凹版印刷+覆膜",
-        "supplier": "日本Toppan/国内：紫江企业"
-      }
-    },
-    {
-      "id": "f2",
-      "type": "formulation",
-      "section": "formulation",
-      "date": "2026-08-04",
-      "title": "微胶囊包埋花椒油在预制菜中的释放控制",
-      "source": "食品科学",
-      "sourceUrl": "https://kns.cnki.net/",
-      "image": "🌶️",
-      "category": "预制菜",
-      "desc": "β-环糊精包埋花椒精油，包埋率92.3%。冷冻6个月后风味保留率87%(直接添加仅41%)。",
-      "tags": [
-        "微胶囊",
-        "包埋",
-        "花椒油"
-      ],
-      "formula": {
-        "ingredient": "β-环糊精包埋花椒精油",
-        "effect": "6个月风味保留率87%，复热释放",
-        "applicable": "麻辣风味预制菜",
-        "mechanism": "β-环糊精空腔结构包裹花椒精油，加热触发释放",
-        "supplier": "河南中大恒源/国内：天宁香料"
-      }
-    },
-    {
-      "id": "n2",
-      "type": "newproduct",
-      "section": "newproduct",
-      "date": "2026-08-03",
-      "title": "日本味之素「冷冻寿司拼盘」",
-      "source": "味之素官网",
-      "sourceUrl": "https://www.ajinomoto.co.jp/",
-      "image": "🍣",
-      "category": "冷冻食品",
-      "desc": "-60℃超低温速冻技术保留刺身口感，解冻后媲美门店现做。6贯装/980日元。",
-      "tags": [
-        "日本",
-        "味之素",
-        "超低温速冻"
-      ],
-      "innovation": {
-        "type": "工艺创新",
-        "detail": "-60℃超低温速冻，解决冷冻寿司口感还原难题"
-      }
-    },
-    {
-      "id": "n3",
-      "type": "newproduct",
-      "section": "newproduct",
-      "date": "2026-08-02",
-      "title": "三全食品「空气炸锅小酥肉」",
-      "source": "三全旗舰店",
-      "sourceUrl": "https://www.sanquan.com/",
-      "image": "🥩",
-      "category": "预制菜",
-      "desc": "专为空气炸锅优化的裹粉配方，200℃ 8分钟外酥里嫩，含油量降低40%。300g/29.9元。",
-      "tags": [
-        "三全",
-        "空气炸锅",
-        "小酥肉"
-      ],
-      "innovation": {
-        "type": "配方创新",
-        "detail": "空气炸锅专用裹粉配方，减油40%口感不妥协"
-      }
-    },
-    {
-      "id": "p2",
-      "type": "packaging",
-      "section": "packaging",
-      "date": "2026-08-02",
-      "title": "PLA可降解冷冻食品托盘",
-      "source": "Dieline",
-      "sourceUrl": "https://www.dieline.com/",
-      "image": "🌿",
-      "category": "",
-      "desc": "100% PLA植物基材料，耐-40℃低温不变脆，可家庭堆肥降解。碳足迹减少72%。",
-      "tags": [
-        "PLA",
-        "可降解",
-        "环保"
-      ],
-      "material": {
-        "name": "PLA（聚乳酸）",
-        "feature": "耐低温-40℃，家庭堆肥可降解",
-        "process": "热成型+抗冻改性",
-        "supplier": "Good Natured(美)/国内：金发科技"
-      }
-    },
-    {
-      "id": "n6",
-      "type": "newproduct",
-      "section": "newproduct",
-      "date": "2026-08-01",
-      "title": "茶颜悦色「桂花酒酿冰汤圆」",
-      "source": "天猫新品",
-      "sourceUrl": "https://xin.tmall.com/",
-      "image": "🍡",
-      "category": "休闲零食",
-      "desc": "跨界甜品+冷冻技术，酒酿风味+冰爽口感，抢占夏季冷冻甜品新赛道。200g×2盒/32.8元。",
-      "tags": [
-        "茶颜悦色",
-        "甜品",
-        "跨界"
-      ],
-      "innovation": {
-        "type": "场景创新",
-        "detail": "夏季冷冻甜品新场景，酒酿+冰爽差异化定位"
-      }
-    },
-    {
-      "id": "f3",
-      "type": "formulation",
-      "section": "formulation",
-      "date": "2026-08-01",
-      "title": "抗性糊精在低GI速冻面点中的应用方案",
-      "source": "食品工业科技",
-      "sourceUrl": "https://kns.cnki.net/",
-      "image": "🌾",
-      "category": "速冻面点",
-      "desc": "抗性糊精替代10%-15%小麦粉，可使速冻包子GI值从72降至54，复热后体积增大8%。",
-      "tags": [
-        "抗性糊精",
-        "低GI",
-        "健康"
-      ],
-      "formula": {
-        "ingredient": "抗性糊精",
-        "effect": "GI值降低25%，复热体积增大8%",
-        "applicable": "速冻包子、馒头、花卷",
-        "mechanism": "膳食纤维部分替代淀粉，降低血糖应答+改善面团持水性",
-        "supplier": "罗盖特(法)/国内：山东百龙创园"
-      }
-    },
-    {
-      "id": "n4",
-      "type": "newproduct",
-      "section": "newproduct",
-      "date": "2026-07-31",
-      "title": "美国Beyond Meat「冷冻植物肉酱意面」",
-      "source": "FoodBev",
-      "sourceUrl": "https://www.foodbev.com/",
-      "image": "🍝",
-      "category": "预制菜",
-      "desc": "植物蛋白肉酱+全麦意面一体化冷冻方案，复热后肉酱不分离。350g/$7.99。",
-      "tags": [
-        "植物基",
-        "Beyond Meat",
-        "美国"
-      ],
-      "innovation": {
-        "type": "配方创新",
-        "detail": "植物肉酱与意面一体化冷冻，复热不分层"
-      }
-    },
-    {
-      "id": "p3",
-      "type": "packaging",
-      "section": "packaging",
-      "date": "2026-07-30",
-      "title": "铝箔锁鲜自立袋",
-      "source": "Behance",
-      "sourceUrl": "https://www.behance.net/",
-      "image": "✨",
-      "category": "",
-      "desc": "PET/AL/PE三层复合结构，铝箔层提供99.9%光阻隔，底部自立设计提升货架陈列效果。",
-      "tags": [
-        "铝箔",
-        "自立袋",
-        "海鲜"
-      ],
-      "material": {
-        "name": "PET/AL/PE三层复合",
-        "feature": "99.9%光阻隔，底部自立",
-        "process": "干式复合+易撕口激光切割",
-        "supplier": "安姆科(Amcor)/国内：黄山永新"
-      }
-    },
-    {
-      "id": "f4",
-      "type": "formulation",
-      "section": "formulation",
-      "date": "2026-07-29",
-      "title": "TG酶在冷冻鱼丸弹性保持中的应用",
-      "source": "水产学报",
-      "sourceUrl": "https://kns.cnki.net/",
-      "image": "🐟",
-      "category": "冷冻调理食品",
-      "desc": "添加0.3%TG酶可使冷冻鱼丸冻藏6个月后弹性仅降8.5%(对照降32%)。",
-      "tags": [
-        "TG酶",
-        "弹性保持",
-        "鱼丸"
-      ],
-      "formula": {
-        "ingredient": "TG酶（谷氨酰胺转氨酶）",
-        "effect": "冻藏6个月弹性仅降8.5%",
-        "applicable": "冷冻鱼丸、虾滑、肉丸",
-        "mechanism": "催化蛋白分子间共价交联",
-        "supplier": "日本味之素/国内：江苏一鸣生物"
-      }
-    },
-    {
-      "id": "n5",
-      "type": "newproduct",
-      "section": "newproduct",
-      "date": "2026-07-28",
-      "title": "安井食品「麻辣小龙虾水饺」",
-      "source": "FoodTalks",
-      "sourceUrl": "https://www.foodtalks.cn/",
-      "image": "🦞",
-      "category": "冷冻食品",
-      "desc": "整只小龙虾入馅的工业化量产技术，虾仁保水处理后复热Q弹不碎。240g×3袋/45.9元。",
-      "tags": [
-        "安井",
-        "小龙虾",
-        "水饺"
-      ],
-      "innovation": {
-        "type": "工艺创新",
-        "detail": "整只虾仁入馅的工业化量产技术，保水不碎"
-      }
     }
   ]
 }
