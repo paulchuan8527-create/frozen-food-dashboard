@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-02",
-    "version": 1796237640,
+    "updated": "2026-12-03",
+    "version": 1796337371,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -336,6 +336,270 @@
       }
     },
     {
+      "id": "8fcbbb8b1acd",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Nestlé seeks to secure supply chains by training 10,000 farmers",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/03/nestle-trains-10000-young-farmers-to-futureproof-supply-chains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Nestlé and JA Europe launch programme to train 10,000 young farmers in regenerative agriculture, as the food and beverage giant seeks to address Europe's ageing farming population and strengthen long-term supply chain resilience.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QSD6IBIFX5GS7GBGGW2DORTFUE.jpg?auth=01d8c7263f130c49f98a59ca10a42406f8825ac70a1708f994d0bc90cd3f6b07&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "82bb8fd32307",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Hojicha and shisho lead Asian flavours shaping beverage innovation",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "From hojicha and yuzu to pandan, shiso and toasted coconut, discover five flavours creating new opportunities for beverage innovation.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QGEXOXDOJNG4NB5YXAL2UTT4YY.jpg?auth=52039dd0f92b1cab642b5c2b1ce7c9607e5b08a241d3c2a45d673cbd37dcab24&smart=true&width=1972&height=1521"
+    },
+    {
+      "id": "d6e95cc82c9d",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Nestlé seeks to secure supply chains by training 10,000 farmers",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/03/nestle-trains-10000-young-farmers-to-futureproof-supply-chains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Nestlé and JA Europe launch programme to train 10,000 young farmers in regenerative agriculture, as the food and beverage giant seeks to address Europe's ageing farming population and strengthen long-term supply chain resilience.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QSD6IBIFX5GS7GBGGW2DORTFUE.jpg?auth=01d8c7263f130c49f98a59ca10a42406f8825ac70a1708f994d0bc90cd3f6b07&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "a60a75f135f7",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Hojicha and shisho lead Asian flavours shaping beverage innovation",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "From hojicha and yuzu to pandan, shiso and toasted coconut, discover five flavours creating new opportunities for beverage innovation.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QGEXOXDOJNG4NB5YXAL2UTT4YY.jpg?auth=52039dd0f92b1cab642b5c2b1ce7c9607e5b08a241d3c2a45d673cbd37dcab24&smart=true&width=1972&height=1521"
+    },
+    {
+      "id": "70978c7d8fc3",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Jessica Walsh and Timothy Goodman Take Their Longstanding Relationship to the...",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/jessica-walsh-and-timothy-goodman-take-their-longstanding-relationship-to-the-podcast-mic/",
+      "image": "📦",
+      "category": "",
+      "desc": "The design duo has paired up once again to leverage their unique dynamic into a podcast, The Jessica &#038; Timothy Show, which launches today. The post Jessica Walsh and Timothy Goodman Take Their Longstanding Relationship to the Podcast Mic appeared first on DIELINE.",
+      "tags": [],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/YHpNjpPg.jpg"
+    },
+    {
+      "id": "217024fb97d9",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "The Gingi Project Turned a Cider Lab Notebook Into a Brand Identity",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/the-gingi-project-turned-a-cider-lab-notebook-into-a-brand-identity/",
+      "image": "📦",
+      "category": "",
+      "desc": "The Gingi Project's identity turns a cider lab notebook into packaging, with literary labels, exact fruit ratios, and a wine list that proudly logs every failed experiment. The post The Gingi Project Turned a Cider Lab Notebook Into a Brand Identity appeared first on DIELINE.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/Untitled-1-1.png"
+    },
+    {
+      "id": "254bef6e0662",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Packaging You Shouldn’t Miss #149",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/packaging-you-shouldnt-miss-149.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Issue #149 brings together ten packaging projects that borrow their shape from something else. A soap dish takes the form of a cow&#8217;s udder, an olive oil bottle becomes the olive itself, a Turkish coffee tin wears a fez for a lid, and a wine cap is modelled on an ancient ...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/nov-2026-t.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "df159bf88f09",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Pét-nat “Battleship”: A Game of Jewels on the Label",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/pet-nat-battleship-a-game-of-jewels-on-the-label.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Ohmybrand has designed the packaging for the &#8220;Battleship&#8221; pét-nat line for Antonenko Family Winery. Pét-nat belongs to the category of young sparkling wines. It is a light, informal drink for meeting friends and relaxing together. The Ohmybrand team&#8217;s task wa...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-b8637313-d3a3-41dc-b950-5252350f6f32.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "274744f34b98",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Cedarwood Road – Plant-Based Skincare Packaging",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/cedarwood-road-plant-based-skincare-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Cedarwood Road is an Australian-made, plant-based skincare brand born from a mother&#8217;s search for something gentle enough to soothe her children&#8217;s eczema. Its range of body butters, cleansing bars, wellness oils and crystal rollers had a story worth telling, but the...",
+      "tags": [
+        "植物基",
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-31e340e2-a4d6-4867-ae7f-06756e1c14eb.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "6195130d1b45",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "LYFEN Slow-Fermented Cheese Bread | Packaging Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/lyfen-slow-fermented-cheese-bread-packaging-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Putting “24h low-temperature fermentation” on a pack is easy. The harder part is letting shoppers sense, in the second or two before they pick it up, that this bread was made slowly. For LYFEN’s slow-fermented cheese bread, we explored three visual directions. The first used a...",
+      "tags": [
+        "日本",
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-48e24858-6877-4f10-8f66-18c4a9dce387.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "a6cb31be48bb",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Di Stefano – Gluten Free Panettone Packaging",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/di-stefano-gluten-free-panettone-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "For Di Stefano Dolciaria’s Gluten Free range, Studio Irregolare transformed a functional product claim into the main graphic element of the packaging. Oversized typography makes “GLUTEN FREE” immediately visible, creating a clear and distinctive system while preserving the est...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2041ba03-6d9d-430d-9362-31badc187a23.jpg?fit=300%2C225&amp;ssl=1"
+    },
+    {
+      "id": "b753a9a2a3ba",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Trump admin releases first federal definition of ultraprocessed foods",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/ultraprocessed-foods-definition-proposal-rfk/876288/",
+      "image": "📊",
+      "category": "",
+      "desc": "The highly anticipated definition focuses on food ingredient lists and could have implications for federal policy down the line.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://imgproxy.divecdn.com/b9zUkhnn7k3IS6iTuMV_uW7X8Vufh3QirXHdNHyWdL0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg5ODc5Mzg0LmpwZw==.webp"
+    },
+    {
+      "id": "e45f133244f2",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Hershey to buy protein bar maker Built for $2.8B",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/",
+      "image": "📊",
+      "category": "",
+      "desc": "The acquisition would expand the Reese&rsquo;s maker&rsquo;s functional snacking platform and establish the company as a &ldquo;leader&rdquo; in protein bars.",
+      "tags": [],
+      "_imageUrl": "https://imgproxy.divecdn.com/hjq7ZqxcyqGaDxGPbqZWF-xlt8yNoScrTrCk9chMe30/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lZDhmMTQ4MzZiNWUxZDg2OGE1MzA3NzZkNWY1ZTUxZS53ZWJw.webp"
+    },
+    {
+      "id": "6e1d5cd947a8",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Can healthier festive treats pass the taste test?",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/03/can-apac-cut-sugar-and-fat-without-spoiling-festive-treats/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "APAC producers are cutting sugar and fat in festive bakery and snacks while tackling texture, shelf life, delivery performance and price pressures.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/5EK6HEE2HBB3BAPL4XLN5NLRVY.jpg?auth=e4ab830e4c79d5af4b58a0c5589af39b68a43e9509c2c3fd07b28106792c7a0c&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "e2a42ae8ea99",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Hojicha and shisho lead Asian flavours shaping beverage innovation",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "From hojicha and yuzu to pandan, shiso and toasted coconut, discover five flavours creating new opportunities for beverage innovation.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/QGEXOXDOJNG4NB5YXAL2UTT4YY.jpg?auth=52039dd0f92b1cab642b5c2b1ce7c9607e5b08a241d3c2a45d673cbd37dcab24&smart=true&width=1972&height=1521"
+    },
+    {
+      "id": "8fd0457c28b4",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "The trends that have defined frozen foods in 2026",
+      "source": "Food Manufacture",
+      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/03/what-trends-have-defined-frozen-foods-in-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "",
+      "tags": [
+        "冷冻食品"
+      ],
+      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/Y6TFD6RR5VHD5AYWV62QTQSLTM.jpg?auth=61e191ea75aea61afa50952e9c124bc4939b6db4fa363a661500af940d8af4e3&smart=true&width=2207&height=1359"
+    },
+    {
       "id": "cd7f0ddbb947",
       "type": "compliance",
       "section": "data",
@@ -573,6 +837,38 @@
         "原料"
       ],
       "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/JNETNSXLAJDYHM33I6KWYK7PQA.jpg?auth=fc95d7c41c07ff4a26a1e84da4fb3bb530e6837d36d0323d9b00f6888996e533&smart=true&width=2362&height=1404"
+    },
+    {
+      "id": "203d6ab2c44f",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-02",
+      "title": "Bathead’s Ozzy Osbourne-Riffing Packaging Goes Off The Rails On A Crazy Train",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/batheads-ozzy-osbourne-riffing-packaging-goes-off-the-rails-on-a-crazy-train/",
+      "image": "📦",
+      "category": "",
+      "desc": "Bathead Bourbon’s packaging, designed in-house by partner Liquor Drip, is an ornate, elaborate homage to Ozzy Osbourne’s legacy. The post Bathead&#8217;s Ozzy Osbourne-Riffing Packaging Goes Off The Rails On A Crazy Train appeared first on DIELINE.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-4.45.01-PM.png"
+    },
+    {
+      "id": "de6196c479a8",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-02",
+      "title": "Pladis takes flagship snack brand into Easter confectionery aisle",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/02/pladis-takes-mcvities-from-biscuits-to-easter-eggs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "Pladis has unveiled McVitie’s Easter eggs ahead of Christmas, expanding the iconic biscuit brand into seasonal confectionery and highlighting the growing importance of gifting in the Easter market.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/OGFHMTRUZZESJNZAPHNXLR5E2E.jpg?auth=fa3d7caceb6134d8b4e132a7cf82aabc8b429f11cb425648baacab74626495c3&smart=true&width=1190&height=841"
     },
     {
       "id": "3ddc1cecd47d",
@@ -2261,303 +2557,6 @@
         "创新"
       ],
       "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/NFIMUPEUA5FTBEIRX7FFNIZG4Q.jpg?auth=7d8810772f0c7e498d7749948f316120cb4c28150740c9225ffe0c32cf69d4b0&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "fe68a58af9fb",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Nestlé Deep Tech Center signals new era of innovation",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/20/nestle-deep-tech-center-to-accelerate-ai-innovation-and-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Nestlé has opened a new Deep Tech Center in Switzerland to accelerate AI, robotics and personalised nutrition innovation, helping the food giant develop products faster, improve manufacturing efficiency and better meet evolving consumer needs.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/EIVUJ4AMZJHHHJVNLH5XC35VDY.webp?auth=bacd48db3cafdcabbb3ef438eaef5e7951de4bd96da05cc0952392cfb2c79cb5&smart=true&width=1180&height=811"
-    },
-    {
-      "id": "2c57b725c14d",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "The race to turn TikTok trends into supermarket sales",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/20/the-viral-food-economy-is-reshaping-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "How social media is reshaping food innovation, from Dubai chocolate to strawberry matcha, and why manufacturers should focus on consumer needs rather than chasing every viral trend.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/GE5CVJHKDZAQNJ5JIPFUW7QWOM.jpg?auth=41b1f256327c3f5d87af61764ed9024874df0f3eaacc45946dc86aabbc62b6ab&smart=true&width=2119&height=1414"
-    },
-    {
-      "id": "87073d02698f",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Nestlé Deep Tech Center signals new era of innovation",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/20/nestle-deep-tech-center-to-accelerate-ai-innovation-and-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Nestlé has opened a new Deep Tech Center in Switzerland to accelerate AI, robotics and personalised nutrition innovation, helping the food giant develop products faster, improve manufacturing efficiency and better meet evolving consumer needs.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/EIVUJ4AMZJHHHJVNLH5XC35VDY.webp?auth=bacd48db3cafdcabbb3ef438eaef5e7951de4bd96da05cc0952392cfb2c79cb5&smart=true&width=1180&height=811"
-    },
-    {
-      "id": "3375b2333ebe",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "The race to turn TikTok trends into supermarket sales",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/20/the-viral-food-economy-is-reshaping-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "How social media is reshaping food innovation, from Dubai chocolate to strawberry matcha, and why manufacturers should focus on consumer needs rather than chasing every viral trend.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/GE5CVJHKDZAQNJ5JIPFUW7QWOM.jpg?auth=41b1f256327c3f5d87af61764ed9024874df0f3eaacc45946dc86aabbc62b6ab&smart=true&width=2119&height=1414"
-    },
-    {
-      "id": "2dcf23a65108",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "The 2026 DIELINE Holiday Gift Guide: By People with Good Taste For People wit...",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/the-2026-dieline-holiday-gift-guide-by-people-with-good-taste-for-people-with-good-taste/",
-      "image": "📦",
-      "category": "",
-      "desc": "We've combed the internet for 30 top-tier gifts for the packaging and design lovers in your life. The post The 2026 DIELINE Holiday Gift Guide: By People with Good Taste For People with Good Taste appeared first on DIELINE.",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/image_from_ios_1024.jpg"
-    },
-    {
-      "id": "83623d03cc84",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Stuart Semple’s NIVA Is Finally Here, But Is It The ‘Adobe Killer’ He Promised?",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/stuart-semples-niva-is-finally-here-but-is-it-the-adobe-killer-he-promised/",
-      "image": "📦",
-      "category": "",
-      "desc": "After two years of delays, artist Stuart Semple has finally launched NIVA, the subscription-free design software formerly known as Abode. The post Stuart Semple&#8217;s NIVA Is Finally Here, But Is It The &#8216;Adobe Killer&#8217; He Promised? appeared first on DIELINE.",
-      "tags": [],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/og-image.png"
-    },
-    {
-      "id": "adbfe05e111c",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Studio Hi Ho Goes Provincial For Madeleine Butter",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/studio-hi-ho-goes-provincial-for-madeleine-butter/",
-      "image": "📦",
-      "category": "",
-      "desc": "Studio Hi Ho has developed a timeless, utilitarian identity and packaging system for Madeleine Butter that feels at once old and new. The post Studio Hi Ho Goes Provincial For Madeleine Butter appeared first on DIELINE.",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/HH_Madeleine_TheDieline_1-1.jpg"
-    },
-    {
-      "id": "b8201de44ca8",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Mojo San",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/mojo-san-2.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Branding and design for Mojo San, an Asian restaurant chain. I created a playful, character-led identity, with bold red typography and black line illustrations inspired by Japanese manga and street culture. The language runs across packaging, chopsticks, takeaway bags, signage...",
-      "tags": [
-        "日本",
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-6dbd4299-af1d-4526-99e2-f8cf2208c198.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "a4f72edf5ce5",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Easy Cider packaging design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/easy-cider-packaging-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "The Easy Cider concept draws inspiration from the story of Adam and Eve and the moment of the Fall. Its central visual elements are the snake and the apple, symbols that simultaneously evoke temptation, curiosity, and forbidden pleasures. The sinuous snake featured on the labe...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-8f20ece3-9477-4e0d-9e9f-7d5565fafafe.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "9e7ac0d0c49c",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Sweetango",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/sweetango.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Branding for Sweetango, a natural sweetener by an Israeli food-tech company. I created a rich, premium identity with deep black packaging and bold, colorful art direction that makes a healthier alternative feel indulgent. The range spans sweetener jars, pudding mixes, spreads ...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-6d03a20e-f178-4e3a-bfcf-27c5c01e99f5.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "cd3b73bcf473",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Don Cherry vermut",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/don-cherry-vermut.html",
-      "image": "📦",
-      "category": "",
-      "desc": "When designing the packaging for DON Cherry Vermouth, the aim was to create a youthful, bold and contemporary visual identity that breaks with the traditional look of vermouths. The vibrant turquoise and cherry-red colours, the bold typography and the retro-style illustrations...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-55f2d4ab-14fd-4d5d-bf54-74ceae765c12.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "9820ad5d12dd",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Papagi Pet Food Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/papagi-pet-food-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Project Overview We designed two resealable stand-up pouches for Papagi, a pet food brand offering a diverse range of pet nutrition products. Created separately for dogs and cats, these two packages house Papagi’s functional food formulas—crafted to support pets&#8217; overall...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-04f549a5-a09f-41f3-90c4-dcbc161b4781.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "54f15e6e4b7c",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Leftovers: Ferrero Rocher spices up the holidays | Jeni’s scoops red pepper j...",
-      "source": "Food Dive",
-      "sourceUrl": "https://www.fooddive.com/news/ferrero-rocher-squares-spice-jenis-red-pepper-jelly-pepsi-drips-syrups/875307/",
-      "image": "📊",
-      "category": "",
-      "desc": "The brand's chocolate squares line is launching its first limited-edition flavor with cinnamon spice, and PepsiCo expands dirty soda mixes for restaurants.",
-      "tags": [],
-      "_imageUrl": "https://imgproxy.divecdn.com/tpj1bqBnGG6tLeqci9SiWpgCc-zZ0za770gGeedDYwo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9GZXJyZXJvLVJvY2hlci1Ib2xpZGF5LVByZXNzLVJlbGVhc2UtSGVyby1Bc3NldC0xMC0yOC0yMDI2LmpwZw==.webp"
-    },
-    {
-      "id": "b752520c187a",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "PepsiCo improves deforestation-free sourcing for key commodities",
-      "source": "Food Dive",
-      "sourceUrl": "https://www.fooddive.com/news/pepsico-improves-deforestation-free-sourcing-for-key-commodities/875130/",
-      "image": "📊",
-      "category": "",
-      "desc": "The Doritos maker sourced 94% of ingredients such as palm oil and sugar cane without forest clearance in 2025, up from 90% the year before.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://imgproxy.divecdn.com/BcN9CvFWYIM2SocxWYoEIuubDtLqKYQ2ytChpoNXqJM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcxNjU1NDI1LmpwZw==.webp"
-    },
-    {
-      "id": "8066a3f4f417",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "Why relaxation could be the next functional beverage frontier",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/20/relaxation-drinks-the-next-functional-beverage-frontier/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Recess co-CEO Kyle Thomas explores the growth opportunity for relaxation beverages, changing consumer habits and the potential for the category to follow energy drinks.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/LMGBAIEM5VHGNP5SRWDUNL3VWY.jpg?auth=991fb9017e767c61bd6c43035d879a89726afee79a3591abacc2ca0d2186d57a&smart=true&width=2048&height=1366"
-    },
-    {
-      "id": "178868448807",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-20",
-      "title": "New beverage launches: Smirnoff, Spacegoods, Radnor Hills and more...",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/20/new-drinks-launches-smirnoff-spacegoods-radnor-hills/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Discover the latest drinks launches, including Smirnoff's espresso martini pack, Deadclear alcohol-free beer, Spacegoods functional coffee and Radnor+.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/LW537EZLHJC6BE3FI5MSKUCGNQ.jpg?auth=c8442526b1ef7c193be62eb14c0e8f15d9a5d821b9a03e077fe28ffa6c72395c&smart=true&width=6230&height=4153"
-    },
-    {
-      "id": "7a03fb64a158",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-19",
-      "title": "Hershey takes festive treats beyond chocolate",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/19/hershey-expands-festive-range-with-sweets-and-snacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Hershey unveils festive range blending nostalgia, innovation and seasonal snacking. From Grinch-themed chocolates to sweet-and-salty snack mixes, the confectionery giant is tapping into key holiday trends as competition for Christmas shoppers heats up.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/HU2RVASY45FHLFRGR5GXV2IS3Y.jpg?auth=3bffa08395d5e14d2ed78dc019dc7318befeb68799bf40fb534be5ef5d378063&smart=true&width=4824&height=3000"
-    },
-    {
-      "id": "6ef0e238f4ce",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-19",
-      "title": "How GLP-1s are accelerating dairy protein demand",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/19/arla-danone-glp-1s-drive-dairy-protein-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "GLP-1 drugs are driving demand for dairy proteins, particularly whey. Companies such as Danone, Yili, Arla and Saputo have pointed to GLP-1s as a demand driver. Yet products explicitly declaring suitability for GLP-1 users are rare. GLP-1s did not create this demand, but merel...",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/RJKEMIKHRVC5DBGIREVHYZRJ2A.jpg?auth=f18d5755a47d10cb519cbef8fa2f443e3104d09c0fcc719c787241a81129d49d&smart=true&width=2386&height=1256"
     }
   ]
 }
