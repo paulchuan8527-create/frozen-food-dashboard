@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-03",
-    "version": 1796337371,
+    "updated": "2026-12-04",
+    "version": 1796385185,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -336,6 +336,137 @@
       }
     },
     {
+      "id": "ea11e00566bb",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "Policy Picks: NZ dairy, fermentation and US midterms",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/04/policy-picks-nz-dairy-fermentation-and-us-midterms/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "NZ dairy, fermentation and US midterms feature in this edition of Policy Picks",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/57DXSFLUINA6DAJKZSCZ6SCDHA.jpg?auth=eca6a35fe13212cbaff9c8f6cdc2907885eee04bc59f0d17b8bf976b2744f7a2&smart=true&width=2217&height=1352"
+    },
+    {
+      "id": "598e72b74ffb",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "SLOW HEAT — Fragrance | MELT",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/slow-heat-fragrance-melt.html",
+      "image": "📦",
+      "category": "",
+      "desc": "ENG SLOW HEAT is a fragrance concept developed under the brand MELT, exploring the relationship between warmth, sensuality and the beauty of imperfection. Inspired by the sensation of heat melting solid forms, the project translates this experience into a sculptural perfume bo...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-d9e246c9-2de2-4173-8a08-1368c68c4344.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "8b1ae16c33ec",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "De Koffiejongens – Evolving an Online Coffee Brand for Retail",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/de-koffiejongens-evolving-an-online-coffee-brand-for-retail.html",
+      "image": "📦",
+      "category": "",
+      "desc": "De Koffiejongens started as an online coffee subscription brand, but its expansion into retail called for a packaging identity that could stand out on shelf without losing the recognition and personality its existing customers loved. Never Thought Studio approached the challen...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2e0ef57f-f682-472a-b2ea-e451ccdb539e.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "9a0cda00dd29",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "Kingdom & Sparrow shake up the M&S Marksologist Stirred Range",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/kingdom-sparrow-shake-up-the-ms-marksologist-stirred-range.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Marks &#38; Spencer approached us with the ambition to elevate their Marksologist pre-mixed cocktail offering through the creation of a dedicated, premium ‘Stirred’ sub-range within their established Marksologist brand. The challenge was to bring the range together under one s...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-6ff4a6a4-1074-43a1-8c46-f701237af052.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "6e5a278a4489",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "Art Bakery — The Art of Simple Baking",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/art-bakery-the-art-of-simple-baking.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Art Bakery is a frozen food brand from Almaty, Kazakhstan, with a simple ambition: to make freshly baked pastries an effortless part of everyday life. The packaging design for its croissant range translates this idea into a playful geometric visual language. Stripes, diamonds ...",
+      "tags": [
+        "冷冻食品",
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-34c123c6-79a2-4ea2-a653-d79d4a846645.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "676f5e2dcc76",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "Quincessence Gin Label Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/quincessence-gin-label-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Quincessence is a unique, artisanal gin crafted with quince. Its label design reflects its distinctive flavor profile a blend of tradition and a desire for innovation. The harmony of purple and gold alludes to the duality of the taste: a tart, citrusy character balanced by a s...",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-971ac443-bf50-46cc-ace9-3b46568c7056.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "b25021a03638",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "New beverage launches: Luxury Champagne to functional energy",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/04/new-drinks-launches-whisky-rtds-kombucha-and-cola/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "",
+      "tags": [],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/O5JNGJGHYFH6BGTPGCURUYSI5I.jpg?auth=5dd8408a2194b3312403b3af67bc2d23188f6e5ed5cc4db8a51bba5eeafbd8dc&smart=true&width=1126&height=748"
+    },
+    {
+      "id": "29867f9f3d28",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "Afendis and Davidson Kempner take majority stake in German ingredients firm",
+      "source": "Food Manufacture",
+      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/04/afendis-and-davidson-kempner-invest-into-german-ingredients-firm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/WH62RV5JXFBIXBVF3I4Y4SVFCQ.jpg?auth=ffc23c60bc6882f551e87fa331b0f98008cbf1cfd2022a72a257446a0801d2a7&smart=true&width=2120&height=1415"
+    },
+    {
       "id": "8fcbbb8b1acd",
       "type": "report",
       "section": "data",
@@ -598,6 +729,21 @@
         "冷冻食品"
       ],
       "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/Y6TFD6RR5VHD5AYWV62QTQSLTM.jpg?auth=61e191ea75aea61afa50952e9c124bc4939b6db4fa363a661500af940d8af4e3&smart=true&width=2207&height=1359"
+    },
+    {
+      "id": "8c4fa41425d3",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-03",
+      "title": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Hershey’s $2.8 billion acquisition of Built Brands expands its protein snack portfolio as food companies pursue fast-growing brands and functional snacking.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/NPNGYTKBOBDFTIMEQLJAZC5FR4.jpg?auth=92d713acaa519cc02480a86c622b6afe84d1cdb6b99ae22ca4c1e148a0e84c83&smart=true&width=4000&height=3000"
     },
     {
       "id": "cd7f0ddbb947",
@@ -2412,151 +2558,6 @@
       "desc": "Creme d’Or and Dr Seuss Enterprises launch Cat in the Hat Christmas treats ahead of the iconic character’s big-screen return. The festive confectionery range taps into licensing, nostalgia and seasonal gifting trends.",
       "tags": [],
       "_imageUrl": "https://www.foodnavigator.com/resizer/v2/NEDSPGJIFVDSTAU4EXDMQDZLAY.jpg?auth=4768d9ae5002054e15de3c93217f889b1189df8d9119f2d3178ab8f4c270f766&smart=true&width=3331&height=2130"
-    },
-    {
-      "id": "f90583ee14fe",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Why Welch’s Fruit Snacks won’t hijack its viral TikTok fandom",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/23/welchs-fruit-snacks-taps-fan-created-tiktok-lore-to-drive-organic-engagement/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From “Raspberry #1 Fan” to fan accounts devoted to the fan accounts themselves, Welch’s Fruit Snacks is seeing how organic audience-created content can amplify brand reach and engagement without sacrificing authenticity.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/2I3SUDT55RHFPJMM5EZLZQAGFY.png?auth=44ac45203ddb2d1e76d711b6ef82c2034d041761c743338a21d15f46f4793715&smart=true&width=2973&height=1739"
-    },
-    {
-      "id": "8bd68bf39aea",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Mars’ $22.4 million mint initiative reflects growing focus on supply-chain re...",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/23/mars-224m-mint-initiative-reflects-shift-in-ingredient-sourcing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Mars’ $22.4 million investment in its mint program signals a growing cross-industry focus on supply chain resilience, bringing together farmers, ingredient suppliers and food manufacturers to strengthen sourcing strategies.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/GKHZ3L42SJEEXBTELUWUP23QXI.jpg?auth=2aa362be2350a4329e883d33dd1302d331863f4d6cee39cc2a52ded6aef5753b&smart=true&width=4000&height=1868"
-    },
-    {
-      "id": "dea4f234c844",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Fermented black gram cream targets clean-label functionality",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/23/fermented-black-gram-cream-targets-clean-label-functionality/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "New Zealand food tech firm Andfoods targets taste and application gaps with dairy-free cream made from fermented black gram.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/Q6ZHWKPFOVGPTJ35RJ3YUP6RRA.jpg?auth=03363158d0a1fe04fe20d7118b4f4cf5b0d36397e7aa138871a0056730df390f&smart=true&width=8192&height=5464"
-    },
-    {
-      "id": "22953b56a47a",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Cat in the Hat film inspires festive treats",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/23/cat-in-the-hat-inspires-creme-dor-christmas-confectionery/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Creme d’Or and Dr Seuss Enterprises launch Cat in the Hat Christmas treats ahead of the iconic character’s big-screen return. The festive confectionery range taps into licensing, nostalgia and seasonal gifting trends.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/NEDSPGJIFVDSTAU4EXDMQDZLAY.jpg?auth=4768d9ae5002054e15de3c93217f889b1189df8d9119f2d3178ab8f4c270f766&smart=true&width=3331&height=2130"
-    },
-    {
-      "id": "42ce47f424c3",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Mars’ $22.4 million mint initiative reflects growing focus on supply-chain re...",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/23/mars-224m-mint-initiative-reflects-shift-in-ingredient-sourcing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Mars’ $22.4 million investment in its mint program signals a growing cross-industry focus on supply chain resilience, bringing together farmers, ingredient suppliers and food manufacturers to strengthen sourcing strategies.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/GKHZ3L42SJEEXBTELUWUP23QXI.jpg?auth=2aa362be2350a4329e883d33dd1302d331863f4d6cee39cc2a52ded6aef5753b&smart=true&width=4000&height=1868"
-    },
-    {
-      "id": "00d451ac110d",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Christmas unwrapped: Mr Kipling, American Pecans, Paul and Higgidy reveal fes...",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/23/christmas-2026-npd-mr-kipling-american-pecans-paul-and-more/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Discover Christmas 2026 bakery and snack launches from Mr Kipling, Crumbl, PAUL, Higgidy, Target and more, spanning festive flavours, gifting and indulgence.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/F25HRKQ2NBCBDJFMW3MVLXQB5A.jpg?auth=acdae1dc5b5d82677ec364d35e21c8cee9869599a88772dd5d4ce281edfd205d&smart=true&width=2120&height=1414"
-    },
-    {
-      "id": "9cd19083de0e",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "From concept to shelf: The trends reshaping future beverages",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/23/from-concept-to-shelf-the-trends-reshaping-future-beverages/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Discover the trends, innovations and consumer shifts shaping the drinks industry at Future Beverage 2027, from functional drinks to emerging occasions and new market opportunities.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/NFIMUPEUA5FTBEIRX7FFNIZG4Q.jpg?auth=7d8810772f0c7e498d7749948f316120cb4c28150740c9225ffe0c32cf69d4b0&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "1c6df5ae9d98",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Mars’ $22.4 million mint initiative reflects growing focus on supply-chain re...",
-      "source": "Food Manufacture",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/23/mars-224m-mint-initiative-reflects-shift-in-ingredient-sourcing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Mars’ $22.4 million investment in its mint program signals a growing cross-industry focus on supply chain resilience, bringing together farmers, ingredient suppliers and food manufacturers to strengthen sourcing strategies.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/GKHZ3L42SJEEXBTELUWUP23QXI.jpg?auth=2aa362be2350a4329e883d33dd1302d331863f4d6cee39cc2a52ded6aef5753b&smart=true&width=4000&height=1868"
-    },
-    {
-      "id": "a255da0f5c5e",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "From concept to shelf: The trends reshaping future beverages",
-      "source": "Food Manufacture",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/23/from-concept-to-shelf-the-trends-reshaping-future-beverages/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Discover the trends, innovations and consumer shifts shaping the drinks industry at Future Beverage 2027, from functional drinks to emerging occasions and new market opportunities.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/NFIMUPEUA5FTBEIRX7FFNIZG4Q.jpg?auth=7d8810772f0c7e498d7749948f316120cb4c28150740c9225ffe0c32cf69d4b0&smart=true&width=2121&height=1414"
     }
   ]
 }
