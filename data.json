@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-04",
-    "version": 1796385185,
+    "updated": "2026-12-05",
+    "version": 1796446690,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -465,6 +465,153 @@
         "原料"
       ],
       "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/WH62RV5JXFBIXBVF3I4Y4SVFCQ.jpg?auth=ffc23c60bc6882f551e87fa331b0f98008cbf1cfd2022a72a257446a0801d2a7&smart=true&width=2120&height=1415"
+    },
+    {
+      "id": "daeb55d1014b",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "What will be the biggest procurement challenges for food in 2027?",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/04/biggest-procurement-challenges-for-food-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Climate volatility, AI, cyber security, geopolitical shocks - 2027 is likely to pose many challenges for food and beverage when it comes to procurement. What are the biggest that the sector faces, and what must it do to meet them?",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/LODOFXNUXZGRVIN5Q2UFB4TGNI.jpg?auth=eeb58e30d315c0f175202ceff246dd198f010dc97f08a2c809de1289742eb2f3&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "b6ebcd0e0c63",
+      "type": "compliance",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "US school meal overhaul could spark race to reformulate",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/04/us-school-meal-changes-put-food-makers-on-notice/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "⚖️",
+      "category": "",
+      "desc": "USDA’s proposed school meal standards could spur food reformulation as manufacturers face new protein, whole-grain, sugar and ingredient requirements.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/HW4NXAEU3ZES5IJOQFCOS6SXJ4.jpg?auth=843475290d73142d060054c3deace7f8c73369e0b37f0b9f9dfafcba2942f3b8&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "706075b4925f",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "What’s next for Guinness? Inside Diageo’s Project Comet",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/04/whats-next-for-guinness-inside-diageos-project-comet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Diageo CEO Dave Lewis has teased a new Guinness launch, codenamed Project Comet. What could the innovation mean for the stout brand?",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/AEFCBZBHY5EMDC63PIYIXMKX5E.jpg?auth=c6e17c64ec51c3f40a0f4bbe0baa65d9580c0b938ee294e36cf1c07d80330c24&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "3e6c69185056",
+      "type": "compliance",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "US school meal overhaul could spark race to reformulate",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/04/us-school-meal-changes-put-food-makers-on-notice/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "⚖️",
+      "category": "",
+      "desc": "USDA’s proposed school meal standards could spur food reformulation as manufacturers face new protein, whole-grain, sugar and ingredient requirements.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/HW4NXAEU3ZES5IJOQFCOS6SXJ4.jpg?auth=843475290d73142d060054c3deace7f8c73369e0b37f0b9f9dfafcba2942f3b8&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "57e438e1b97c",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "What’s next for Guinness? Inside Diageo’s Project Comet",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/04/whats-next-for-guinness-inside-diageos-project-comet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Diageo CEO Dave Lewis has teased a new Guinness launch, codenamed Project Comet. What could the innovation mean for the stout brand?",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/AEFCBZBHY5EMDC63PIYIXMKX5E.jpg?auth=c6e17c64ec51c3f40a0f4bbe0baa65d9580c0b938ee294e36cf1c07d80330c24&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "5efa23247441",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "JBS launches Oman meat venture in $150M deal",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/04/jbs-has-invested-150m-into-a-new-meat-venture-in-oman/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/DFEQC7SMIFC43O5BBAMOTNJBPU.jpg?auth=ac9391eae49a5e13175d6341a275ca068714c197951b81894195be874b82e21d&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "f9a560b3bbbc",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "Queen Anne’s First Redesign in 20 Years Puts the Cherry Center Stage",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/queen-annes-first-redesign-in-20-years-puts-the-cherry-center-stage/",
+      "image": "📦",
+      "category": "",
+      "desc": "CBX gives Queen Anne its first full redesign in more than 20 years, keeping the classic script and putting a glossy, chocolate-dipped cherry front and center. The post Queen Anne&#8217;s First Redesign in 20 Years Puts the Cherry Center Stage appeared first on DIELINE.",
+      "tags": [],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/CBX-Queen_Anne-Renders-260731-01-scaled.jpg"
+    },
+    {
+      "id": "c7afa5715a3b",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "What’s next for Guinness? Inside Diageo’s Project Comet",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/04/whats-next-for-guinness-inside-diageos-project-comet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Diageo CEO Dave Lewis has teased a new Guinness launch, codenamed Project Comet. What could the innovation mean for the stout brand?",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/AEFCBZBHY5EMDC63PIYIXMKX5E.jpg?auth=c6e17c64ec51c3f40a0f4bbe0baa65d9580c0b938ee294e36cf1c07d80330c24&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "adfde2e9b58a",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-04",
+      "title": "Asda pulls frozen fish products over cooking instructions blunder",
+      "source": "Food Manufacture",
+      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/04/asda-recalls-frozen-fish-products-over-cooking-instructions-gaffe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "",
+      "tags": [
+        "冷冻食品"
+      ],
+      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/HQM5BG3FCRB4POLI6I7C2FADVU.jpg?auth=c28a9fe1aea4021bd29ef83f271c98b741f57b520a179fdd654f8a169f5389c9&smart=true&width=2121&height=1414"
     },
     {
       "id": "8fcbbb8b1acd",
@@ -2415,149 +2562,6 @@
         "包装"
       ],
       "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-49dc9d13-4bdb-4b69-8cef-8362c311b82f.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "b9c6d326f379",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-24",
-      "title": "Greendrops Herbal Lozenge Box Series",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/greendrops-herbal-lozenge-box-series.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Agency: TDN Creative Location: Istanbul, Türkiye Project Type: Produced, Commissioned Work Client: Greendrops Packaging Contents: Herbal lozenges (drops) with zinc and vitamin C Packaging Substrate / Materials: Folding carton boxes Project Overview Greendrops is a line of herb...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-7a7932f1-1224-4427-81f7-1bbea4c539d7.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "285e2226a50a",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-24",
-      "title": "How a pasta chip is cracking the snack aisle",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/24/how-tantos-puffed-pasta-chips-is-disrupting-the-us-snack-aisle/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Tantos has sold over 600,000 bags of puffed pasta chips. Co-founder Sean Knecht reveals the manufacturing, retail and financial challenges of creating a new snack category.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/YFYVIYEMUFGLBOZTNCXP7W4AZE.jpg?auth=691fc9c2293aa985802afbfcd0e09e1d1b00f877b7249686a59890021d20955b&smart=true&width=750&height=500"
-    },
-    {
-      "id": "e76479157dc6",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-24",
-      "title": "Why Mondelēz’s unwanted brands make sense for Princes",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/24/princes-mondelez-80m-deal-the-strategy-behind-the-acquisition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Why Princes is buying four French bakery and snack brands from Mondelēz for €80m, and the opportunities and risks behind its European expansion.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/4524ROWJJFAADPMCUD2RQNJFVU.jpg?auth=723c94da609d4b96226131569d8543fd2ea24044ef3337aeb7f0b131cf55649b&smart=true&width=2120&height=1414"
-    },
-    {
-      "id": "6a855688375b",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-24",
-      "title": "South Africa’s superfoods: Can untapped gold turn a profit?",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/24/south-africas-superfoods-baobab-marula-and-rooibos/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Can South Africa turn baobab, marula, rooibos and ancient grains into profitable food ingredients? We examine innovation, export growth and commercial barriers.",
-      "tags": [
-        "创新",
-        "原料"
-      ],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/K4TW7TB2R5JVJJ7NIG7Z6BKYCI.jpg?auth=71da8be74b555070eb0a7e9f84fd79a03a410cd225c30a0b30c2514aaff3e8fb&smart=true&width=849&height=565"
-    },
-    {
-      "id": "7c4b89a569f0",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-24",
-      "title": "Beyond the gym: Why creatine is finding its way into everyday beverages",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/24/beyond-the-gym-creatines-move-into-everyday-drinks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Creatine is moving beyond the gym and into functional coffee and soft drinks. Explore the opportunities and formulation challenges for beverage brands.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/FR356VPORJCBPDZMLGKGIBK2FY.jpg?auth=742b41b0d5be8304c6a12a1992872002d1d203579522a68e671d03c2cfea1984&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "681a7b87b80c",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-24",
-      "title": "South Africa’s superfoods: Can untapped gold turn a profit?",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/24/south-africas-superfoods-baobab-marula-and-rooibos/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Can South Africa turn baobab, marula, rooibos and ancient grains into profitable food ingredients? We examine innovation, export growth and commercial barriers.",
-      "tags": [
-        "创新",
-        "原料"
-      ],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/K4TW7TB2R5JVJJ7NIG7Z6BKYCI.jpg?auth=71da8be74b555070eb0a7e9f84fd79a03a410cd225c30a0b30c2514aaff3e8fb&smart=true&width=849&height=565"
-    },
-    {
-      "id": "76e5cfd110d4",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-24",
-      "title": "Coca-Cola bottler placed under EU antitrust investigation",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/24/eu-launches-antitrust-probe-into-coca-cola-bottler-ccep/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "The European Commission has launched an in-depth antitrust investigation into Coca-Cola Europacific Partners (CCEP) over concerns it may have restricted cross-border trade in Europe's soft drinks market",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/FX565LECHRFD3OOZ4V7QUSQG2A.jpg?auth=696f5275c98bff1fd830c168ff69c02dbf7a9f88a1089ace415fdcb8a29f0386&smart=true&width=2000&height=1498"
-    },
-    {
-      "id": "d13b288f8159",
-      "type": "compliance",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Concerns raised over food safety in new UK-EU pact",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/11/23/how-will-the-sps-agreement-impact-food-and-drink/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "⚖️",
-      "category": "",
-      "desc": "",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/IN4XZDAIU5BU7GSBH6HKOTDYTM.jpg?auth=610b614ecd34773c251477675622c3e0ada269f1ce7f854c6ce214930ef56672&smart=true&width=8192&height=4320"
-    },
-    {
-      "id": "38a558215108",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-23",
-      "title": "Cat in the Hat film inspires festive treats",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/23/cat-in-the-hat-inspires-creme-dor-christmas-confectionery/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Creme d’Or and Dr Seuss Enterprises launch Cat in the Hat Christmas treats ahead of the iconic character’s big-screen return. The festive confectionery range taps into licensing, nostalgia and seasonal gifting trends.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/NEDSPGJIFVDSTAU4EXDMQDZLAY.jpg?auth=4768d9ae5002054e15de3c93217f889b1189df8d9119f2d3178ab8f4c270f766&smart=true&width=3331&height=2130"
     }
   ]
 }
