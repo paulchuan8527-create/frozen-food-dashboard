@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-08",
-    "version": 1796719946,
+    "updated": "2026-12-09",
+    "version": 1796804311,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -336,6 +336,40 @@
       }
     },
     {
+      "id": "00d47d303f88",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "2025–26 review II: Five forces reshaping the food operating landscape",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/09/202526-review-ii-five-forces-reshaping-the-food-operating-landscape/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Climate risks, regulatory changes and new technologies are pushing food manufacturers to rethink how they source ingredients, develop products and run their businesses.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/A4T2IT3QYNBPLB42ASVJDXHLW4.jpg?auth=e433d98e5354a1ec22229005edb35c66237e119601875433ff8afa6590d77fa9&smart=true&width=2122&height=1412"
+    },
+    {
+      "id": "498e2b0b4760",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "2025–26 review II: Five forces reshaping the food operating landscape",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/09/202526-review-ii-five-forces-reshaping-the-food-operating-landscape/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Climate risks, regulatory changes and new technologies are pushing food manufacturers to rethink how they source ingredients, develop products and run their businesses.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/A4T2IT3QYNBPLB42ASVJDXHLW4.jpg?auth=e433d98e5354a1ec22229005edb35c66237e119601875433ff8afa6590d77fa9&smart=true&width=2122&height=1412"
+    },
+    {
       "id": "64342b77f11b",
       "type": "packaging",
       "section": "packaging",
@@ -472,6 +506,142 @@
       "_imageUrl": "https://www.beveragedaily.com/resizer/v2/5R47OT3LXNFGFEK5TX7OABD5UU.jpg?auth=b9fe4414154c694fbabda9f977d7dd4a6769d870ed33a952547f53b536030ec5&smart=true&width=2121&height=1414"
     },
     {
+      "id": "ba8cbfbcbe95",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "China’s grip on food ingredient supply: How vulnerable is Europe?",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/08/eu-china-trade-tension-exposes-ingredient-risks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Europe's food industry is heavily reliant on Chinese ingredient supplies, leaving manufacturers exposed as EU-China trade tensions escalate and supply chain risks grow",
+      "tags": [
+        "中国市场",
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/L2YUHZ3BUNEELHPMJEJSUACVEE.jpg?auth=20a9b058ced1471d6d09e2b06ab431701fdd4a1115ab30facbdfca7b2a1dbb70&smart=true&width=2787&height=1075"
+    },
+    {
+      "id": "ddb5805598db",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "Danone USA, Mars launch regenerative dairy partnership",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/08/danone-usa-mars-launch-5-year-regenerative-dairy-partnership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Danone USA and Mars' five-year pilot program will implement regenerative agriculture practices across two farms that supply milk and cream for its products.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/MSE55U7BBVFYTBM6LFTQJ65HOA.jpg?auth=399b4fd727fecb88462031e8d2879d80fc93fcadb1f8bef905a61e111b0826d8&smart=true&width=1500&height=1000"
+    },
+    {
+      "id": "c1b054d315cf",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "China’s grip on food ingredient supply: How vulnerable is Europe?",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/08/eu-china-trade-tension-exposes-ingredient-risks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Europe's food industry is heavily reliant on Chinese ingredient supplies, leaving manufacturers exposed as EU-China trade tensions escalate and supply chain risks grow",
+      "tags": [
+        "中国市场",
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/L2YUHZ3BUNEELHPMJEJSUACVEE.jpg?auth=20a9b058ced1471d6d09e2b06ab431701fdd4a1115ab30facbdfca7b2a1dbb70&smart=true&width=2787&height=1075"
+    },
+    {
+      "id": "0353156055de",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "Danone USA, Mars launch regenerative dairy partnership",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/08/danone-usa-mars-launch-5-year-regenerative-dairy-partnership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Danone USA and Mars' five-year pilot program will implement regenerative agriculture practices across two farms that supply milk and cream for its products.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/MSE55U7BBVFYTBM6LFTQJ65HOA.jpg?auth=399b4fd727fecb88462031e8d2879d80fc93fcadb1f8bef905a61e111b0826d8&smart=true&width=1500&height=1000"
+    },
+    {
+      "id": "9d1f9c0dd89f",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "Cumin Club’s New Packaging Goes Bold and Colorful",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/cumin-clubs-new-packaging-goes-bold-and-colorful/",
+      "image": "📦",
+      "category": "",
+      "desc": "Cumin Club’s new look, courtesy of Alyzeh Rizvi and Sean Morse, goes for a bolder, more colorful presentation, with appetizing food photography. The post Cumin Club&#8217;s New Packaging Goes Bold and Colorful appeared first on DIELINE.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/A7405821-scaled.jpeg"
+    },
+    {
+      "id": "1384e09042ea",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "Kem — Biotech Beauty & Skincare Packaging",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/kem-biotech-beauty-skincare-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Kem is a London-based beauty brand where skincare, makeup, and biotechnology come together. We were commissioned to create a brand identity and packaging system capable of commanding shelf presence across a wide range of product formats — from narrow lip-gloss tubes to body sc...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-7934da64-7027-4c01-9b5d-17358196c55a.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "006faccb42e3",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "Nutrabolt elevates former Hershey exec to CEO",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/nutrabolt-ceo-transition-bloom-c4/876662/",
+      "image": "📊",
+      "category": "",
+      "desc": "Andrew Archambault replaces Doss Cunningham, who is moving into an executive chairman role to focus on growth and innovation.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://imgproxy.divecdn.com/GaX7-8zOscPQqg8QHzdwNyV1WmcEkDkyHT8YR8MiC2c/g:nowe:0:254/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAyODg3NTk2LmpwZw==.webp"
+    },
+    {
+      "id": "194cdfd7d7da",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-08",
+      "title": "MorningStar Farms shows plant-based meat hasn’t been put out to pasture",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/Mars-morningstar-farms-plant-based-meat/831688/",
+      "image": "📊",
+      "category": "",
+      "desc": "More than 50 years after its founding, the Mars-owned brand is refreshing its packaging and changing some ingredients while touting its longevity.",
+      "tags": [
+        "植物基",
+        "包装",
+        "原料"
+      ],
+      "_imageUrl": "https://imgproxy.divecdn.com/kcefDeWhtojNWk2UebQB2apeEiTRWJWNf13hPhL_UmI/g:nowe:472:280/c:2107:1190/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NU0ZfREJQX1BhY2tFdm8tZm90b3ItMjAyNjA5MjkxNTQwNDMuanBn.webp"
+    },
+    {
       "id": "d08ee320b50b",
       "type": "packaging",
       "section": "packaging",
@@ -549,6 +719,23 @@
         "创新"
       ],
       "_imageUrl": ""
+    },
+    {
+      "id": "a3483d138d88",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-07",
+      "title": "Hershey takes minority stake in unrelated ice cream maker Hershey Creamery",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/Hershey-ice-cream-minority-stake-private-equity/876536/",
+      "image": "📊",
+      "category": "",
+      "desc": "The snacking giant is making the investment as the smaller frozen treats manufacturer is set to be acquired by a PE firm.",
+      "tags": [
+        "冷冻食品"
+      ],
+      "_imageUrl": "https://imgproxy.divecdn.com/9tRm1Y5ChAIrbDAt9CSgJwqrP18ORPy3F2piPIElLpw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00NTIyMzUwMTRfOHFBM1FpdC5qcGc=.webp"
     },
     {
       "id": "15f003cd20b4",
@@ -2382,185 +2569,6 @@
         "包装"
       ],
       "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-6d00336c-3220-4f26-9902-2e0eb6e38aef.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "ab6ab1b9bf5e",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Zegmuss Cigar Band Series",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/zegmuss-cigar-band-series.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Agency: TDN Creative Location: Istanbul, Türkiye Project Type: Produced, Commissioned Work Client: Zegmuss Packaging Contents: Hand-made Dominican premium cigars Packaging Substrate / Materials: Cigar bands and foot bands Project Overview Zegmuss is a premium cigar brand aimed...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-7ce47f6e-765e-43c0-826e-ac155aacc1fa.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "a77ce08fcad0",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Oz Botanical CBD Oil Boxes and Gift Set",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/oz-botanical-cbd-oil-boxes-and-gift-set.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Agency: TDN Creative Location: Istanbul, Türkiye Project Type: Produced, Commissioned Work Client: Oz Botanical Packaging Contents: Full spectrum CBD oils Packaging Substrate / Materials: Folding cartons, drawer gift box, amber glass dropper bottles Project Overview Oz Botanic...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-f7f30e32-dad7-4c1e-9752-34de42a1e7ee.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "047e20f32bac",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Mellona Kids Honey and Strawberry Honey Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/mellona-kids-honey-and-strawberry-honey-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Agency: TDN Creative Location: Istanbul, Türkiye Project Type: Conceptual Design Client: Mellona Packaging Contents: Banana flower honey for children, strawberry flower honey Packaging Substrate / Materials: Inverted squeeze bottle with label, jar with label and navy lid Proje...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-6654f985-d9c8-48ae-add6-420ef9bf3611.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "5c7607cf5a84",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Greenlabel Herbal Shampoo and Natural Soap Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/greenlabel-herbal-shampoo-and-natural-soap-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Agency: TDN Creative Location: Istanbul, Türkiye Project Type: Produced, Commissioned Work Client: Greenlabel Packaging Contents: Herbal shampoos, natural hand and body soaps Packaging Substrate / Materials: Translucent dark green bottles with transparent labels, illustrated s...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-69426ab7-2c0d-43e3-bfb2-4758dcbf7409.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "cc7862c86e21",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "5 emerging GLP-1 trends that F&B needs to know about",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/25/five-food-and-drink-trends-emerging-from-glp-1-use/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "New Bramble Intelligence and NielsenIQ data reveals how GLP-1 users are reshaping grocery spending, from convenience foods and hot chocolate to declining chocolate and fizzy drinks",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/JO7KKBK2EZGGXEXZ4EAD45JNP4.jpg?auth=558fcc380b76dfc47e03cb5a6a8e645a9824366a8509050ee663da6359804c36&smart=true&width=2122&height=1412"
-    },
-    {
-      "id": "9e8657326f03",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Food waste: The industry’s untapped goldmine",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/25/food-waste-goldmine-unlocking-billions-in-hidden-value/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Food waste is becoming a major business opportunity. From upcycled ingredients and alternative proteins to natural extracts and fibres, manufacturers are unlocking new revenue streams from production side streams once considered waste.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/IV5MRYSOVFENPLULXJI5RU6AVQ.jpg?auth=b156b3a3d3edf4e4b79f3e02758f197929d04d5188a91846614695bad77ef803&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "91593b7e04d8",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "5 emerging GLP-1 trends that F&B needs to know about",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/25/five-food-and-drink-trends-emerging-from-glp-1-use/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "New Bramble Intelligence and NielsenIQ data reveals how GLP-1 users are reshaping grocery spending, from convenience foods and hot chocolate to declining chocolate and fizzy drinks",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/JO7KKBK2EZGGXEXZ4EAD45JNP4.jpg?auth=558fcc380b76dfc47e03cb5a6a8e645a9824366a8509050ee663da6359804c36&smart=true&width=2122&height=1412"
-    },
-    {
-      "id": "417877ff60de",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Food waste: The industry’s untapped goldmine",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/25/food-waste-goldmine-unlocking-billions-in-hidden-value/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Food waste is becoming a major business opportunity. From upcycled ingredients and alternative proteins to natural extracts and fibres, manufacturers are unlocking new revenue streams from production side streams once considered waste.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/IV5MRYSOVFENPLULXJI5RU6AVQ.jpg?auth=b156b3a3d3edf4e4b79f3e02758f197929d04d5188a91846614695bad77ef803&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "58d5e82688d4",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "McCormick proposes Colman’s mustard sale to resolve UK concerns over Unilever...",
-      "source": "Food Dive",
-      "sourceUrl": "https://www.fooddive.com/news/Mccormick-unilever-merger-antitrust-regulator/875743/",
-      "image": "📊",
-      "category": "",
-      "desc": "A market regulator previously warned the transaction risks harming competitors in dry ingredients and sauces.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://imgproxy.divecdn.com/LGc3k0XsOcztdQ1MDM25MCoqk8ON_qISx787Y_08lVA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMzAzMS5qcGc=.webp"
-    },
-    {
-      "id": "7d9ebf4231e4",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "GLP-1: Is snacking the next big drinks occasion?",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/25/glp-1-could-drinks-become-the-new-snack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "GLP-1 medications are changing eating habits, creating new possibilities for beverage brands in snacking, functional nutrition and hydration.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/OUZIWJDQPBFJJPLNK5K67CR3NI.jpg?auth=1826d74b946a36b5c97881ef82c2ad1a57a0b41104939f9bb0c767f22dc7d114&smart=true&width=3500&height=2361"
-    },
-    {
-      "id": "66383b4ffd4f",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "GLP-1: Is snacking the next big drinks occasion?",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/25/glp-1-could-drinks-become-the-new-snack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "GLP-1 medications are changing eating habits, creating new possibilities for beverage brands in snacking, functional nutrition and hydration.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/OUZIWJDQPBFJJPLNK5K67CR3NI.jpg?auth=1826d74b946a36b5c97881ef82c2ad1a57a0b41104939f9bb0c767f22dc7d114&smart=true&width=3500&height=2361"
     }
   ]
 }
