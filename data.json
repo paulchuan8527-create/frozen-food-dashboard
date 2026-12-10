@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-09",
-    "version": 1796804311,
+    "updated": "2026-12-10",
+    "version": 1796903477,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -336,6 +336,190 @@
       }
     },
     {
+      "id": "6960dacda881",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "SNAP participation plummets, forcing CPG and retailers to rethink strategy",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/snap-household-participation-drops-165-circanas-cpg-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "State SNAP waivers are pulling EBT dollars from soda and candy toward meal ingredients. Circana explains what it means for CPG.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/D3UWIJHP75AGREBYGP7HS2XLZY.jpg?auth=5ca88317f0fcbcd277b125b86125e3204fd3e498fc2cb3b59b6f590055c2ad40&smart=true&width=6000&height=4000"
+    },
+    {
+      "id": "7cb374e0a3ae",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Campbell’s earnings beat masks ongoing CPG industry pressures",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/campbells-q1-earnings-beat-amid-cost-and-sales-pressures/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Campbell’s beat Q1 earnings estimates, but freight inflation, weak snack sales and pricing pressures highlight challenges facing the food maker and broader CPG industry.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/KQWOSNTG2BGUDNNEO6MGHKNCWU.jpg?auth=146479643849d55ab146a308cd75f612745108fe48ff26959290a71f97b2272d&smart=true&width=724&height=482"
+    },
+    {
+      "id": "649f6435e41e",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "SNAP participation plummets, forcing CPG and retailers to rethink strategy",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/snap-household-participation-drops-165-circanas-cpg-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "State SNAP waivers are pulling EBT dollars from soda and candy toward meal ingredients. Circana explains what it means for CPG.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/D3UWIJHP75AGREBYGP7HS2XLZY.jpg?auth=5ca88317f0fcbcd277b125b86125e3204fd3e498fc2cb3b59b6f590055c2ad40&smart=true&width=6000&height=4000"
+    },
+    {
+      "id": "67647492fc79",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Trash Talk: Do Founders Make Better Packaging Choices, Or Do They Have More T...",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/trash-talk-do-founders-make-better-packaging-choices-or-do-they-have-more-to-lose/",
+      "image": "📦",
+      "category": "",
+      "desc": "In her latest column, Valerie Hawks examines whether CPG founders or legacy brands make better sustainable packaging decisions—and why supply chain reality mostly always wins. The post Trash Talk: Do Founders Make Better Packaging Choices, Or Do They Have More To Lose? appeare...",
+      "tags": [
+        "可持续",
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/TrashTalk_HeaderImage-2.jpg"
+    },
+    {
+      "id": "b9d21bee76cf",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "BlueDash",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/bluedash.html",
+      "image": "📦",
+      "category": "",
+      "desc": "BlueDash3.9°零糖气泡酒 This is a Sparkling wine from China, called &#8220;BlueDash&#8221;. Due to the name, there are basically no other options for product color matching, but we still made different color combinations and graphic designs in the bottle cap section to distinguish d...",
+      "tags": [
+        "中国市场"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-a6905136-0253-41fe-a49e-de3b0b1cfede.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "ec057da39371",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "AMD Blueberry Energy Branding Concept",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/amd-blueberry-energy-branding-concept.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Introducing AMD Blueberry Energy – a conceptual energy drink packaging design exploring the intersection of bold branding, botanical illustration, and 3D visualization. The idea was to create a distinctive visual identity using vibrant blue floral artwork against contrasting m...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-b5890474-74d9-442a-ab7d-55dcd2627ff7.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "d79a3fa1a3a8",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "SPIRIT LEVEL — Functional Spirits Bottle & Structural Packaging",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/spirit-level-functional-spirits-bottle-structural-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Precision by Degrees: Turning a 17th-Century Workshop Invention into a Functional Bottle Before the carpenter&#8217;s bubble level became a staple of modern workshops, its earliest sealed glass tubes—first described in 1661 correspondence by French scientist Melchisédech Théve...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-cdccca1b-5251-42cc-814a-828a447605a7.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "85eb967e4342",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Wilder Seafood",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/wilder-seafood.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Wilder was created to bring the world’s finest wild-caught seafood to discerning chefs, retailers and culinary enthusiasts. For the new Mark Foods brand, we developed a premium identity and packaging system that balances the raw power of the ocean with the refinement of fine d...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/Pavement_Wilder1-1-thumb-720x540.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "216774ef442e",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Sainsbury’s Taste the Difference Christmas Range",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/sainsburys-taste-the-difference-christmas-range.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Christmas, in a different light &#8211; BrandMe creates a modern festive glow for Sainsbury’s Taste the Difference BrandMe&#8217;s Christmas packaging design for Sainsbury’s Taste the Difference brings a new perspective on festive luxury to the range, following a 26-year creat...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-1abb01af-8da3-4b6e-9b64-18657636c600.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "d6050a0d228b",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Corporate sustainability reporting: How exposed is UK bakery?",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/10/csrd-explained-what-eu-reporting-rules-mean-for-uk-bakery/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "How the EU’s revised CSRD rules affect UK bakery and snack manufacturers, from mandatory reporting thresholds to supply chain demands and commercial risks.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/2BGUDPXNYJACVHOTW3MDVHUBHA.jpg?auth=9a52e5402cd26a1f0a9a7d5c54a683c61768bde6dedddffebba8c2a0fda328a8&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "c1efcc179be2",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Can bakers afford not to invest in sustainability?",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/10/bakery-sustainability-the-business-case-for-investing-now/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "Kerry’s Christina O’Keefe explains how sustainable sourcing, smarter reformulation and resource efficiency can protect bakery and snack manufacturers’ margins.",
+      "tags": [
+        "可持续"
+      ],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/QZFURQXTNVFXTG7ZM5R44NDR34.jpg?auth=f6f4e71ec0ed9fa844940e66e945de7983cda8b3c6f31c65d9f3922c70b77784&smart=true&width=2120&height=1414"
+    },
+    {
       "id": "00d47d303f88",
       "type": "report",
       "section": "data",
@@ -368,6 +552,149 @@
         "原料"
       ],
       "_imageUrl": "https://www.foodnavigator.com/resizer/v2/A4T2IT3QYNBPLB42ASVJDXHLW4.jpg?auth=e433d98e5354a1ec22229005edb35c66237e119601875433ff8afa6590d77fa9&smart=true&width=2122&height=1412"
+    },
+    {
+      "id": "56dfa4f1396f",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Which ingredients will be most at risk in 2027?",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/09/food-ingredients-at-risk-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "The food industry faces a tough year in 2027, with the impacts of climate change, supply shocks from war, and the current 'super El Niño', the worst effects of which may be felt in the early months of the year. From cocoa to palm oil to sugar, which ingredients are most at risk?",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/U77ZCYUY4ZADBCBUUDFS3KG5BE.jpg?auth=728ff4e790072f7a42ac12a09662cffedc80211d56629564953eb2f7955941c4&smart=true&width=2000&height=1500"
+    },
+    {
+      "id": "58410417f655",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Which ingredients will be most at risk in 2027?",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/09/food-ingredients-at-risk-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "The food industry faces a tough year in 2027, with the impacts of climate change, supply shocks from war, and the current 'super El Niño', the worst effects of which may be felt in the early months of the year. From cocoa to palm oil to sugar, which ingredients are most at risk?",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/U77ZCYUY4ZADBCBUUDFS3KG5BE.jpg?auth=728ff4e790072f7a42ac12a09662cffedc80211d56629564953eb2f7955941c4&smart=true&width=2000&height=1500"
+    },
+    {
+      "id": "b3d350b652d3",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Grand Theft Packaging",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/grand-theft-auto-vi-fake-brands-real-packaging/",
+      "image": "📦",
+      "category": "",
+      "desc": "Rockstar built a whole fictional CPG world for Grand Theft Auto VI. What's more, three of its faux beers cleared federal label review. The post Grand Theft Packaging appeared first on DIELINE.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/GTA.jpg"
+    },
+    {
+      "id": "151f75ec72a4",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Patero Stomps On Tired Wine Label Conventions With a Bold Label Design from L...",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/patero-stomps-on-tired-wine-label-conventions-with-a-bold-label-design-from-luna-and-panda/",
+      "image": "📦",
+      "category": "",
+      "desc": "The grenache from Galleano Winery bears an expressive label with hand-written type and loose illustration style to contemporize foot-stomped winemaking. The post Patero Stomps On Tired Wine Label Conventions With a Bold Label Design from Luna and Panda appeared first on DIELINE.",
+      "tags": [],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/image-patero-generic-4.webp"
+    },
+    {
+      "id": "4db8b5ac93a4",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "What will Britain’s new snack rules cost?",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/09/uk-hfss-update-the-cost-of-changing-nutrition-scores/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "Britain’s proposed nutrient profiling update could mean fresh costs for food manufacturers, with industry and government estimates sharply at odds.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/HA4TXH4LK5A3DGPKHDCUWTMQP4.jpg?auth=40f1e94dd7ed9ece3c18d36962955ae0b2b4f665fdc3dbc62edabea9f34ac077&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "0c9840e9ace6",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Is stale bread the next cash crop?",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/09/how-waste-bread-could-become-a-new-revenue-stream-for-bakers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "Scottish biotech C-Source Renewables is turning waste bread into industrial raw materials, opening up potential new revenue streams for bakery manufacturers.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/6UBFRPPQMNE6ZNEWWN6LTX3CM4.jpg?auth=28fbd58bb4fb45b4937d504ff2dedb7dd063bb3649b6050f4ca9d283edd2e5c0&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "378d73a33d4b",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Functional sodas outpace traditional brands for GLP-1 users",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/09/functional-sodas-outpace-traditional-brands-for-glp-1-users/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Prebiotic sodas outperform traditional soft drinks among GLP-1 users, with Olipop and Poppi leading the growing functional beverage category",
+      "tags": [],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/QMSHU7PFBZBSDD4X3LUAFITCY4.jpg?auth=d9037dfb1ee35ba3c9bae7a0e11511d8f2b2253111fcb3d79421af9ef2955f0e&smart=true&width=2120&height=1414"
+    },
+    {
+      "id": "84437478cc6e",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Christmas beverage launches: Dessert flavours and festive twists",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/09/christmas-drinks-launches-whisky-cocktails-tea-and-coffee/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Discover the latest festive beverage launches for the holiday season, including limited-edition whiskies, ready-to-serve cocktails, flavoured gins, premium teas, specialty coffee and seasonal kombucha.",
+      "tags": [],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/S7CYUMOBMNH65EOFOZRTVE6KCU.png?auth=baa2c6da5b7ce4948ebcaba2841d6de988f3dcc984dec7ca21af1a1c2167dcfc&smart=true&width=1920&height=1080"
+    },
+    {
+      "id": "b4690a03e0ef",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-09",
+      "title": "Manchester brewery pulls several beers over undeclared ingredient",
+      "source": "Food Manufacture",
+      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/09/brewery-pulls-several-beers-over-undeclared-ingredient/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/VYYENW6T35CJNHXA64SIXY6VEE.jpg?auth=3b7a7846a746b34a8273ee9341aa139dc91659d00b86bee6e69e665470cfde6c&smart=true&width=2121&height=1414"
     },
     {
       "id": "64342b77f11b",
@@ -2232,343 +2559,6 @@
         "包装"
       ],
       "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-5c1da2d9-4d2a-4989-9f98-afd5931edc75.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "eab231ea2083",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Mousson — Beer Label Design for Jaws Brewery",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/mousson-beer-label-design-for-jaws-brewery.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Vizhu Design created the Mousson beer label for Jaws Brewery in 2017. The name refers to the monsoon, a wind that changes direction with the seasons. A 32-point compass rose, drawn in the style of an engraving, sits behind the hand-lettered name. The restrained design and rais...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-9ad289bb-bf78-468b-909a-e6bf3b4cecef.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "4d70156dfffe",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Extreme fricy: Why sweet and spicy flavours are shaking up drinks",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/26/extreme-fricy-the-rise-of-sweet-and-spicy-drinks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From mango and chilli to scotch bonnet infused rum punches, explore the rise of ‘fricy’ flavours and what it could mean for drinks innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ZIQNFURHIBCO3LCKXT2VEINMJU.jpg?auth=0726bd4f28b93af061a76a0f0dee14f169e04fdbbd1d7f1184e77ac11481b8f5&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "1257c95003a7",
-      "type": "compliance",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Omnibus X: A long-overdue fix or too little, too late?",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/26/can-omnibus-x-unlock-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "⚖️",
-      "category": "",
-      "desc": "The EU's Food Safety Omnibus promises simpler rules and greater certainty for fermentation-derived ingredients. But key innovation barriers remain.",
-      "tags": [
-        "创新",
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/MMHKL72WBVCLNEXQXMLUTZ4XQE.jpg?auth=64ec83744232e0ffea9e212e47658dc1325721cd058b70d53e103e52e852f526&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "39ddc6021c92",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Arla Foods Ingredients backs dairy protein growth with €95m investment in Wel...",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.dairyreporter.com/Article/2026/11/26/arla-foods-ingredients-backs-dairy-protein-growth-with-95m-investment-in-welsh-facility/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/VEZWJBMVNNH5PMC2TYXVJVRR64.jpg?auth=c0e788564f88fcfb9d9f5e0dd84b6ecca0eaa3cfefe9c4676f17a23d84990908&smart=true&width=4032&height=3024"
-    },
-    {
-      "id": "4bc4f2efcc47",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Extreme fricy: Why sweet and spicy flavours are shaking up drinks",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/26/extreme-fricy-the-rise-of-sweet-and-spicy-drinks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From mango and chilli to scotch bonnet infused rum punches, explore the rise of ‘fricy’ flavours and what it could mean for drinks innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ZIQNFURHIBCO3LCKXT2VEINMJU.jpg?auth=0726bd4f28b93af061a76a0f0dee14f169e04fdbbd1d7f1184e77ac11481b8f5&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "74d50f61c64a",
-      "type": "compliance",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Omnibus X: A long-overdue fix or too little, too late?",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/26/can-omnibus-x-unlock-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "⚖️",
-      "category": "",
-      "desc": "The EU's Food Safety Omnibus promises simpler rules and greater certainty for fermentation-derived ingredients. But key innovation barriers remain.",
-      "tags": [
-        "创新",
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/MMHKL72WBVCLNEXQXMLUTZ4XQE.jpg?auth=64ec83744232e0ffea9e212e47658dc1325721cd058b70d53e103e52e852f526&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "796f48db619a",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Mondelēz taps brand power with Grenade Creme Egg comeback",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/26/mondelez-brings-back-grenade-creme-egg-protein-bar-as-limited-edition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Grenade has brought back its limited-edition Cadbury Creme Egg protein bar for a second year, highlighting the power of seasonal launches, brand collaborations and consumer demand for nostalgic confectionery flavours.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/52G6XLC3SJHERMCY6RYGNZJQTM.jpg?auth=0b2c0b71f3ae1780a22add9c0f1ea1e53330f376d69c0aa14b2a5d296936c40d&smart=true&width=596&height=409"
-    },
-    {
-      "id": "076432644743",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Arla Foods Ingredients backs dairy protein growth with €95m investment in Wel...",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.dairyreporter.com/Article/2026/11/26/arla-foods-ingredients-backs-dairy-protein-growth-with-95m-investment-in-welsh-facility/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/VEZWJBMVNNH5PMC2TYXVJVRR64.jpg?auth=c0e788564f88fcfb9d9f5e0dd84b6ecca0eaa3cfefe9c4676f17a23d84990908&smart=true&width=4032&height=3024"
-    },
-    {
-      "id": "4bb93c5077fb",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Jaws Hop Water — Packaging & Visual Identity",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/jaws-hop-water-packaging-visual-identity.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Jaws Hop Water is an alcohol-free sparkling drink flavoured with Citra hops. For Jaws Brewery, Vizhu Design brought hops, water and a nod to the film Jaws together in one image. Look closely at the shark on the label and its body resolves into individual hop cones. The red wor...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-247f5073-4f03-4af7-ba88-1a1894c33e91.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "f5b5ab8ea826",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Maison Somaé / Branding & Packaging Design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/maison-somae-branding-packaging-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Maison Somaé is a wellness brand that brings together pleasure, femininity, and longevity through mindful daily rituals. Inspired by the founder’s journey as a yoga teacher and breathwork coach, the brand celebrates a more holistic approach to well-being, where nourishment, in...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-c15b462b-9730-43c4-82af-2b3d440f067d.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "553c3bfcd279",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Who owns the recipe when AI does the inventing?",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/26/ai-food-innovation-who-owns-the-recipe-and-protects-the-ip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "AI is accelerating bakery and snack innovation, but recipe ownership, patent rights and trade-secret protection present new challenges for food producers.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/UACDK4U2T5GGJDG652JXFG3COU.jpg?auth=2eebaccba791c9a97a4a77b8e4aa180952de35899e1c3dd78511c5983017b161&smart=true&width=2309&height=1299"
-    },
-    {
-      "id": "35886e1ea20f",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Pladis’ R&D boss puts Christmas nostalgia to work",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/26/how-pladis-rd-chief-develops-christmas-snack-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Pladis’ Taryn-Lisa Mollé-McConnell discusses Christmas snack innovation, taking Penguin and Jaffa Cakes into chocolate, and leading teams that challenge her.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/DWJVF2HFYJH55O3HRP2L22CMW4.jpg?auth=b193ff0ceeeb65bcd59e76c956cf57072ef113e27114973aa479510fce0df20d&smart=true&width=2120&height=1414"
-    },
-    {
-      "id": "664c9b253945",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Omnibus X: A long-overdue fix or too little, too late?",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/26/can-omnibus-x-unlock-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "The EU's Food Safety Omnibus promises simpler rules and greater certainty for fermentation-derived ingredients. But key innovation barriers remain.",
-      "tags": [
-        "创新",
-        "原料"
-      ],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/MMHKL72WBVCLNEXQXMLUTZ4XQE.jpg?auth=64ec83744232e0ffea9e212e47658dc1325721cd058b70d53e103e52e852f526&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "fd5c83e59628",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Calbee takes Harvest Snaps into US mainstream snack aisle",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/26/calbee-takes-harvest-snaps-into-us-mainstream-snack-aisle/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Calbee is taking its Harvest Snaps vegetable-based snacks into the mainstream US salty-snack aisle with two new formats designed to attract a wider consumer base.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/V5DATKJ5OFAJ7JACVIGEZ6RPJY.jpg?auth=560cb4dd62f23fbf2b9a86b45921693fb99a4a2e2032404752450ab31d7f9197&smart=true&width=1376&height=768"
-    },
-    {
-      "id": "087987dba679",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Extreme fricy: Why sweet and spicy flavours are shaking up drinks",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/26/extreme-fricy-the-rise-of-sweet-and-spicy-drinks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "From mango and chilli to scotch bonnet infused rum punches, explore the rise of ‘fricy’ flavours and what it could mean for drinks innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/ZIQNFURHIBCO3LCKXT2VEINMJU.jpg?auth=0726bd4f28b93af061a76a0f0dee14f169e04fdbbd1d7f1184e77ac11481b8f5&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "5795fffd918b",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Arla Foods Ingredients backs dairy protein growth with €95m investment in Wel...",
-      "source": "Food Manufacture",
-      "sourceUrl": "https://www.dairyreporter.com/Article/2026/11/26/arla-foods-ingredients-backs-dairy-protein-growth-with-95m-investment-in-welsh-facility/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/VEZWJBMVNNH5PMC2TYXVJVRR64.jpg?auth=c0e788564f88fcfb9d9f5e0dd84b6ecca0eaa3cfefe9c4676f17a23d84990908&smart=true&width=4032&height=3024"
-    },
-    {
-      "id": "41b208ed000c",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Pladis’ R&D boss puts Christmas nostalgia to work",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/26/how-pladis-rd-chief-develops-christmas-snack-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Pladis’ Taryn-Lisa Mollé-McConnell discusses Christmas snack innovation, taking Penguin and Jaffa Cakes into chocolate, and leading teams that challenge her.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/DWJVF2HFYJH55O3HRP2L22CMW4.jpg?auth=b193ff0ceeeb65bcd59e76c956cf57072ef113e27114973aa479510fce0df20d&smart=true&width=2120&height=1414"
-    },
-    {
-      "id": "376cdb276a9f",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Pladis’ R&D boss puts Christmas nostalgia to work",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/11/26/how-pladis-rd-chief-develops-christmas-snack-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Pladis’ Taryn-Lisa Mollé-McConnell discusses Christmas snack innovation, taking Penguin and Jaffa Cakes into chocolate, and leading teams that challenge her.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/DWJVF2HFYJH55O3HRP2L22CMW4.jpg?auth=b193ff0ceeeb65bcd59e76c956cf57072ef113e27114973aa479510fce0df20d&smart=true&width=2120&height=1414"
-    },
-    {
-      "id": "c84da242ec34",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Living Legurme Gluten-Free Pasta Boxes and Pouches",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/living-legurme-gluten-free-pasta-boxes-and-pouches.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Agency: TDN Creative Location: Istanbul, Türkiye Project Type: Produced, Commissioned Work Client: Living Legurme Packaging Contents: Gluten-free buckwheat, chickpea and corn-rice pasta Packaging Substrate / Materials: Windowed folding carton; windowed pouch Project Overview T...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-86d11289-f9d1-4be7-ae56-0cc95e02a3bf.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "1ad48c57c988",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-25",
-      "title": "Oz Mixology Spritz, Virgin Mojito and Foamer",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/oz-mixology-spritz-virgin-mojito-and-foamer.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Agency: TDN Creative Location: Istanbul, Türkiye Project Type: Produced, Commissioned Work Client: Oz Mixology Packaging Contents: Alcohol-free spritz, virgin mojitos, cocktail foamer Packaging Substrate / Materials: Glass bottles with labels and neck band; small bottle with o...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-6d00336c-3220-4f26-9902-2e0eb6e38aef.jpg?fit=300%2C225&amp;ssl=1"
     }
   ]
 }
