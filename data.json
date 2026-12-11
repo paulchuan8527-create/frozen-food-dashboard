@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-10",
-    "version": 1796903477,
+    "updated": "2026-12-11",
+    "version": 1796992538,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -336,6 +336,149 @@
       }
     },
     {
+      "id": "6a2754e9430a",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "KPISP Burek",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/kpisp-burek.html",
+      "image": "📦",
+      "category": "",
+      "desc": "In the beginning, there was dough. In Serbia, burek is everywhere, and it comes in many kinds: with meat, with cheese, with spinach. My favourite is the one with apple. It is harder to find than the others, and it is the most delicious of them all. KPISP Burek is a conceptual ...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-f48ed85e-3fd9-4dc4-beeb-e634eedce6e7.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "d585710b9da8",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "Aurora",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/aurora-3.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Bottled Aurora is the creative concept that shapes the identity of this extra virgin olive oil. The nighttime harvest and the oil’s intense green hue connect us to the vibrant, fluorescent colours of the aurora, establishing a link between the product’s origins and the visual ...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-18ae6b2f-bffd-4c7d-a04b-1f5e4f22f5fa.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "24d91ad8c4e0",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "Nonna Grazia panettone",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/nonna-grazia-panettone.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Because we eat with our eyes first, Bite Size created packaging that reflects the Italian craftsmanship behind Nonna Grazia’s panettones. The result: three boxes that whet the appetite at first glance.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-d5251e39-1a96-432a-99b9-2d24f28bdeaa.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "1bf47390f15f",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "Crossword No. 1 — A Puzzle in Every Sip",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/crossword-no-1-a-puzzle-in-every-sip.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Spirits shelves are crowded with metallic foils, ornate crests, and loud nightlife clichés. Crossword No. 1 takes the opposite route—stripping rye vodka packaging back to pure editorial wit and turning the bottle into a quiet, unhurried ritual. At the center of the identity si...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-5c630d89-24f2-41cc-9c48-90ceefd72f4a.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "af4fce827ecb",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "Anzza Piña Chips: Fruit Done Differently",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/anzza-pina-chips-fruit-done-differently.html",
+      "image": "📦",
+      "category": "",
+      "desc": "ANZZA is a pineapple chip brand rooted in a family-owned farm in Colombia’s highlands. Its small-batch approach centers on carefully selected pineapple harvests, bringing the fruit’s natural flavor and crisp texture to the fore. Guided by the tagline “Fruit done differently,” ...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-82513bee-98f6-410a-8201-82b08f743ce5.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "53263625aaf7",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "Quilla | Ultra-light beer",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/quilla-ultra-light-beer.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Ultra-light beer has long been defined by function. Low calories. Low carbs. Low involvement. Quilla set out to change that. Named after the keel of Arctic icebreakers (quilla in Spanish), the brand became the foundation for a new idea: THE ICEBREAKER. A brand designed to cut ...",
+      "tags": [
+        "冷冻食品"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-6aca1ac1-1ec7-419e-a58b-f0612897d907.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "f240e7af5f88",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "TAVERN Sweet Vermouth",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/tavern-sweet-vermouth.html",
+      "image": "📦",
+      "category": "",
+      "desc": "For its first holiday on the Bowery, the design studio and Uncouth’s Bianca Miraglia made a New York sweet vermouth. There’s a fortune for 2027 tucked under the ribbon. NEW YORK — This year TAVERN moved its design studio from Brooklyn to Manhattan, the house cocktail named its...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2924d0c9-2ee9-4199-b14a-5541097b7a1a.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "6817547033cb",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "Designed to Help You Pause: Turning Sound into a Ritual of Calm",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/designed-to-help-you-pause-turning-sound-into-a-ritual-of-calm.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Before a pause became a luxury, it was a simple human habit. A moment to stop, breathe, and reset. Paus takes its name from that word, pause, and turns it into a brand. A Canadian wellness technology brand built around sound therapy, created to help people reconnect with calm ...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-8b7b7f64-9e25-4045-9f7f-fd546d2cd2fb.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "93b6932804b5",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-11",
+      "title": "New beverage launches: Brands explore fresh formats and flavours",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/11/new-drinks-launches-rtds-collagen-drinks-and-whisky/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Discover the latest beverage launches, including Ése Tequila's resealable RTD pouch, Revive Collagen's functional soft drinks, Coffee mate's Caramel Macchiato range, FUJI's 12-year-old whisky and Hive Mind's hot honey mead.",
+      "tags": [],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/AC65UN5P5ND4RMAODJHOCLKZJI.jpeg?auth=98c61a17a24f743159dbdea9d7c2072a9d291538e3e20da87b338406459b9420&smart=true&width=2528&height=1696"
+    },
+    {
       "id": "6960dacda881",
       "type": "report",
       "section": "data",
@@ -518,6 +661,128 @@
         "可持续"
       ],
       "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/QZFURQXTNVFXTG7ZM5R44NDR34.jpg?auth=f6f4e71ec0ed9fa844940e66e945de7983cda8b3c6f31c65d9f3922c70b77784&smart=true&width=2120&height=1414"
+    },
+    {
+      "id": "4593130fe8d9",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Ferrero and Warner Bros give Kinder a magical makeover",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/10/ferrero-and-warner-bros-team-up-for-harry-potter-kinder-joy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Ferrero teams up with Warner Bros to launch Harry Potter Kinder Joy collectables, tapping into nostalgia and the growing confectionery entertainment trend.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/POVUOJ76CVH33OQQQNXWMWDIFM.jpg?auth=8c2a3790cb8450345440bdd2592b2c396cf557d56c517d1e4514cd0355a2b8cc&smart=true&width=2120&height=1415"
+    },
+    {
+      "id": "b9e243457ba5",
+      "type": "compliance",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "EU proposes ban on cages for poultry",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/eu-proposes-poultry-cage-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "⚖️",
+      "category": "",
+      "desc": "The EU has proposed a regulation which would ban the use of cages for farming poultry, as well as the premature killing of chicks in some cases. This comes as several EU Member States have implemented bans of their own.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/RRJ2ROMSWJDI7IE3YTWND3NBJI.jpg?auth=1a2d9936720109ed01cc8950fcd033b6875162e0536b475e434f68eef0a4e161&smart=true&width=2119&height=1415"
+    },
+    {
+      "id": "61b207cc7748",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Food and beverage braces for a decade of change",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/how-the-food-and-beverage-industry-will-change-by-2036/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Discover the biggest challenges facing the global food and beverage industry, and how AI, supply chain disruption and rising costs will reshape manufacturing by 2030.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ZLJM4MJICRAYDCRWC2LPAH3ARI.jpg?auth=a0821d9279951926144622906369cfc59e55c822065508b6920755ae1cb46002&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "5c49661d34cd",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Ferrero and Warner Bros give Kinder a magical makeover",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/10/ferrero-and-warner-bros-team-up-for-harry-potter-kinder-joy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Ferrero teams up with Warner Bros to launch Harry Potter Kinder Joy collectables, tapping into nostalgia and the growing confectionery entertainment trend.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/POVUOJ76CVH33OQQQNXWMWDIFM.jpg?auth=8c2a3790cb8450345440bdd2592b2c396cf557d56c517d1e4514cd0355a2b8cc&smart=true&width=2120&height=1415"
+    },
+    {
+      "id": "d6ef62180848",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "JKR’s New York Philharmonic Refresh Hits All The Right Notes",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/jkrs-new-york-philharmonic-refresh-hits-all-the-right-notes/",
+      "image": "📦",
+      "category": "",
+      "desc": "The New York Philharmonic enlisted the talented folks at JKR for the branding update. JKR took the streets of the five boroughs to bring the energy, diversity, and character into the Philharmonic’s new brand identity The post JKR&#8217;s New York Philharmonic Refresh Hits All ...",
+      "tags": [],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/imgi_154_cbb536c037d9d5f856b06820daa2f9d21484de9e-large.webp"
+    },
+    {
+      "id": "85918882a16c",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "This Pandoro Box Turns Its Logo Into a Puzzle You Have to Walk Around",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/this-pandoro-box-turns-its-logo-into-a-puzzle-you-have-to-walk-around/",
+      "image": "📦",
+      "category": "",
+      "desc": "nju:design gave Gustificio's pandoro a tall, tapered box wrapped in oversized gold foil letters that spell out the brand only as you turn it, a Christmas package with no snowflakes or holly in sight. The post This Pandoro Box Turns Its Logo Into a Puzzle You Have to Walk Aroun...",
+      "tags": [],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/6b0810a8b11a6f8f1c319813_Pandoro-Gustificio_case_study_nju_06-p-3200-scaled.jpg"
+    },
+    {
+      "id": "7a8c95f7b8bb",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Protein-maxxing for kids? How functional ingredients are changing children’s ...",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/functional-ingredients-kids-food-protein-probiotics/876988/",
+      "image": "📊",
+      "category": "",
+      "desc": "As parents seek healthier products, brands have launched better-for-you meal pouches and juice boxes. But appealing to kids&rsquo; finicky palates is a struggle.&nbsp;",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://imgproxy.divecdn.com/g8gqs9_S-oUI_nbjp3w6rh4nzSl8L_CtBBJTjUZ1E3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDg3NDYyMzQwLmpwZw==.webp"
+    },
+    {
+      "id": "4e7e98c5ee24",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/10/us-hemp-ban-wont-stop-thc-drinks-growth-executive-predicts/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "US hemp restrictions threaten THC drinks in mainstream retail, but BeLeaf Medical CEO Mitch Meyers believes consumer demand will drive a comeback.",
+      "tags": [],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/GWRQQD4N7FBB3J5TMLEMPMNISM.jpg?auth=1cb12bf12a46981b012f5159842b0e321f13985bd870ba8e27ce5c36eb3ac751&smart=true&width=2121&height=1414"
     },
     {
       "id": "00d47d303f88",
@@ -2280,285 +2545,6 @@
         "原料"
       ],
       "_imageUrl": "https://www.foodnavigator.com/resizer/v2/OFZV6P3DCJO2BF5DVZ5IK5ZCJY.png?auth=bd7a6998ded45e00c43bbe56e6f5c2e9de17f8f68e4f6f20738af35c58fcaf42&smart=true&width=749&height=442"
-    },
-    {
-      "id": "f967ef675540",
-      "type": "compliance",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "Middle East Focus: Chocolake, dairy rankings and Saudi halal",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/27/middle-east-focus-chocolake-dairy-rankings-and-saudi-halal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "⚖️",
-      "category": "",
-      "desc": "Chocolake, dairy rankings and Saudi halal regulation feature in this edition of Middle East Focus",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/KTZBAQGDEBP7TCBASKP6EJQVRY.jpg?auth=8f222f10a65e0e92027b74adc8b27fb7877869edd6778bcfd809bcf65137ccfa&smart=true&width=509&height=339"
-    },
-    {
-      "id": "87e190705081",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "Hotel Chocolat issues recall following suspected contamination",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/27/mars-owned-hotel-chocolat-recalls-pistachio-chocolates-over-salmonella-concerns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Mars-owned Hotel Chocolat recalls pistachio chocolates over salmonella fears after identifying a potential contamination risk linked to a pistachio paste ingredient. The precautionary recall affects a limited number of products sold in early October, with customers urged not t...",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/OFZV6P3DCJO2BF5DVZ5IK5ZCJY.png?auth=bd7a6998ded45e00c43bbe56e6f5c2e9de17f8f68e4f6f20738af35c58fcaf42&smart=true&width=749&height=442"
-    },
-    {
-      "id": "910b01ea16cd",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "Filema Rodion – Packaging for Handmade Local Treats",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/filema-rodion-packaging-for-handmade-local-treats.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Across the Mediterranean, people traditionally adorned their walls with handmade, hand-painted blue-and-white pieces, blending artistic value with global influences. In Aegean tradition, richly decorated Rhodian plates are especially well known, featuring motifs such as birds,...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-1450ebce-0160-4e3b-b316-18dcbeb4c4e1.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "72b85ade6f24",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "More Pop, More Treats",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/more-pop-more-treats.html",
-      "image": "📦",
-      "category": "",
-      "desc": "A Christmas tin designed to stand out even before it’s opened. With a distinctive pop, the tin reveals Filema Rodion’s traditional sweets, and the celebration begins. An unexpectedly reimagined reindeer takes centre stage, its antlers transformed into glowing candles. Bold cur...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-700cc371-011d-4106-a899-9bfec7a978f2.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "ded5311cfb1c",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "Pastrybar",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/pastrybar.html",
-      "image": "📦",
-      "category": "",
-      "desc": "The inspiration behind the design of the Pastrybar symbol came from its initials, P and B. Through rotation, the two letters are transformed into an abstract, geometric representation of a dessert cross-section, with the curved forms evoking the texture of cream. In this way, ...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-6987b867-0aa7-4218-8bdb-382a7bc68ccd.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "4ac26f1dff83",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "St. Martin’s Young Wine",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/st-martins-young-wine.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Świętomarcińskie Wine (St. Martin’s Wine) is a Polish young wine released on November 11 – St. Martin’s Day and Poland’s National Independence Day. It is an occasion to celebrate the harvest and taste the first wine of the new vintage. Traditionally served alongside goose dish...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-7a834cc2-fd0a-4d96-8d63-00ad7d5e568e.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "0813cdedf672",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "Mellow",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/mellow.html",
-      "image": "📦",
-      "category": "",
-      "desc": "The idea behind Mellow was to transform an everyday personal care essential into an object of desire. The visual identity and packaging challenge conventional deodorant design, combining functionality with contemporary aesthetics to create a product worth displaying rather tha...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-1649457e-3c79-47b9-af5d-7e2801c0ed08.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "9452568a6349",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "New beverage launches: From premium whisky to alcohol-free RTDs",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/11/27/new-drinks-launches-premium-whisky-and-alcohol-free-rtds/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Explore the latest drinks launches from Clapton Craft, Lanzero, Angry Orchard, LALO Tequila and The Dalmore, featuring craft beer, alcohol-free cocktails, cider innovation and premium spirits.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/YGC37IEOFJD6JO33APOU5UBFJM.png?auth=4831ba956bcd7f9c648e058da3370df22085de71b9ab37f87f5f2d31b013289e&smart=true&width=1254&height=1254"
-    },
-    {
-      "id": "50c5ceb5856c",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Colours and flavours: How APAC is shaping the next wave of food innovation",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/26/colours-and-flavours-how-apac-is-shaping-the-next-wave-of-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From naturally derived pigments to regionally inspired flavour combinations, food manufacturers are finding new ways to make products stand out.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/UR7OZ7XKPFHBRHK5566KTRLIZQ.jpg?auth=2e23524c9311adff9410a05856f27e15da033902e1c95676319012ca6d1eeb2d&smart=true&width=1999&height=1499"
-    },
-    {
-      "id": "4c0286458d82",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Calbee takes Harvest Snaps into US mainstream snack aisle",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/26/calbee-takes-harvest-snaps-into-us-mainstream-snack-aisle/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Calbee is taking its Harvest Snaps vegetable-based snacks into the mainstream US salty-snack aisle with two new formats designed to attract a wider consumer base.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/V5DATKJ5OFAJ7JACVIGEZ6RPJY.jpg?auth=560cb4dd62f23fbf2b9a86b45921693fb99a4a2e2032404752450ab31d7f9197&smart=true&width=1376&height=768"
-    },
-    {
-      "id": "0bce802bd164",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Colours and flavours: How APAC is shaping the next wave of food innovation",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/11/26/colours-and-flavours-how-apac-is-shaping-the-next-wave-of-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From naturally derived pigments to regionally inspired flavour combinations, food manufacturers are finding new ways to make products stand out.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/UR7OZ7XKPFHBRHK5566KTRLIZQ.jpg?auth=2e23524c9311adff9410a05856f27e15da033902e1c95676319012ca6d1eeb2d&smart=true&width=1999&height=1499"
-    },
-    {
-      "id": "f576dbaaccbe",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "GRID: Chocolate Brand Identity & Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/grid-chocolate-brand-identity-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "GRID is a brand identity and packaging system for craft chocolate, built on one idea: a bar is a grid you are meant to break. Where most premium chocolate leans on dark paper and gold foil, GRID uses white cartons and a single-color geometric pattern for each flavor, built fro...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-262f5853-2096-41a0-bbaa-2e170cb23a75.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "d7dda2dac922",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "PAWSH: Dog Care Brand Identity & Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/pawsh-dog-care-brand-identity-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "PAWSH is a brand identity and packaging system for a dog-care line, built on one idea: the walk doesn’t end at the front door. Where most pet care branding falls into clinical white or sugary pink, PAWSH treats a dog the way good skincare treats a person, with a four-step afte...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-cb454729-cacf-4a1e-aa5b-a774d78fde15.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "5a33f8ca86d9",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "REDBLUE® — Premium Vodka Packaging & Branding",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/redblue-premium-vodka-packaging-branding.html",
-      "image": "📦",
-      "category": "",
-      "desc": "REDBLUE — The Art of Contrast. A bold premium vodka packaging concept that explores the dynamic relationship between red and blue. Striking typography, immersive lighting, and sculptural compositions create a distinctive visual identity that balances contemporary sophisticatio...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-fcd8172b-36fd-4475-bdfd-5805d2eef241.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "0967d36ee8ba",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "Cushion I Make-up I Packaging design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/cushion-i-make-up-i-packaging-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "I designed a Korean cushion foundation specially developed for Latin American skin tones, taking part in the formula development process in collaboration with Korean laboratories. I also created the primary and secondary packaging, drawing inspiration from K-pop aesthetics and...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-5a969369-de11-4fcc-81ae-f0497262798e.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "1324412a3d6c",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "HEAT INDEX: Hot Sauce Brand Identity & Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/heat-index-hot-sauce-brand-identity-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "HEAT INDEX is a brand identity and packaging system for a line of five hot sauces, built on one idea: a hot sauce should tell you how hot it is before you taste it. Where most hot sauce branding leans on flames, skulls, and dripping type, HEAT INDEX uses black bottles with a t...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-2332d9fa-6588-447a-8cc4-95b92e643aba.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "12357e3c7a0a",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-11-26",
-      "title": "VALDEROS Reserve – Luxury Botanical Spirit Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/11/valderos-reserve-luxury-botanical-spirit-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "VALDEROS Reserve is a premium botanical spirit packaging design that celebrates heritage, craftsmanship, and contemporary luxury. The design combines sculptural glass, rich amber tones, sophisticated typography, and refined copper detailing to establish a distinctive and prest...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-5c1da2d9-4d2a-4989-9f98-afd5931edc75.jpg?fit=300%2C225&amp;ssl=1"
     }
   ]
 }
