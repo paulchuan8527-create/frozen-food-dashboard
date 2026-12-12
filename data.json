@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-11",
-    "version": 1796992538,
+    "updated": "2026-12-12",
+    "version": 1797079505,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -783,6 +783,21 @@
       "desc": "US hemp restrictions threaten THC drinks in mainstream retail, but BeLeaf Medical CEO Mitch Meyers believes consumer demand will drive a comeback.",
       "tags": [],
       "_imageUrl": "https://www.beveragedaily.com/resizer/v2/GWRQQD4N7FBB3J5TMLEMPMNISM.jpg?auth=1cb12bf12a46981b012f5159842b0e321f13985bd870ba8e27ce5c36eb3ac751&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "b509f3f9ff76",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-10",
+      "title": "Food and beverage braces for a decade of change",
+      "source": "Food Manufacture",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/how-the-food-and-beverage-industry-will-change-by-2036/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Discover the biggest challenges facing the global food and beverage industry, and how AI, supply chain disruption and rising costs will reshape manufacturing by 2030.",
+      "tags": [],
+      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/ZLJM4MJICRAYDCRWC2LPAH3ARI.jpg?auth=a0821d9279951926144622906369cfc59e55c822065508b6920755ae1cb46002&smart=true&width=2121&height=1414"
     },
     {
       "id": "00d47d303f88",
@@ -2528,23 +2543,6 @@
       "desc": "",
       "tags": [],
       "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/K56N5QVKJRFNJAJHZWFMY26REI.jpg?auth=5ab798fd879d59a29cdd9d0c3d201416b29da49a854228103ec60364f298c004&smart=true&width=1920&height=1080"
-    },
-    {
-      "id": "6f48824c9efc",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-11-27",
-      "title": "Hotel Chocolat issues recall following suspected contamination",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/11/27/mars-owned-hotel-chocolat-recalls-pistachio-chocolates-over-salmonella-concerns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Mars-owned Hotel Chocolat recalls pistachio chocolates over salmonella fears after identifying a potential contamination risk linked to a pistachio paste ingredient. The precautionary recall affects a limited number of products sold in early October, with customers urged not t...",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/OFZV6P3DCJO2BF5DVZ5IK5ZCJY.png?auth=bd7a6998ded45e00c43bbe56e6f5c2e9de17f8f68e4f6f20738af35c58fcaf42&smart=true&width=749&height=442"
     }
   ]
 }
