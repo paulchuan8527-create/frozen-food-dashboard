@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-13",
-    "version": 1797158086,
+    "updated": "2026-12-14",
+    "version": 1797247150,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -334,6 +334,245 @@
         "type": "工艺创新",
         "detail": "整只虾仁入馅的工业化量产技术，保水不碎"
       }
+    },
+    {
+      "id": "a310e48426a3",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Scan it, savour it, save it: 2027’s packaging trends",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/smart-collectable-packaging-trends-transforming-food-and-beverage/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Smart, collectable packaging is a trend to watch, with interactive designs, reusable formats and sustainability driving innovation and brand loyalty",
+      "tags": [
+        "创新",
+        "包装"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/FZDOJYH5VRBMNDNHZS6TRF4WDQ.jpg?auth=b57003e6a28753af99f939fe265ea2aee10baafab6d1f58187f93c126f737e4f&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "2d6415dbfbb4",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Japan Focus: Calbee’s Harvest Snaps, wacky food products, colours and flavour...",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/japan-focus-calbees-harvest-snaps-wacky-food-products-colours-and-flavour-trends/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "This edition features how Calbee is capturing the US snack market, quirky food innovations from Japan, and the latest trends for colours and flavours.",
+      "tags": [
+        "日本",
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ISUFI3F6LVE2TNC63OOSOTXXY4.jpg?auth=f2576f503a5b959fa1322766f96f0b049918ca20c2acd88c7383ce3671f3160e&smart=true&width=2944&height=1856"
+    },
+    {
+      "id": "a6385527640e",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Big brands shine: Our Top 10 APAC F&B brand stories from 2026",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/our-top-10-apac-fb-brand-stories-from-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "We reveal the top 10 most-read brands news from the APAC food and beverage industry in 2026",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/Z5ABVP6GABDSHJH7Y2NUBEQVT4.jpg?auth=cb15ec50067425fab790be669e2a1cd6289ca4d84046ec43cef62cedb977fdf3&smart=true&width=2122&height=1412"
+    },
+    {
+      "id": "a6f007efd585",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Scan it, savour it, save it: 2027’s packaging trends",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/smart-collectable-packaging-trends-transforming-food-and-beverage/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Smart, collectable packaging is a trend to watch, with interactive designs, reusable formats and sustainability driving innovation and brand loyalty",
+      "tags": [
+        "创新",
+        "包装"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/FZDOJYH5VRBMNDNHZS6TRF4WDQ.jpg?auth=b57003e6a28753af99f939fe265ea2aee10baafab6d1f58187f93c126f737e4f&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "31bc3b636258",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Japan Focus: Calbee’s Harvest Snaps, wacky food products, colours and flavour...",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/japan-focus-calbees-harvest-snaps-wacky-food-products-colours-and-flavour-trends/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "This edition features how Calbee is capturing the US snack market, quirky food innovations from Japan, and the latest trends for colours and flavours.",
+      "tags": [
+        "日本",
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ISUFI3F6LVE2TNC63OOSOTXXY4.jpg?auth=f2576f503a5b959fa1322766f96f0b049918ca20c2acd88c7383ce3671f3160e&smart=true&width=2944&height=1856"
+    },
+    {
+      "id": "72e014effd7a",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Zenpack Designs Refillable Compacts Using Sustainable Materials For Boomii",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/zenpack-designs-refillable-compacts-using-sustainable-materials-for-boomii/",
+      "image": "📦",
+      "category": "",
+      "desc": "Designed by Zenpack, sustainable cosmetics brand Boomii launched with plastic-free, refillable packaging. The post Zenpack Designs Refillable Compacts Using Sustainable Materials For Boomii appeared first on DIELINE.",
+      "tags": [
+        "可持续",
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/BNS506JWRN27C51_3-scaled.jpg.webp"
+    },
+    {
+      "id": "4462f8a9ed1a",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Raqueros",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/raqueros.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Raqueros is a new food brand from Cantabria, a region in northern Spain nestled between the sea and the mountains. Deeply connected to its roots, the brand brings together some of the region’s most iconic culinary products, from traditional sobaos and quesadas to seafood prese...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-a97f55cc-4993-4b82-8d31-eac2ba9d7088.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "7389c2a776eb",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Olio Cosi",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/olio-cosi.html",
+      "image": "📦",
+      "category": "",
+      "desc": "One identity, multiple expressions. The visual identity project for Olio Cosi stems from the need to develop a distinctive and versatile visual language capable of adapting to different materials, formats and packaging solutions: from minimalist and illustrated tins to ceramic...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-ba06bfee-d71e-4406-8daf-ea6970acb804.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "d373e5ff90e1",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "KAMAKURA — In Praise of the Pause",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/kamakura-in-praise-of-the-pause.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Kamakura is a self-initiated ceremonial matcha brand exploring how design can give an everyday routine a greater sense of intention. Built around the idea “In praise of the pause,” the strategy positions preparing and drinking matcha as time set aside for yourself. The design ...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-kamakura-460511.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "f96d3013875d",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Cool Cafe",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/cool-cafe.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Cool Cafe is a café built around the simple pleasure of slowing down over coffee, breakfast, and pastries. The project explores how packaging can carry the warmth and spontaneity of that experience through hand-drawn lettering and illustrations inspired by everyday café life. ...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-c6255185-a9ef-4bbd-8670-626f2f5c1e7e.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "563b4d450ee2",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Bare Earth | Body Care | Branding | Packaging Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/bare-earth-body-care-branding-packaging-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Bare Earth is a contemporary body care brand that celebrates the beauty of nature with a bold, colourful, and expressive personality. Inspired by botanical ingredients and everyday self-care rituals, the brand brings together nourishing body lotions and silky body oils, transf...",
+      "tags": [
+        "包装",
+        "原料"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-7762cd71-fd56-4364-a34b-9d86fad7450b.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "ab2b8694f23e",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Lamarsologie MARS Series — Skincare Beyond Earth",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/lamarsologie-mars-series-skincare-beyond-earth.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Lamarsologie Branding &#38; Packaging Services Brand Strategy Brand Design Packaging Design Web Design Art Direction Challenge: Lamarsologie MARS Series needed a skincare packaging design that expressed intelligent hydration and scientific precision in a crowded market. At the...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-51868cfc-dec0-454e-ad63-7dbd74f30902.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "12d58a1e9a6f",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "Hiwa — Matcha Branding & Packaging Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/hiwa-matcha-branding-packaging-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Hiwa is a premium matcha brand inspired by Japanese culture. Its name references the traditional Japanese colour hiwa-iro (鶸色), a yellow-green shade named after the plumage of a small songbird and reminiscent of matcha. This association became the foundation for the brand’s na...",
+      "tags": [
+        "日本",
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-e71df9bc-75f3-4eb2-a21c-424d7bd7632c.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "5b97652ed926",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-14",
+      "title": "How should food manufacturers handle a patchwork of state ingredient laws?",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/spons/how-should-food-manufacturers-handle-a-patchwork-of-state-ingredient-laws/876639/",
+      "image": "📊",
+      "category": "",
+      "desc": "States are writing their own food ingredient rules. Here is how manufacturers can keep up.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": ""
     },
     {
       "id": "f40d1d1c5a1f",
@@ -2319,231 +2558,6 @@
         "创新"
       ],
       "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QD46HU2KIZHN3GUG3FQZZ5SZPI.jpg?auth=a697b5e2441db17bd0a18aa2aecfb64c4a3df6dd9e39f205b547b82392347688&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "775c11168924",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Nestlé brings baby formula closer to breast milk in industry first",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/01/nestle-adds-seventh-hmo-to-infant-formula-in-industry-first/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Nestlé has become the first infant formula maker to add seven human milk oligosaccharides (HMOs) to a commercial formula, bringing NAN Sinergity+ closer to the composition of human breast milk ahead of its 2027 launch.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/GHYLU4CYEBG3NKLTJW77INTTPQ.jpg?auth=473dc48466190c74fd8dc931177bd2a1c2c9897d9897e923bc9e773307da6ea8&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "0c34ad59ce21",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Japan food innovation: 5 wacky products found at JFEX 2026",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/01/5-wacky-products-found-at-jfex-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From tomato sake and seaweed ice cream to face-slimming gummies, discover five of Japan’s most unusual food and beverage innovations at JFEX 2026",
-      "tags": [
-        "日本",
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QD46HU2KIZHN3GUG3FQZZ5SZPI.jpg?auth=a697b5e2441db17bd0a18aa2aecfb64c4a3df6dd9e39f205b547b82392347688&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "a4858d925ff5",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Cat Food Usually Depicts Our Feline Pals, But One Good Egg’s Box Shows You Br...",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/cat-food-usually-depicts-our-feline-pals-but-one-good-eggs-box-shows-you-breakfast-instead/",
-      "image": "📦",
-      "category": "",
-      "desc": "DXD Studio stretched one giant word across Tail Life's One Good Egg cat food, using a real photo of an egg yolk as the second O. The post Cat Food Usually Depicts Our Feline Pals, But One Good Egg&#8217;s Box Shows You Breakfast Instead appeared first on DIELINE.",
-      "tags": [],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/21.jpg"
-    },
-    {
-      "id": "e7cdf0ce83ed",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "The Dieline’s Best of November 2026",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/the-dielines-best-of-november-2026/",
-      "image": "📦",
-      "category": "",
-      "desc": "From JJ's archive-driven comeback to Kenji López-Alt's salt-and-MSG tin and McDonald's Home Alone meals, here are the best packaging stories of November 2026. The post The Dieline&#8217;s Best of November 2026 appeared first on DIELINE.",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/11/Subheading-4.png"
-    },
-    {
-      "id": "1ffa165f02b7",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Ovalinia",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/ovalinia.html",
-      "image": "📦",
-      "category": "",
-      "desc": "A&#124;S Strategy, Branding &#38; Communication created the name, visual identity and packaging for Ovalinia, a Zouras Farms egg products brand for HoReCa. The name combines ova, Latin for eggs, with -linia to suggest a complete product line. The wordmark incorporates an egg-s...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-325f35c5-c306-4db3-82d8-9356a5b32b75.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "5898647feb2d",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Nectar of the Gods",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/nectar-of-the-gods-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "A story etched in gold. For Nectar of the Gods, we designed the packaging and created an illustration that invites the eye to linger. Monemvasia takes centre stage. Figures, rooftops and waves unfold around the bottle in a composition reminiscent of an old engraving. Gold meet...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/Ydromeli-Packaging-01-1-thumb-720x540.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "711690bedd82",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Potty Pot Tofu Cat Litter",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/potty-pot-tofu-cat-litter.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Potty Pot is a tofu cat litter sold in Eastern Europe. Cat litter packaging usually relies on category clichés: realistic photos of animals and soft, pale colors that signal cleanliness. It talks only about function and builds no emotional bond with owners, for whom a cat is a...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-c84b8ff6-47f4-4add-87a7-a96aac0d7800.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "8afae936f4d3",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Noah 12",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/noah-12.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Branding and design for Noah 12, a new premium arak brand by actor Zion Baruch. I created a surreal collage world of an astronaut riding a tiger, framed by bold color, to set the brand apart on a traditional shelf. The identity runs across labels for the core and flavored edit...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-cd1c7a4e-e329-4d72-bec0-202dfc986e78.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "5e959eb865a0",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Alto Hard-Seltzer",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/alto-hard-seltzer.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Creating a distinctive identity within a category like hard seltzer, where virtually every product shares the same format, presents a significant design challenge. ALTO brings a strong personality to something as conventional as aluminium can through expressive graphics, a bol...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/project-thumbnail-f0578339-4184-4a80-818f-ac46cf23de20.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "3ddd5f8674c9",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "CINNELLA — Say It with Cinnamon: Cinnamon Roll Bakery",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/cinnella-say-it-with-cinnamon-cinnamon-roll-bakery.html",
-      "image": "📦",
-      "category": "",
-      "desc": "THE CONCEPT Not every feeling needs to be put into words. Sometimes, the sweetest messages aren&#8217;t written. They&#8217;re baked. CINNELLA is a conceptual visual identity for a cinnamon roll bakery, developed around the idea that food can become a personal form of expressi...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/11/behan-4-thumb-720x540.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "cc4871868790",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "BIA 2026: Colin, craft challengers and category champions",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/01/baking-industry-awards-2026-winners-revealed/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Meet the 15 Baking Industry Awards 2026 winners, including Mike Woods, Griddle Bakery, Bells of Lazonby and free-from Colin the Caterpillar.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/ZJVUW7J7KZHEVA2YF7DDEHHIMU.jpg?auth=843f11b05043fcd1e87b8c2dd1d92b9ade4cb7568952cc9e7a1b754a262ed892&smart=true&width=780&height=585"
-    },
-    {
-      "id": "e8f5c3ddca78",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Wedge’s Packaging Design For Ojalá Screams, ‘Viva Rótulos’",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/wedges-packaging-design-for-ojala-screams-viva-rotulos/",
-      "image": "📦",
-      "category": "",
-      "desc": "Ojalá is a new Canadian brand inspired by Mexican street food, and its design draws on the rótulos typically seen south of the border. The post Wedge&#8217;s Packaging Design For Ojalá Screams, &#8216;Viva Rótulos&#8217; appeared first on DIELINE.",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/3-Wedge_Ojala_Family-1-scaled.jpg"
-    },
-    {
-      "id": "029e34c596f7",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Ferrero’s Blue Bunny overhauls ingredients list in 10 most popular flavors",
-      "source": "Food Dive",
-      "sourceUrl": "https://www.fooddive.com/news/ferrero-reformulation-ingredients-make-america-healthy-again/875888/",
-      "image": "📊",
-      "category": "",
-      "desc": "The ice cream brand&rsquo;s new recipes reduced their ingredient lists from 20 to seven, with natural colors and flavors and no high-fructose corn syrup.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://imgproxy.divecdn.com/ATO3f9lsJynD4Adr0HtNBk7-mhudczEcKon5F7Ujna4/g:nowe:643:853/c:1801:1017/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BMDAzX0MwMDNfMTEwOTNRX0xVVF9Qb3J0Zm9saW9fMS1mb3Rvci0yMDI2MTEzMDE3Mzk0Mi5qcGc=.webp"
-    },
-    {
-      "id": "90bbd84d47e8",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-01",
-      "title": "Are Gen Z and Millennials spending more on food than older generations?",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/01/gen-z-and-millennial-spending-functional-premium-and-indulgent/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Gen Z and younger Millennials are increasingly shaping the food and beverage landscape. Spending more on takeaways and expensive meals than older generations, they are also focused on both functional food and indulgence, which they do not necessarily see as a contradiction.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/FYAUCOSEPZD4XGRZM2WJBDIAVU.jpg?auth=b44f9a4e8309f6e1d5fbc31c029c0b6f40afefdfa1d972f8d04eb38a57b5f136&smart=true&width=2120&height=1414"
     }
   ]
 }
