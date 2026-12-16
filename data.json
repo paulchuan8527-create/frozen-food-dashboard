@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-15",
-    "version": 1797355329,
+    "updated": "2026-12-16",
+    "version": 1797416881,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -336,6 +336,159 @@
       }
     },
     {
+      "id": "b5b358069dcb",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "DIELINE’s 10 Best Sustainable Stories of 2026",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/dielines-10-best-sustainable-stories-of-2026/",
+      "image": "📦",
+      "category": "",
+      "desc": "Even in a year where everyone is dealing with sustainability fatigue and industry-wide setbacks, there were still a few stories and projects to get excited about. The post DIELINE&#8217;s 10 Best Sustainable Stories of 2026 appeared first on DIELINE.",
+      "tags": [
+        "可持续"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/blog-featured-10-best-sustainable-stories-of-2026.jpg"
+    },
+    {
+      "id": "21b79f5d25b2",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Wild Xmas",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/wild-xmas.html",
+      "image": "📦",
+      "category": "",
+      "desc": "A Wild Xmas is officially here. 🎄✨ We refreshed the holiday packaging for Wildsoulsgr with bold new animal-print patterns and an updated layout, dressed in classic festive red and green. To give the jams a distinct holiday sparkle and visually set them apart from the nut butte...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-3797b2e0-b858-4e94-b9f9-10c5c123f904.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "e7f5b53ed655",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Alma Terrena — Mezcal Branding & Packaging Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/alma-terrena-mezcal-branding-packaging-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "The agave grows from the earth, but the mezcal is made with soul. That&#8217;s the thinking behind Alma Terrena. The idea was to challenge the traditional visual language of mezcal and create something with a bit more attitude — rooted in Mexican heritage but not tied to its v...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-af4f4ab5-e212-4a5d-b210-9e18d860ca09.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "d283710e9dc8",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "The Shape of Sound — Interactive Book Packaging",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/the-shape-of-sound-interactive-book-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "The Shape of Sound is a visual research project exploring how sound can take on visual and material forms. The book brings together scientific experiments, artistic practices and contemporary technologies that make sound visible. The main challenge was to capture the sound of ...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/29123335-1-thumb-720x540.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "bcac2ff91516",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "COFL — drip coffee packaging",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/cofl-drip-coffee-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Problem: The coffee market offers a wide range of products that differ in origin, flavour profile, intensity, and brewing method. However, the visual identity of many coffee brands relies on familiar graphic elements: illustrations of coffee beans, geographical references, col...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-59f08c81-be51-4466-b610-570c178a0f14.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "8a1baaabd736",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "TIPTOE — Playful Beverage Bottles & Carton Packaging Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/tiptoe-playful-beverage-bottles-carton-packaging-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Light on Its Feet: Playful Bottles &#38; Color-Blocked Cartons Built for Motion Beverage packaging often takes itself too seriously—leaning on rigid rules, predictable labels, and quiet colors that rarely spark a smile on the shelf. TIPTOE steps in with lightness, rhythm, and ...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-12f5c762-ffbf-41e7-8914-a942a513dc4e.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "2c3f5e88bf7b",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Daily Daisy",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/daily-daisy.html",
+      "image": "📦",
+      "category": "",
+      "desc": "A flower subscription brand designed to bring a little more joy into everyday life. From playful floral patterns to thoughtful packaging and care cards, every detail is designed to make receiving fresh flowers feel like a little weekly ritual. A little bloom, every week. 💛",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-6ae9526f-1a11-48f7-bd09-972812e5e007.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "9861f233129d",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Louriana XO – Framing the Essence of Time",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/louriana-xo-framing-the-essence-of-time.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Time gives aged wine spirits their distinctive character, depth and extraordinary colour. For Louriana XO, a Portuguese DOC Lourinhã wine spirit aged in French oak barrels, we wanted to create a visual identity and packaging system that would celebrate these qualities rather t...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-8544f471-894e-4162-ac4c-6499dc6e6782.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "8684bc67580a",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Is European bakery ripe for a private equity buyout in 2027?",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/16/european-bakery-ma-2027-private-equity-eyes-frozen-bakery/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "As Europe’s bakery giants digest recent acquisitions, private equity eyes opportunities in premium frozen bakery despite slowing volumes and GLP-1 pressures.",
+      "tags": [
+        "冷冻食品"
+      ],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/T3MG6WPMPREGVIHBPFHPU6VKTI.jpg?auth=e9b364d9b126674afb66a1cb2ea2b6a93ebda88899164ba7d3e79a9c79712ec3&smart=true&width=2121&height=1414"
+    },
+    {
       "id": "82444149962a",
       "type": "report",
       "section": "data",
@@ -485,6 +638,23 @@
         "包装"
       ],
       "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-9cff5241-26f8-4a3a-93f4-eee63f1e0fbb.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "91b565a2c044",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-15",
+      "title": "Mondelēz reveals high-tech secret behind latest Oreo launch",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/15/mondelez-unveils-christmas-oreos-powered-by-new-technology/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "Mondelēz International brings Rudolph to Oreo for Christmas, combining nostalgia, festive snacking trends and digital innovation to drive excitement.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/DEFFJRMVLNFCRKWBLXXMLKTYWM.jpeg?auth=96f5adf22be425e51aecd1d51facaa8565b590b942ff13354e7654ad88fa613e&smart=true&width=1024&height=576"
     },
     {
       "id": "a310e48426a3",
@@ -2404,162 +2574,6 @@
         "包装"
       ],
       "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2041ba03-6d9d-430d-9362-31badc187a23.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "b753a9a2a3ba",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Trump admin releases first federal definition of ultraprocessed foods",
-      "source": "Food Dive",
-      "sourceUrl": "https://www.fooddive.com/news/ultraprocessed-foods-definition-proposal-rfk/876288/",
-      "image": "📊",
-      "category": "",
-      "desc": "The highly anticipated definition focuses on food ingredient lists and could have implications for federal policy down the line.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://imgproxy.divecdn.com/b9zUkhnn7k3IS6iTuMV_uW7X8Vufh3QirXHdNHyWdL0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg5ODc5Mzg0LmpwZw==.webp"
-    },
-    {
-      "id": "e45f133244f2",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Hershey to buy protein bar maker Built for $2.8B",
-      "source": "Food Dive",
-      "sourceUrl": "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/",
-      "image": "📊",
-      "category": "",
-      "desc": "The acquisition would expand the Reese&rsquo;s maker&rsquo;s functional snacking platform and establish the company as a &ldquo;leader&rdquo; in protein bars.",
-      "tags": [],
-      "_imageUrl": "https://imgproxy.divecdn.com/hjq7ZqxcyqGaDxGPbqZWF-xlt8yNoScrTrCk9chMe30/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lZDhmMTQ4MzZiNWUxZDg2OGE1MzA3NzZkNWY1ZTUxZS53ZWJw.webp"
-    },
-    {
-      "id": "6e1d5cd947a8",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Can healthier festive treats pass the taste test?",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/03/can-apac-cut-sugar-and-fat-without-spoiling-festive-treats/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "APAC producers are cutting sugar and fat in festive bakery and snacks while tackling texture, shelf life, delivery performance and price pressures.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/5EK6HEE2HBB3BAPL4XLN5NLRVY.jpg?auth=e4ab830e4c79d5af4b58a0c5589af39b68a43e9509c2c3fd07b28106792c7a0c&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "e2a42ae8ea99",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Hojicha and shisho lead Asian flavours shaping beverage innovation",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "From hojicha and yuzu to pandan, shiso and toasted coconut, discover five flavours creating new opportunities for beverage innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/QGEXOXDOJNG4NB5YXAL2UTT4YY.jpg?auth=52039dd0f92b1cab642b5c2b1ce7c9607e5b08a241d3c2a45d673cbd37dcab24&smart=true&width=1972&height=1521"
-    },
-    {
-      "id": "8fd0457c28b4",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "The trends that have defined frozen foods in 2026",
-      "source": "Food Manufacture",
-      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/03/what-trends-have-defined-frozen-foods-in-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "",
-      "tags": [
-        "冷冻食品"
-      ],
-      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/Y6TFD6RR5VHD5AYWV62QTQSLTM.jpg?auth=61e191ea75aea61afa50952e9c124bc4939b6db4fa363a661500af940d8af4e3&smart=true&width=2207&height=1359"
-    },
-    {
-      "id": "8c4fa41425d3",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Hershey’s $2.8 billion acquisition of Built Brands expands its protein snack portfolio as food companies pursue fast-growing brands and functional snacking.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/NPNGYTKBOBDFTIMEQLJAZC5FR4.jpg?auth=92d713acaa519cc02480a86c622b6afe84d1cdb6b99ae22ca4c1e148a0e84c83&smart=true&width=4000&height=3000"
-    },
-    {
-      "id": "007a305fa84d",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Can AI make alcohol-free taste like alcohol?",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/03/non-alcoholic-drinks-could-be-made-to-taste-like-alcohol/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Using machine learning, a team of researchers have identified compounds that may be able to replicate the body, aroma, and warming sensation of alcohol.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/KVKKUCGBKVGRPGFXLFSTG6NV7E.jpg?auth=e712c9104238a3737c9387815c3b7965202b954eafbbed5d9691a466911501fe&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "cd7f0ddbb947",
-      "type": "compliance",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-02",
-      "title": "Study flags serious mycotoxin risks in EU bakery products and cereals",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/02/serious-mycotoxin-alerts-rise-in-cereals-and-bakery-products/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "⚖️",
-      "category": "",
-      "desc": "A new study found 191 serious mycotoxin alerts in EU cereals and bakery products between 2020 and 2024, highlighting persistent food safety risks",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/MX7FMZMXCBC7BNCZ5LF73WWF74.jpg?auth=22575614d387695c92211233955d70bce608b0ca353fafde6fcb6ffb40a5ef8c&smart=true&width=2120&height=1414"
-    },
-    {
-      "id": "588af433c47c",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-02",
-      "title": "Pladis takes flagship snack brand into Easter confectionery aisle",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/02/pladis-takes-mcvities-from-biscuits-to-easter-eggs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Pladis has unveiled McVitie’s Easter eggs ahead of Christmas, expanding the iconic biscuit brand into seasonal confectionery and highlighting the growing importance of gifting in the Easter market.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/OGFHMTRUZZESJNZAPHNXLR5E2E.jpg?auth=fa3d7caceb6134d8b4e132a7cf82aabc8b429f11cb425648baacab74626495c3&smart=true&width=1190&height=841"
-    },
-    {
-      "id": "43639e2e3b78",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-02",
-      "title": "Holiday candy gets a fresh twist as shoppers seek value",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/02/2026-holiday-candy-and-chocolate-new-seasonal-products/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Explore 2026 holiday candy and chocolate launches, from festive shapes and peppermint twists to nostalgic treats, advent calendars and giftable assortments.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/JDZQ6A74RJCFZI2B72VSDWRDQQ.jpg?auth=8c92dc61619f90ba6c51ac40739bc0ea1ca802e4e97894243bc8bc20b13cfa17&smart=true&width=724&height=483"
     }
   ]
 }
