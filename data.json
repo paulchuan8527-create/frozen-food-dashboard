@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-16",
-    "version": 1797416881,
+    "updated": "2026-12-17",
+    "version": 1797479113,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -336,6 +336,125 @@
       }
     },
     {
+      "id": "fc8c6f0d14ce",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-17",
+      "title": "Big news 2026: FoodNavigator’s Top 10 most-read APAC stories this year",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/17/foodnavigators-top-10-most-read-apac-stories-from-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "We bring to you our top 10 most viewed stories from the APAC food and beverage sector in 2026",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/N3YUA7D7RJK4BILTXLOVG4V23Q.jpg?auth=c3991e2b4d8b8cc53ab3f05cbb025ad40a14778c5b1e7d44848311a44e82ccea&smart=true&width=849&height=565"
+    },
+    {
+      "id": "68d14217b4b8",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-17",
+      "title": "Twinings expands tea range with wellness and packaging updates",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/17/twinings-expands-tea-range-with-wellness-and-packaging-updates/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Twinings is expanding its tea portfolio with wellness-focused products, cold beverage formats and packaging updates targeting convenience and accessibility.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/5BWHNQK66VAT5B4OBXU5XENSWY.png?auth=2da170589901ed0c2cd1f3f437034720993d8123b020b0e8a7116008ff2d02a6&smart=true&width=1920&height=1080"
+    },
+    {
+      "id": "3261c98fa867",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-17",
+      "title": "Beyond mushrooms: Spacegoods bets on functional coffee for growth",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "UK-based Spacegoods is repositioning around functional coffee, targeting focus, energy, and sleep with its blend of Arabica beans, mushroom nootropics and plant-based adaptogens.",
+      "tags": [
+        "植物基"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/UYMNIHPHVJHJJCYG72YZBTECU4.jpeg?auth=a26de0743e0589d937f65a1bbb822f89accf8842a1ae65366a3f2867577e287c&smart=true&width=1344&height=756"
+    },
+    {
+      "id": "d8c154344079",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-17",
+      "title": "Functional food innovation: From gut and mental health to metabolic nutrition",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/17/functional-food-innovation-from-gut-and-mental-health-to-metabolic-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Functional food innovation is seeing more focus on delivering targeted health benefits through daily eating and drinking occasions, with food firms exploring protein and fibre fortification, and ingredients supporting gut health, mental wellbeing and healthy ageing.",
+      "tags": [
+        "创新",
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/7ONC4SQCJFAYRCMZHKL2CM4GVQ.jpg?auth=b5fb34b79f19f81cfe39eea8c046e2a3a1750df02ccc15288b8526c8d6d0ed10&smart=true&width=4000&height=2400"
+    },
+    {
+      "id": "5f78b8821d3a",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-17",
+      "title": "Beyond mushrooms: Spacegoods bets on functional coffee for growth",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "UK-based Spacegoods is repositioning around functional coffee, targeting focus, energy, and sleep with its blend of Arabica beans, mushroom nootropics and plant-based adaptogens.",
+      "tags": [
+        "植物基"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/UYMNIHPHVJHJJCYG72YZBTECU4.jpeg?auth=a26de0743e0589d937f65a1bbb822f89accf8842a1ae65366a3f2867577e287c&smart=true&width=1344&height=756"
+    },
+    {
+      "id": "139e08d54781",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-17",
+      "title": "Functional food innovation: From gut and mental health to metabolic nutrition",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/17/functional-food-innovation-from-gut-and-mental-health-to-metabolic-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Functional food innovation is seeing more focus on delivering targeted health benefits through daily eating and drinking occasions, with food firms exploring protein and fibre fortification, and ingredients supporting gut health, mental wellbeing and healthy ageing.",
+      "tags": [
+        "创新",
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/7ONC4SQCJFAYRCMZHKL2CM4GVQ.jpg?auth=b5fb34b79f19f81cfe39eea8c046e2a3a1750df02ccc15288b8526c8d6d0ed10&smart=true&width=4000&height=2400"
+    },
+    {
+      "id": "8fd4e120cafe",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-17",
+      "title": "6 Designers On What They Want To Redesign in 2027",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/6-designers-on-what-they-want-to-redesign-in-2027/",
+      "image": "📦",
+      "category": "",
+      "desc": "We asked Jessica Walsh, Emily Oberman, Leland Maschmeyer, and more of design's sharpest minds what they'd redesign in 2027. Their answers range from education and gum packaging to the hotel shower. The post 6 Designers On What They Want To Redesign in 2027 appeared first on DI...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/blog-featured-6-designers-redesign-2027.jpg"
+    },
+    {
       "id": "b5b358069dcb",
       "type": "packaging",
       "section": "packaging",
@@ -487,6 +606,89 @@
         "冷冻食品"
       ],
       "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/T3MG6WPMPREGVIHBPFHPU6VKTI.jpg?auth=e9b364d9b126674afb66a1cb2ea2b6a93ebda88899164ba7d3e79a9c79712ec3&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "bb5570134711",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "UPF paradox: Why protein bars don’t always win over chocolate",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/16/upf-fears-rise-across-european-consumers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Why are some consumers choosing chocolate over protein bars? New research reveals growing UPF fears, confusion and opportunities for food and beverage",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/5VQHEMOBI5D67EFVH4PWRHNGSM.jpg?auth=0a08710caeb2b152644f8a2b5f541367c27ec8420d800e989ba66a4ec465c7ca&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "c3553956b66c",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Pladis wants to rewrite the rules of snacking",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/16/pladis-launches-global-food-tech-challenge-for-healthier-sustainable-snacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Pladis launches global food-tech challenge, seeking start-ups to develop healthier, more sustainable snacks without compromising on taste or texture.",
+      "tags": [
+        "可持续"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/PCD6RR4OCNEIXIYCYZX6YCBGYQ.jpg?auth=0a90ab734e37ea6308158d00f4b654774b57807b251a2592b5501cf602e67ecc&smart=true&width=2119&height=1414"
+    },
+    {
+      "id": "5b0e56497111",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Pladis wants to rewrite the rules of snacking",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/16/pladis-launches-global-food-tech-challenge-for-healthier-sustainable-snacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Pladis launches global food-tech challenge, seeking start-ups to develop healthier, more sustainable snacks without compromising on taste or texture.",
+      "tags": [
+        "可持续"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/PCD6RR4OCNEIXIYCYZX6YCBGYQ.jpg?auth=0a90ab734e37ea6308158d00f4b654774b57807b251a2592b5501cf602e67ecc&smart=true&width=2119&height=1414"
+    },
+    {
+      "id": "1c1a89e1cb7b",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Build or buy? How Hershey, PepsiCo and Danone are betting on functional nutri...",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/16/why-cpg-giants-are-buying-and-building-functional-foods/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "From protein bars to prebiotic sodas, major food manufacturers are pursuing internal innovation and acquisitions to capitalize on functional nutrition trends, but building lasting consumer loyalty remains a challenge.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/XJCYQDONJ5HTHIODJ5VDZCUV4U.jpg?auth=7b0cb6da4d81e1ceb22400af1ad10e812c991dc06157707d6d6061fc25b52eaf&smart=true&width=800&height=450"
+    },
+    {
+      "id": "95a321faa8fa",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-16",
+      "title": "Guinness Mini Keg explained: What Diageo’s latest innovation means for at-hom...",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/16/what-guinness-mini-keg-means-for-at-home-drinking/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Diageo's Guinness Mini Keg brings the brand's signature two-part pour into the home. Here's how it works and what it means for at-home drinking.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/5JGWNHBCFJGHDKQLAULSB3FHCI.jpg?auth=e4220287783ba45cd04b28503db71d3b5b3161e60c785f1cd86b42c9afd75cb7&smart=true&width=2000&height=1500"
     },
     {
       "id": "82444149962a",
@@ -655,6 +857,23 @@
         "创新"
       ],
       "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/DEFFJRMVLNFCRKWBLXXMLKTYWM.jpeg?auth=96f5adf22be425e51aecd1d51facaa8565b590b942ff13354e7654ad88fa613e&smart=true&width=1024&height=576"
+    },
+    {
+      "id": "9527902a9f38",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-15",
+      "title": "Campbell’s bets frozen food is a key to heating up sales",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/campbells-soup-innovation-frozen-chunky-raos-pepperidge-farm/874518/",
+      "image": "📊",
+      "category": "",
+      "desc": "The Rao&rsquo;s and Chunky soup owner sees the segment as an important channel to increase awareness of its shelf-stable brands.",
+      "tags": [
+        "冷冻食品"
+      ],
+      "_imageUrl": "https://imgproxy.divecdn.com/o-dtqOuqLy4YelhENdaAY2pSD-lwtATFRCHHflMu50Q/g:nowe:249:1362/c:2633:1487/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNTAxNS1mb3Rvci0yMDI2MDcyMjExNDQzNi5qcGc=.webp"
     },
     {
       "id": "a310e48426a3",
@@ -2357,223 +2576,6 @@
       "desc": "CBX gives Queen Anne its first full redesign in more than 20 years, keeping the classic script and putting a glossy, chocolate-dipped cherry front and center. The post Queen Anne&#8217;s First Redesign in 20 Years Puts the Cherry Center Stage appeared first on DIELINE.",
       "tags": [],
       "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/CBX-Queen_Anne-Renders-260731-01-scaled.jpg"
-    },
-    {
-      "id": "c7afa5715a3b",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-04",
-      "title": "What’s next for Guinness? Inside Diageo’s Project Comet",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/04/whats-next-for-guinness-inside-diageos-project-comet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Diageo CEO Dave Lewis has teased a new Guinness launch, codenamed Project Comet. What could the innovation mean for the stout brand?",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/AEFCBZBHY5EMDC63PIYIXMKX5E.jpg?auth=c6e17c64ec51c3f40a0f4bbe0baa65d9580c0b938ee294e36cf1c07d80330c24&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "adfde2e9b58a",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-04",
-      "title": "Asda pulls frozen fish products over cooking instructions blunder",
-      "source": "Food Manufacture",
-      "sourceUrl": "https://www.foodmanufacture.co.uk/Article/2026/12/04/asda-recalls-frozen-fish-products-over-cooking-instructions-gaffe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "",
-      "tags": [
-        "冷冻食品"
-      ],
-      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/HQM5BG3FCRB4POLI6I7C2FADVU.jpg?auth=c28a9fe1aea4021bd29ef83f271c98b741f57b520a179fdd654f8a169f5389c9&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "8fcbbb8b1acd",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Nestlé seeks to secure supply chains by training 10,000 farmers",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/03/nestle-trains-10000-young-farmers-to-futureproof-supply-chains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Nestlé and JA Europe launch programme to train 10,000 young farmers in regenerative agriculture, as the food and beverage giant seeks to address Europe's ageing farming population and strengthen long-term supply chain resilience.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QSD6IBIFX5GS7GBGGW2DORTFUE.jpg?auth=01d8c7263f130c49f98a59ca10a42406f8825ac70a1708f994d0bc90cd3f6b07&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "82bb8fd32307",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Hojicha and shisho lead Asian flavours shaping beverage innovation",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From hojicha and yuzu to pandan, shiso and toasted coconut, discover five flavours creating new opportunities for beverage innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QGEXOXDOJNG4NB5YXAL2UTT4YY.jpg?auth=52039dd0f92b1cab642b5c2b1ce7c9607e5b08a241d3c2a45d673cbd37dcab24&smart=true&width=1972&height=1521"
-    },
-    {
-      "id": "d6e95cc82c9d",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Nestlé seeks to secure supply chains by training 10,000 farmers",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/03/nestle-trains-10000-young-farmers-to-futureproof-supply-chains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Nestlé and JA Europe launch programme to train 10,000 young farmers in regenerative agriculture, as the food and beverage giant seeks to address Europe's ageing farming population and strengthen long-term supply chain resilience.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QSD6IBIFX5GS7GBGGW2DORTFUE.jpg?auth=01d8c7263f130c49f98a59ca10a42406f8825ac70a1708f994d0bc90cd3f6b07&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "a60a75f135f7",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Hojicha and shisho lead Asian flavours shaping beverage innovation",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "From hojicha and yuzu to pandan, shiso and toasted coconut, discover five flavours creating new opportunities for beverage innovation.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/QGEXOXDOJNG4NB5YXAL2UTT4YY.jpg?auth=52039dd0f92b1cab642b5c2b1ce7c9607e5b08a241d3c2a45d673cbd37dcab24&smart=true&width=1972&height=1521"
-    },
-    {
-      "id": "70978c7d8fc3",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Jessica Walsh and Timothy Goodman Take Their Longstanding Relationship to the...",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/jessica-walsh-and-timothy-goodman-take-their-longstanding-relationship-to-the-podcast-mic/",
-      "image": "📦",
-      "category": "",
-      "desc": "The design duo has paired up once again to leverage their unique dynamic into a podcast, The Jessica &#038; Timothy Show, which launches today. The post Jessica Walsh and Timothy Goodman Take Their Longstanding Relationship to the Podcast Mic appeared first on DIELINE.",
-      "tags": [],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/YHpNjpPg.jpg"
-    },
-    {
-      "id": "217024fb97d9",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "The Gingi Project Turned a Cider Lab Notebook Into a Brand Identity",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/the-gingi-project-turned-a-cider-lab-notebook-into-a-brand-identity/",
-      "image": "📦",
-      "category": "",
-      "desc": "The Gingi Project's identity turns a cider lab notebook into packaging, with literary labels, exact fruit ratios, and a wine list that proudly logs every failed experiment. The post The Gingi Project Turned a Cider Lab Notebook Into a Brand Identity appeared first on DIELINE.",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/Untitled-1-1.png"
-    },
-    {
-      "id": "254bef6e0662",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Packaging You Shouldn’t Miss #149",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/packaging-you-shouldnt-miss-149.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Issue #149 brings together ten packaging projects that borrow their shape from something else. A soap dish takes the form of a cow&#8217;s udder, an olive oil bottle becomes the olive itself, a Turkish coffee tin wears a fez for a lid, and a wine cap is modelled on an ancient ...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/nov-2026-t.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "df159bf88f09",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Pét-nat “Battleship”: A Game of Jewels on the Label",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/pet-nat-battleship-a-game-of-jewels-on-the-label.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Ohmybrand has designed the packaging for the &#8220;Battleship&#8221; pét-nat line for Antonenko Family Winery. Pét-nat belongs to the category of young sparkling wines. It is a light, informal drink for meeting friends and relaxing together. The Ohmybrand team&#8217;s task wa...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-b8637313-d3a3-41dc-b950-5252350f6f32.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "274744f34b98",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Cedarwood Road – Plant-Based Skincare Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/cedarwood-road-plant-based-skincare-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Cedarwood Road is an Australian-made, plant-based skincare brand born from a mother&#8217;s search for something gentle enough to soothe her children&#8217;s eczema. Its range of body butters, cleansing bars, wellness oils and crystal rollers had a story worth telling, but the...",
-      "tags": [
-        "植物基",
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-31e340e2-a4d6-4867-ae7f-06756e1c14eb.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "6195130d1b45",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "LYFEN Slow-Fermented Cheese Bread | Packaging Design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/lyfen-slow-fermented-cheese-bread-packaging-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Putting “24h low-temperature fermentation” on a pack is easy. The harder part is letting shoppers sense, in the second or two before they pick it up, that this bread was made slowly. For LYFEN’s slow-fermented cheese bread, we explored three visual directions. The first used a...",
-      "tags": [
-        "日本",
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-48e24858-6877-4f10-8f66-18c4a9dce387.jpg?fit=300%2C225&amp;ssl=1"
-    },
-    {
-      "id": "a6cb31be48bb",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-03",
-      "title": "Di Stefano – Gluten Free Panettone Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/di-stefano-gluten-free-panettone-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "For Di Stefano Dolciaria’s Gluten Free range, Studio Irregolare transformed a functional product claim into the main graphic element of the packaging. Oversized typography makes “GLUTEN FREE” immediately visible, creating a clear and distinctive system while preserving the est...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2041ba03-6d9d-430d-9362-31badc187a23.jpg?fit=300%2C225&amp;ssl=1"
     }
   ]
 }
