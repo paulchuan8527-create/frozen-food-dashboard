@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-19",
-    "version": 1797648896,
+    "updated": "2026-12-20",
+    "version": 1797734377,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -636,6 +636,23 @@
       "desc": "Discover the latest beverage launches from Four Loko, Rémy Martin, The Macallan and more, spanning RTD cocktails, functional drinks and premium spirits.",
       "tags": [],
       "_imageUrl": "https://www.beveragedaily.com/resizer/v2/HI4JS2PO6VFILLFUQCJLMDEWU4.jpg?auth=e97a68b765b53c18b0ea2f16978db528c5b85a0646499e02560f5179c743ed63&smart=true&width=4197&height=4196"
+    },
+    {
+      "id": "18406a249e21",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-18",
+      "title": "Lineon Olive Oil",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/lineon-olive-oil.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Lineon (/li.ne.ˈon/) is an extra virgin olive oil brand originating from Akritochori, Messinia, in the Peloponnese. Founded by a young woman who took over her family&#8217;s olive mill, the brand marks her decision to bring the family&#8217;s olive oil to a wider audience thro...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-8451efff-fc50-477a-b7bb-9f638bc2ff5a.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
     },
     {
       "id": "fc8c6f0d14ce",
@@ -2546,23 +2563,6 @@
         "包装"
       ],
       "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-639d3abb-9a75-4752-99e0-18f981cafe52.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "c1009e7f2816",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-08",
-      "title": "ROOFUS — Playful Pet Care Branding",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/roofus-playful-pet-care-branding.html",
-      "image": "📦",
-      "category": "",
-      "desc": "ROOFUS is a playful pet care brand that brings personality and joy to everyday pet care. Through expressive typography, vibrant colors, charming characters, and a flexible packaging system, the identity celebrates the unique bond between pets and their humans. The packaging de...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2a8f64c2-ec14-4eee-b772-ab892ed37b8e.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
     }
   ]
 }
