@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-22",
-    "version": 1797914425,
+    "updated": "2026-12-23",
+    "version": 1797997943,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -334,6 +334,268 @@
         "type": "工艺创新",
         "detail": "整只虾仁入馅的工业化量产技术，保水不碎"
       }
+    },
+    {
+      "id": "d03f32ed014c",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Nestlé marks 135 years of an icon",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/22/nestle-celebrates-135-years-of-allens-confectionery-brand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Nestlé celebrates 135 years of Allen’s, highlighting the Australian confectionery brand’s heritage, manufacturing investment and future innovation.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/MPWZFFNJKFE3LB4BSH6KBRVLWI.jpg?auth=be53a9d18cded934935a0c8ed1023d381c7489684c9e1d202d62c778fb279abd&smart=true&width=2119&height=1414"
+    },
+    {
+      "id": "8ca5e6603e5b",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "5 things Beyond Meat’s outgoing CEO told us before exit",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/beyond-meats-ethan-brown-on-the-future-of-plant-based/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Beyond Meat's founder and outgoing CEO Ethan Brown talks about why he pivoted from alternative energy to alternative meat, why Beyond Meat is diversifying into drinks, and how he sees the future of the plant-based meat sector.",
+      "tags": [
+        "植物基"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/Q3AN7XHHUVCLVHXNAKNZKWJ2DE.jpeg?auth=fe5f1dfce5db75cb2e8249d5f917891b96d841b5d04baaa571d31986d5206391&smart=true&width=3000&height=2250"
+    },
+    {
+      "id": "d195719b861f",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Battle of the Trends 2027: Contenders Announced",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/food-and-beverage-trends-2027-three-battles-shaping-the-industry/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Discover the biggest food and beverage trends of 2027 as snacking, sustainability and AI challenge traditional industry thinking.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/VRUNSLNBKVE3PM5A7ANXPT2PRE.jpg?auth=efd84079b358597ce163a5721cdfbebbcec273868b20f4209f90f2fca5f92bb4&smart=true&width=2309&height=1299"
+    },
+    {
+      "id": "80787b5e210f",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Microplastics in milk: How can dairy cut exposure?",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/microplastics-in-milk-how-can-dairy-cut-exposure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/P54ICK3VABCWDG2RHTXH7UO3BQ.jpg?auth=02f07adfdea937b67d3af379c76d6ba2925abe5da6dec3e70fa40d95ab2b21e6&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "a56f29cc5c21",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Top 10 India stories in 2026",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/top-10-india-stories-in-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Regulatory reforms, health-focused innovation and supply chain challenges shaped India’s food and beverage headlines in 2026, amid its growing global influence.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/CSOMYPWLDZBLHAXFHCRVEHO3AI.jpg?auth=10a8d16b159cffb3c42335e4b9d7cd70777482d49e6a384017425040a3ad0d01&smart=true&width=2120&height=1414"
+    },
+    {
+      "id": "f6aa764adce7",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Nestlé marks 135 years of an icon",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/22/nestle-celebrates-135-years-of-allens-confectionery-brand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Nestlé celebrates 135 years of Allen’s, highlighting the Australian confectionery brand’s heritage, manufacturing investment and future innovation.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/MPWZFFNJKFE3LB4BSH6KBRVLWI.jpg?auth=be53a9d18cded934935a0c8ed1023d381c7489684c9e1d202d62c778fb279abd&smart=true&width=2119&height=1414"
+    },
+    {
+      "id": "54599cb04c7e",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "5 things Beyond Meat’s outgoing CEO told us before exit",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/beyond-meats-ethan-brown-on-the-future-of-plant-based/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Beyond Meat's founder and outgoing CEO Ethan Brown talks about why he pivoted from alternative energy to alternative meat, why Beyond Meat is diversifying into drinks, and how he sees the future of the plant-based meat sector.",
+      "tags": [
+        "植物基"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/Q3AN7XHHUVCLVHXNAKNZKWJ2DE.jpeg?auth=fe5f1dfce5db75cb2e8249d5f917891b96d841b5d04baaa571d31986d5206391&smart=true&width=3000&height=2250"
+    },
+    {
+      "id": "fdc9390daff2",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Battle of the Trends 2027: Contenders Announced",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/food-and-beverage-trends-2027-three-battles-shaping-the-industry/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Discover the biggest food and beverage trends of 2027 as snacking, sustainability and AI challenge traditional industry thinking.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/VRUNSLNBKVE3PM5A7ANXPT2PRE.jpg?auth=efd84079b358597ce163a5721cdfbebbcec273868b20f4209f90f2fca5f92bb4&smart=true&width=2309&height=1299"
+    },
+    {
+      "id": "bb11aec84f97",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Top 10 India stories in 2026",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/top-10-india-stories-in-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Regulatory reforms, health-focused innovation and supply chain challenges shaped India’s food and beverage headlines in 2026, amid its growing global influence.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/CSOMYPWLDZBLHAXFHCRVEHO3AI.jpg?auth=10a8d16b159cffb3c42335e4b9d7cd70777482d49e6a384017425040a3ad0d01&smart=true&width=2120&height=1414"
+    },
+    {
+      "id": "f1092cccc5b0",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "La Pasta è Storia",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/la-pasta-e-storia.html",
+      "image": "📦",
+      "category": "",
+      "desc": "La Pasta è Storia: A Temple for Spaghetti Premium gift packaging for pasta, shaped like a classical Roman temple. Italian pasta is history, so its packaging became a piece of architecture. La Pasta è Storia is a spaghetti gift set designed as a miniature Roman temple, referenc...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-06b44e5b-c3a4-481d-b530-aabbdaea01a1.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "6df3a4dc7dfc",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Wine label design “kuku-oba”",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/wine-label-design-kuku-oba.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Wine label design &#8220;kuku-oba&#8221; for the &#8220;Villa Arcadia&#8221; winery The design is built on an expressive contrast between large, tactile terracotta-colored qvevri silhouettes &#8211; executed using a technology where a finely dispersed pigment is added to UV va...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/%D1%84%D0%B0%D0%B2%D0%BF%D1%8B%D0%B2%D0%B0%D1%80-thumb-489x367.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "cfbdbc390b62",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Envision Scotch Whiskey",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/envision-scotch-whiskey.html",
+      "image": "📦",
+      "category": "",
+      "desc": "&#160; Envision is a conceptual 12-year Scotch whisky packaging series built around a cohesive, ornate bottle architecture that scales across three distinct expressions—led by the copper-gold Prophecy hero bottle alongside Illusionist and Nocturne. The brief explored how herit...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-1fe1a0c0-389f-4fcb-89e2-8073538cccf2.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "2b01c542062d",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "Panettoni artigianali LAURIA",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/panettoni-artigianali-lauria.html",
+      "image": "📦",
+      "category": "",
+      "desc": "The packaging for Panifici Lauria’s new panettone collection was designed around how the boxes come together on a shelf or in a shop window. The gold-foil wordmark is split across two faces of the box. LAU on the front and RIA on the side read as one around the corner and come...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-81b9a8d7-3dd7-4df1-8bdc-a7ca81bdf492.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "b6278c60fe71",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "General Mills innovation pays off, but company ‘must do better’",
+      "source": "Food Dive",
+      "sourceUrl": "https://www.fooddive.com/news/general-mills-innovation-is-paying-off-but-company-must-do-better/886521/",
+      "image": "📊",
+      "category": "",
+      "desc": "While new products like Cheerios Protein are strong, incoming CEO Dana McNabb said the company needs to do more work to boost growth.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://imgproxy.divecdn.com/3zKDRSkRie19ytbrg8xpOn-PNm_aO8xdXR856TuWiq0/g:nowe:0:31/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQ5ODAxMDU3LmpwZw==.webp"
+    },
+    {
+      "id": "845350e5b004",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "5 things Beyond Meat’s outgoing CEO told us before exit",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/beyond-meats-ethan-brown-on-the-future-of-plant-based/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Beyond Meat's founder and outgoing CEO Ethan Brown talks about why he pivoted from alternative energy to alternative meat, why Beyond Meat is diversifying into drinks, and how he sees the future of the plant-based meat sector.",
+      "tags": [
+        "植物基"
+      ],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/Q3AN7XHHUVCLVHXNAKNZKWJ2DE.jpeg?auth=fe5f1dfce5db75cb2e8249d5f917891b96d841b5d04baaa571d31986d5206391&smart=true&width=3000&height=2250"
+    },
+    {
+      "id": "f882227e9398",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-22",
+      "title": "From GLP-1 to alcohol-free: 5 beverage trends for 2027",
+      "source": "Beverage Daily",
+      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/22/from-glp-1-to-alcohol-free-5-beverage-trends-for-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "饮品",
+      "desc": "Explore five beverage trends shaping the drinks industry in 2027, including functional drinks, mindful drinking, sports nutrition and smaller formats.",
+      "tags": [],
+      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/KDCXZFIT3JCNXKUCHQV42IPVEI.jpg?auth=430a66217ead5fe1b234a87561e90742ddc6d33d55a8ca4ca3e149bf60df15f0&smart=true&width=2121&height=1414"
     },
     {
       "id": "a8facf35dc6a",
@@ -2310,260 +2572,6 @@
         "包装"
       ],
       "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/TrashTalk_HeaderImage-2.jpg"
-    },
-    {
-      "id": "b9d21bee76cf",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "BlueDash",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/bluedash.html",
-      "image": "📦",
-      "category": "",
-      "desc": "BlueDash3.9°零糖气泡酒 This is a Sparkling wine from China, called &#8220;BlueDash&#8221;. Due to the name, there are basically no other options for product color matching, but we still made different color combinations and graphic designs in the bottle cap section to distinguish d...",
-      "tags": [
-        "中国市场"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-a6905136-0253-41fe-a49e-de3b0b1cfede.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "ec057da39371",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "AMD Blueberry Energy Branding Concept",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/amd-blueberry-energy-branding-concept.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Introducing AMD Blueberry Energy – a conceptual energy drink packaging design exploring the intersection of bold branding, botanical illustration, and 3D visualization. The idea was to create a distinctive visual identity using vibrant blue floral artwork against contrasting m...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-b5890474-74d9-442a-ab7d-55dcd2627ff7.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "d79a3fa1a3a8",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "SPIRIT LEVEL — Functional Spirits Bottle & Structural Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/spirit-level-functional-spirits-bottle-structural-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Precision by Degrees: Turning a 17th-Century Workshop Invention into a Functional Bottle Before the carpenter&#8217;s bubble level became a staple of modern workshops, its earliest sealed glass tubes—first described in 1661 correspondence by French scientist Melchisédech Théve...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-cdccca1b-5251-42cc-814a-828a447605a7.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "85eb967e4342",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Wilder Seafood",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/wilder-seafood.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Wilder was created to bring the world’s finest wild-caught seafood to discerning chefs, retailers and culinary enthusiasts. For the new Mark Foods brand, we developed a premium identity and packaging system that balances the raw power of the ocean with the refinement of fine d...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/Pavement_Wilder1-1-thumb-720x540.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "216774ef442e",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Sainsbury’s Taste the Difference Christmas Range",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/sainsburys-taste-the-difference-christmas-range.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Christmas, in a different light &#8211; BrandMe creates a modern festive glow for Sainsbury’s Taste the Difference BrandMe&#8217;s Christmas packaging design for Sainsbury’s Taste the Difference brings a new perspective on festive luxury to the range, following a 26-year creat...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-1abb01af-8da3-4b6e-9b64-18657636c600.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "d6050a0d228b",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Corporate sustainability reporting: How exposed is UK bakery?",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/10/csrd-explained-what-eu-reporting-rules-mean-for-uk-bakery/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "How the EU’s revised CSRD rules affect UK bakery and snack manufacturers, from mandatory reporting thresholds to supply chain demands and commercial risks.",
-      "tags": [],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/2BGUDPXNYJACVHOTW3MDVHUBHA.jpg?auth=9a52e5402cd26a1f0a9a7d5c54a683c61768bde6dedddffebba8c2a0fda328a8&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "c1efcc179be2",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Can bakers afford not to invest in sustainability?",
-      "source": "BakeryandSnacks",
-      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/10/bakery-sustainability-the-business-case-for-investing-now/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "休闲零食",
-      "desc": "Kerry’s Christina O’Keefe explains how sustainable sourcing, smarter reformulation and resource efficiency can protect bakery and snack manufacturers’ margins.",
-      "tags": [
-        "可持续"
-      ],
-      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/QZFURQXTNVFXTG7ZM5R44NDR34.jpg?auth=f6f4e71ec0ed9fa844940e66e945de7983cda8b3c6f31c65d9f3922c70b77784&smart=true&width=2120&height=1414"
-    },
-    {
-      "id": "4593130fe8d9",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Ferrero and Warner Bros give Kinder a magical makeover",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/10/ferrero-and-warner-bros-team-up-for-harry-potter-kinder-joy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Ferrero teams up with Warner Bros to launch Harry Potter Kinder Joy collectables, tapping into nostalgia and the growing confectionery entertainment trend.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/POVUOJ76CVH33OQQQNXWMWDIFM.jpg?auth=8c2a3790cb8450345440bdd2592b2c396cf557d56c517d1e4514cd0355a2b8cc&smart=true&width=2120&height=1415"
-    },
-    {
-      "id": "b9e243457ba5",
-      "type": "compliance",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "EU proposes ban on cages for poultry",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/eu-proposes-poultry-cage-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "⚖️",
-      "category": "",
-      "desc": "The EU has proposed a regulation which would ban the use of cages for farming poultry, as well as the premature killing of chicks in some cases. This comes as several EU Member States have implemented bans of their own.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/RRJ2ROMSWJDI7IE3YTWND3NBJI.jpg?auth=1a2d9936720109ed01cc8950fcd033b6875162e0536b475e434f68eef0a4e161&smart=true&width=2119&height=1415"
-    },
-    {
-      "id": "61b207cc7748",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Food and beverage braces for a decade of change",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/how-the-food-and-beverage-industry-will-change-by-2036/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Discover the biggest challenges facing the global food and beverage industry, and how AI, supply chain disruption and rising costs will reshape manufacturing by 2030.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ZLJM4MJICRAYDCRWC2LPAH3ARI.jpg?auth=a0821d9279951926144622906369cfc59e55c822065508b6920755ae1cb46002&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "5c49661d34cd",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Ferrero and Warner Bros give Kinder a magical makeover",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/10/ferrero-and-warner-bros-team-up-for-harry-potter-kinder-joy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Ferrero teams up with Warner Bros to launch Harry Potter Kinder Joy collectables, tapping into nostalgia and the growing confectionery entertainment trend.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/POVUOJ76CVH33OQQQNXWMWDIFM.jpg?auth=8c2a3790cb8450345440bdd2592b2c396cf557d56c517d1e4514cd0355a2b8cc&smart=true&width=2120&height=1415"
-    },
-    {
-      "id": "d6ef62180848",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "JKR’s New York Philharmonic Refresh Hits All The Right Notes",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/jkrs-new-york-philharmonic-refresh-hits-all-the-right-notes/",
-      "image": "📦",
-      "category": "",
-      "desc": "The New York Philharmonic enlisted the talented folks at JKR for the branding update. JKR took the streets of the five boroughs to bring the energy, diversity, and character into the Philharmonic’s new brand identity The post JKR&#8217;s New York Philharmonic Refresh Hits All ...",
-      "tags": [],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/imgi_154_cbb536c037d9d5f856b06820daa2f9d21484de9e-large.webp"
-    },
-    {
-      "id": "85918882a16c",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "This Pandoro Box Turns Its Logo Into a Puzzle You Have to Walk Around",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/this-pandoro-box-turns-its-logo-into-a-puzzle-you-have-to-walk-around/",
-      "image": "📦",
-      "category": "",
-      "desc": "nju:design gave Gustificio's pandoro a tall, tapered box wrapped in oversized gold foil letters that spell out the brand only as you turn it, a Christmas package with no snowflakes or holly in sight. The post This Pandoro Box Turns Its Logo Into a Puzzle You Have to Walk Aroun...",
-      "tags": [],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/6b0810a8b11a6f8f1c319813_Pandoro-Gustificio_case_study_nju_06-p-3200-scaled.jpg"
-    },
-    {
-      "id": "7a8c95f7b8bb",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Protein-maxxing for kids? How functional ingredients are changing children’s ...",
-      "source": "Food Dive",
-      "sourceUrl": "https://www.fooddive.com/news/functional-ingredients-kids-food-protein-probiotics/876988/",
-      "image": "📊",
-      "category": "",
-      "desc": "As parents seek healthier products, brands have launched better-for-you meal pouches and juice boxes. But appealing to kids&rsquo; finicky palates is a struggle.&nbsp;",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://imgproxy.divecdn.com/g8gqs9_S-oUI_nbjp3w6rh4nzSl8L_CtBBJTjUZ1E3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDg3NDYyMzQwLmpwZw==.webp"
-    },
-    {
-      "id": "4e7e98c5ee24",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/10/us-hemp-ban-wont-stop-thc-drinks-growth-executive-predicts/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "US hemp restrictions threaten THC drinks in mainstream retail, but BeLeaf Medical CEO Mitch Meyers believes consumer demand will drive a comeback.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/GWRQQD4N7FBB3J5TMLEMPMNISM.jpg?auth=1cb12bf12a46981b012f5159842b0e321f13985bd870ba8e27ce5c36eb3ac751&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "b509f3f9ff76",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Food and beverage braces for a decade of change",
-      "source": "Food Manufacture",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/how-the-food-and-beverage-industry-will-change-by-2036/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Discover the biggest challenges facing the global food and beverage industry, and how AI, supply chain disruption and rising costs will reshape manufacturing by 2030.",
-      "tags": [],
-      "_imageUrl": "https://www.foodmanufacture.co.uk/resizer/v2/ZLJM4MJICRAYDCRWC2LPAH3ARI.jpg?auth=a0821d9279951926144622906369cfc59e55c822065508b6920755ae1cb46002&smart=true&width=2121&height=1414"
     }
   ]
 }
