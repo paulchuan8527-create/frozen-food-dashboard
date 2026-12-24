@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-23",
-    "version": 1797997943,
+    "updated": "2026-12-24",
+    "version": 1798084550,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -334,6 +334,245 @@
         "type": "工艺创新",
         "detail": "整只虾仁入馅的工业化量产技术，保水不碎"
       }
+    },
+    {
+      "id": "d6a900c13794",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-24",
+      "title": "VIVID — Sparkling Kombucha Packaging Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/vivid-kombucha-branding-logo-packaging-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "The Concept VIVID (&#8220;Nature in full color&#8221;) is a vibrant packaging design concept for a line of organic, raw, probiotic sparkling kombucha in 12 fl oz (355 mL) slim aluminum cans. Instead of the muted, earthy minimalism typical of the wellness beverage aisle, VIVID ...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-1e542689-7ed7-4079-808b-933f43044691.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "ca27295b682d",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Functional coffee in 2027: Why protein alone isn’t enough",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.dairyreporter.com/Article/2026/12/23/functional-coffee-in-2027-why-protein-alone-isnt-enough/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Functional coffee is evolving in 2027 as consumers seek more than protein. Discover the ingredients and wellness trends shaping the category.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/CZYXMK5DZBGXPJ4EPQ2GFSIEUM.jpg?auth=e37a5d57b512dbd8cb821183c6854cbe77ee2f5db4dac917475c8ae72abbfa8f&smart=true&width=2308&height=1298"
+    },
+    {
+      "id": "6150d9961bce",
+      "type": "compliance",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "2027 will be a tough year for food and beverage",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/23/2027s-challenges-for-food-and-beverage/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "⚖️",
+      "category": "",
+      "desc": "Food and beverage in 2027 will face challenges on all fronts. Climate, and El Niño in particular, will threaten crop yields, and cyber attacks could threaten security. On the other hand, sweeping regulations like the EUDR will ramp up compliance costs for food companies.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/EBJ7DCYSZNGMTOVF5525BXPRFA.jpg?auth=6b9eff074810f2954f5a1bacd5ad146090034f7c652e506e53e0ad02092fac44&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "18b004f36dc5",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Big health trends in food: How will they fare in 2027?",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/23/health-trends-in-food-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Food is defined by health trends. Trends like fibre, collagen and clean label drive much of the food industry. But how will these trends fare in 2027?",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ZJO6CGGOIJAV3COM2ZLDDGYOP4.jpg?auth=e34a926630a7dbd2fe34ff24bf6d24aae40e44b1bc6927e6537daf34f7ac915b&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "5611a37273d5",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "EU takes China to World Trade Organization over dairy tariffs",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.dairyreporter.com/Article/2026/12/23/eu-takes-china-to-world-trade-organization-over-dairy-tariffs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "The EU challenges China's dairy tariffs at the WTO, accusing Beijing of breaching trade rules amid declining European cheese and cream exports.",
+      "tags": [
+        "中国市场"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ZJWM4PHN2RBKBOO62ZI3UHCDFI.jpg?auth=df2af3ee56b85e10c5acfd6813db66632530c2b216e0a1df99e9ac8776de201b&smart=true&width=2291&height=1309"
+    },
+    {
+      "id": "0f8641ea1f45",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Big Food 2027: Mergers, acquisitions and major shake-ups",
+      "source": "FoodNavigator-Asia",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/23/big-food-in-2027-whats-next-for-nestle-mars-ferrero-mondelez-pepsico-and-hershey/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "What does 2027 hold for Big Food? Discover the M&amp;A deals, consumer trends and industry challenges set to reshape the world's biggest food manufacturers, including Nestlé, Mars, Ferrero, Mondelēz, PepsiCo and Hershey.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/4OBIIZKYJRD2FL4IRRDBVHQWHE.jpg?auth=6579be5dc57de56ac347fe0e89d7a665c8f3f16bf52f1f17949e6238b7a8cd67&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "0b9d6fdb2573",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Functional coffee in 2027: Why protein alone isn’t enough",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.dairyreporter.com/Article/2026/12/23/functional-coffee-in-2027-why-protein-alone-isnt-enough/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Functional coffee is evolving in 2027 as consumers seek more than protein. Discover the ingredients and wellness trends shaping the category.",
+      "tags": [
+        "原料"
+      ],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/CZYXMK5DZBGXPJ4EPQ2GFSIEUM.jpg?auth=e37a5d57b512dbd8cb821183c6854cbe77ee2f5db4dac917475c8ae72abbfa8f&smart=true&width=2308&height=1298"
+    },
+    {
+      "id": "6d130d8616de",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Big health trends in food: How will they fare in 2027?",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/23/health-trends-in-food-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "Food is defined by health trends. Trends like fibre, collagen and clean label drive much of the food industry. But how will these trends fare in 2027?",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ZJO6CGGOIJAV3COM2ZLDDGYOP4.jpg?auth=e34a926630a7dbd2fe34ff24bf6d24aae40e44b1bc6927e6537daf34f7ac915b&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "4287d535fb72",
+      "type": "report",
+      "section": "data",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Big Food 2027: Mergers, acquisitions and major shake-ups",
+      "source": "FoodNavigator-USA",
+      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/23/big-food-in-2027-whats-next-for-nestle-mars-ferrero-mondelez-pepsico-and-hershey/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "📊",
+      "category": "",
+      "desc": "What does 2027 hold for Big Food? Discover the M&amp;A deals, consumer trends and industry challenges set to reshape the world's biggest food manufacturers, including Nestlé, Mars, Ferrero, Mondelēz, PepsiCo and Hershey.",
+      "tags": [],
+      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/4OBIIZKYJRD2FL4IRRDBVHQWHE.jpg?auth=6579be5dc57de56ac347fe0e89d7a665c8f3f16bf52f1f17949e6238b7a8cd67&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "ce32132eda49",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Beyond the Box – Custom Window Packaging by 2B Printers",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/beyond-the-box-custom-window-packaging-by-2b-printers.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Beyond the Box is a conceptual packaging project exploring how structural design, product visibility, and minimal graphics can work together to create a more engaging retail experience. The concept centers around a precision die-cut window that allows customers to see the prod...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-5b8b499e-8fef-4b95-86d9-8ac6e05ee351.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "54988a64bf43",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "FLAME, your face, one bite later. Concept for hot sauces",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/flame-your-face-one-bite-later-concept-for-hot-sauces.html",
+      "image": "📦",
+      "category": "",
+      "desc": "“It’s not that spicy,” says the person holding back tears. When it comes to hot sauce, a facial expression is often the most honest review. There’s something wonderfully human about our relationship with spicy food. We seek out the very sensation that makes us uncomfortable. W...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-7cb5952d-08dd-42fd-98a4-43bc3ab2adb8.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "0ede91a407da",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "De Par En Par",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/de-par-en-par.html",
+      "image": "📦",
+      "category": "",
+      "desc": "DE PAR EN PAR is a rum brand featuring young and aged varieties that reinterprets the act of sharing a drink as a ritual of connection. The concept originates from the gesture of intertwining arms while drinking together, giving rise to a visual and structural language rooted ...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-4d9b08eb-4d5c-4683-8840-456c94dea970.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "4fcc6eacc0a9",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "How taste tests can miss the flaws in healthier snacks",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/23/healthier-snack-reformulation-needs-better-taste-testing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "Small samples can hide texture flaws in healthier snacks. Discover how full-portion testing, storage checks and consumer preferences can improve reformulation.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/PFTVZMLSRFAA7IGDW6E4FMPR3A.jpg?auth=fdaa3b6678a4b1eaa8a3c039753bf30ebdcfe1ed0e3caee063ac0bccb24064e3&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "dd2fd8911ffa",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "The flavour frenzy putting food R&D under pressure",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/23/how-flavour-innovation-is-changing-food-development/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "From limited-edition launches to masking plant protein off-notes, flavour scientists are tackling growing demands for novelty, nutrition and affordability.",
+      "tags": [],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/4B5F7KACRBCF5KFIGQLFIKMUSM.jpg?auth=8652bc4510c9baea6648e77f269d6bd7b1b72a3728f98d5a30af7bb4e3a8f05a&smart=true&width=2121&height=1414"
+    },
+    {
+      "id": "ab939a361a41",
+      "type": "newproduct",
+      "section": "newproduct",
+      "sub": "report",
+      "date": "2026-12-23",
+      "title": "Puratos bets on three bakery trends for 2027",
+      "source": "BakeryandSnacks",
+      "sourceUrl": "https://www.bakeryandsnacks.com/Article/2026/12/23/puratos-reveals-whats-next-for-bakery-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "image": "🆕",
+      "category": "休闲零食",
+      "desc": "From decadent pastry fillings to protein-enriched chocolate and sourdough cookies, Puratos identifies three trends tipped to influence bakery innovation in 2027.",
+      "tags": [
+        "创新"
+      ],
+      "_imageUrl": "https://www.bakeryandsnacks.com/resizer/v2/LUA3LP5SMJCIXNFRNOKNOLIF34.jpg?auth=d9eee383a3b17411a042cd064e65e317229eff14ed4e0095e12af4be53c3c0eb&smart=true&width=2151&height=1393"
     },
     {
       "id": "d03f32ed014c",
@@ -2329,249 +2568,6 @@
         "包装"
       ],
       "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/ATS-series-_design-lab-2-thumb-720x540.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "d4d5341467e4",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-13",
-      "title": "KOKORO — Japanese Coffee House | Branding & Packaging",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/kokoro-japanese-coffee-house-branding-packaging.html",
-      "image": "📦",
-      "category": "",
-      "desc": "KOKORO is a conceptual Japanese coffee house based in Tokyo, celebrating the connection between coffee, culture and emotion. Inspired by 心, the Japanese character for Kokoro, meaning heart, mind and soul, the visual identity explores a playful interpretation of Japanese design...",
-      "tags": [
-        "日本",
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-e5060675-3a88-49f1-9331-090c16778e1b.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "5083c9629726",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-13",
-      "title": "This Is Absolutely Real – Book Cover Design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/this-is-absolutely-real-book-cover-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Designed by Destino for The 1914, This Is Absolutely Real is a hardcover book featuring the work of magician &#38; mentalist Thom Bleasdale. The cover design embraces an intricate ornamental aesthetic, combining elaborate custom typography, symmetrical decorative compositions,...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-a63d09f4-7618-4c39-b6ce-b767cf75e97d.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "6a2754e9430a",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "KPISP Burek",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/kpisp-burek.html",
-      "image": "📦",
-      "category": "",
-      "desc": "In the beginning, there was dough. In Serbia, burek is everywhere, and it comes in many kinds: with meat, with cheese, with spinach. My favourite is the one with apple. It is harder to find than the others, and it is the most delicious of them all. KPISP Burek is a conceptual ...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-f48ed85e-3fd9-4dc4-beeb-e634eedce6e7.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "d585710b9da8",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "Aurora",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/aurora-3.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Bottled Aurora is the creative concept that shapes the identity of this extra virgin olive oil. The nighttime harvest and the oil’s intense green hue connect us to the vibrant, fluorescent colours of the aurora, establishing a link between the product’s origins and the visual ...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-18ae6b2f-bffd-4c7d-a04b-1f5e4f22f5fa.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "24d91ad8c4e0",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "Nonna Grazia panettone",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/nonna-grazia-panettone.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Because we eat with our eyes first, Bite Size created packaging that reflects the Italian craftsmanship behind Nonna Grazia’s panettones. The result: three boxes that whet the appetite at first glance.",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-d5251e39-1a96-432a-99b9-2d24f28bdeaa.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "1bf47390f15f",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "Crossword No. 1 — A Puzzle in Every Sip",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/crossword-no-1-a-puzzle-in-every-sip.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Spirits shelves are crowded with metallic foils, ornate crests, and loud nightlife clichés. Crossword No. 1 takes the opposite route—stripping rye vodka packaging back to pure editorial wit and turning the bottle into a quiet, unhurried ritual. At the center of the identity si...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-5c630d89-24f2-41cc-9c48-90ceefd72f4a.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "af4fce827ecb",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "Anzza Piña Chips: Fruit Done Differently",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/anzza-pina-chips-fruit-done-differently.html",
-      "image": "📦",
-      "category": "",
-      "desc": "ANZZA is a pineapple chip brand rooted in a family-owned farm in Colombia’s highlands. Its small-batch approach centers on carefully selected pineapple harvests, bringing the fruit’s natural flavor and crisp texture to the fore. Guided by the tagline “Fruit done differently,” ...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-82513bee-98f6-410a-8201-82b08f743ce5.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "53263625aaf7",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "Quilla | Ultra-light beer",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/quilla-ultra-light-beer.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Ultra-light beer has long been defined by function. Low calories. Low carbs. Low involvement. Quilla set out to change that. Named after the keel of Arctic icebreakers (quilla in Spanish), the brand became the foundation for a new idea: THE ICEBREAKER. A brand designed to cut ...",
-      "tags": [
-        "冷冻食品"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-6aca1ac1-1ec7-419e-a58b-f0612897d907.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "f240e7af5f88",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "TAVERN Sweet Vermouth",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/tavern-sweet-vermouth.html",
-      "image": "📦",
-      "category": "",
-      "desc": "For its first holiday on the Bowery, the design studio and Uncouth’s Bianca Miraglia made a New York sweet vermouth. There’s a fortune for 2027 tucked under the ribbon. NEW YORK — This year TAVERN moved its design studio from Brooklyn to Manhattan, the house cocktail named its...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2924d0c9-2ee9-4199-b14a-5541097b7a1a.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "6817547033cb",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "Designed to Help You Pause: Turning Sound into a Ritual of Calm",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/designed-to-help-you-pause-turning-sound-into-a-ritual-of-calm.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Before a pause became a luxury, it was a simple human habit. A moment to stop, breathe, and reset. Paus takes its name from that word, pause, and turns it into a brand. A Canadian wellness technology brand built around sound therapy, created to help people reconnect with calm ...",
-      "tags": [],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-8b7b7f64-9e25-4045-9f7f-fd546d2cd2fb.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
-    },
-    {
-      "id": "93b6932804b5",
-      "type": "newproduct",
-      "section": "newproduct",
-      "sub": "report",
-      "date": "2026-12-11",
-      "title": "New beverage launches: Brands explore fresh formats and flavours",
-      "source": "Beverage Daily",
-      "sourceUrl": "https://www.beveragedaily.com/Article/2026/12/11/new-drinks-launches-rtds-collagen-drinks-and-whisky/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "🆕",
-      "category": "饮品",
-      "desc": "Discover the latest beverage launches, including Ése Tequila's resealable RTD pouch, Revive Collagen's functional soft drinks, Coffee mate's Caramel Macchiato range, FUJI's 12-year-old whisky and Hive Mind's hot honey mead.",
-      "tags": [],
-      "_imageUrl": "https://www.beveragedaily.com/resizer/v2/AC65UN5P5ND4RMAODJHOCLKZJI.jpeg?auth=98c61a17a24f743159dbdea9d7c2072a9d291538e3e20da87b338406459b9420&smart=true&width=2528&height=1696"
-    },
-    {
-      "id": "6960dacda881",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "SNAP participation plummets, forcing CPG and retailers to rethink strategy",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/snap-household-participation-drops-165-circanas-cpg-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "State SNAP waivers are pulling EBT dollars from soda and candy toward meal ingredients. Circana explains what it means for CPG.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/D3UWIJHP75AGREBYGP7HS2XLZY.jpg?auth=5ca88317f0fcbcd277b125b86125e3204fd3e498fc2cb3b59b6f590055c2ad40&smart=true&width=6000&height=4000"
-    },
-    {
-      "id": "7cb374e0a3ae",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Campbell’s earnings beat masks ongoing CPG industry pressures",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/campbells-q1-earnings-beat-amid-cost-and-sales-pressures/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Campbell’s beat Q1 earnings estimates, but freight inflation, weak snack sales and pricing pressures highlight challenges facing the food maker and broader CPG industry.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/KQWOSNTG2BGUDNNEO6MGHKNCWU.jpg?auth=146479643849d55ab146a308cd75f612745108fe48ff26959290a71f97b2272d&smart=true&width=724&height=482"
-    },
-    {
-      "id": "649f6435e41e",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "SNAP participation plummets, forcing CPG and retailers to rethink strategy",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/10/snap-household-participation-drops-165-circanas-cpg-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "State SNAP waivers are pulling EBT dollars from soda and candy toward meal ingredients. Circana explains what it means for CPG.",
-      "tags": [
-        "原料"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/D3UWIJHP75AGREBYGP7HS2XLZY.jpg?auth=5ca88317f0fcbcd277b125b86125e3204fd3e498fc2cb3b59b6f590055c2ad40&smart=true&width=6000&height=4000"
-    },
-    {
-      "id": "67647492fc79",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-10",
-      "title": "Trash Talk: Do Founders Make Better Packaging Choices, Or Do They Have More T...",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/trash-talk-do-founders-make-better-packaging-choices-or-do-they-have-more-to-lose/",
-      "image": "📦",
-      "category": "",
-      "desc": "In her latest column, Valerie Hawks examines whether CPG founders or legacy brands make better sustainable packaging decisions—and why supply chain reality mostly always wins. The post Trash Talk: Do Founders Make Better Packaging Choices, Or Do They Have More To Lose? appeare...",
-      "tags": [
-        "可持续",
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/TrashTalk_HeaderImage-2.jpg"
     }
   ]
 }
