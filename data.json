@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-29",
-    "version": 1798520868,
+    "updated": "2026-12-30",
+    "version": 1798603079,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -334,6 +334,88 @@
         "type": "工艺创新",
         "detail": "整只虾仁入馅的工业化量产技术，保水不碎"
       }
+    },
+    {
+      "id": "373c5268df7f",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-29",
+      "title": "What Was Your Best Work of 2026?",
+      "source": "Dieline",
+      "sourceUrl": "https://thedieline.com/dieline-awards-2027-best-work-of-2026/",
+      "image": "📦",
+      "category": "",
+      "desc": "If you made packaging you are proud of this year, enter it in DIELINE Awards 2027. The Winter rate runs through Friday, January 8. The post What Was Your Best Work of 2026? appeared first on DIELINE.",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/DA27-JAN8-blog-best-work-of-2026-beam.jpg"
+    },
+    {
+      "id": "31f6bc654cda",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-29",
+      "title": "Packaging You Shouldn’t Miss #150",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/packaging-you-shouldnt-miss-150.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Issue #150 closes 2026 with ten packaging projects that come with a personality of their own. A cake box wears its hat as a lid, a spice range is run by a flat black character called Zap, a matcha tin becomes a birdcage, and a dog grooming line finds its heritage in the wear o...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/dec-2026-t.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "17bc15f3090f",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-29",
+      "title": "octo.",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/octo.html",
+      "image": "📦",
+      "category": "",
+      "desc": "octo — a limited edition range of Greek wines dedicated to marine life. The main focus is on vibrant patterns — shells, scales and the markings on the smooth skin of small stingrays. The choice of each pattern is no coincidence. Each label refers to a recommended food pairing....",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-76eb411e-b7b2-41c7-80b6-3632c1cc76a8.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "443f63d6c3dd",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-29",
+      "title": "Bare Earth Body Care",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/bare-earth-body-care.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Meet Bare Earth, where terrain and ingredients of the forest inspire the products. Body care made with nature’s gift. Natural grooves of hills and rivers and lush forests are mimicked by the grooves on the body mist &#38; salve packaging. Colors of flora and water inspire the ...",
+      "tags": [
+        "包装",
+        "原料"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-b2d1b4c0-9b7b-4045-b8c4-9b2bb24d561d.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "ef51c3dd635d",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-29",
+      "title": "DUNNIT: pet food for animals caught in the act",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/dunnit-pet-food-for-animals-caught-in-the-act.html",
+      "image": "📦",
+      "category": "",
+      "desc": "The pillow is gone. So is the boot, the jumper and the fish. Four suspects, and nobody saw anything. Every sack asks one question and the animal on it looks the other way. The animals are black and cream. The evidence is the only thing in colour, and it gives away the flavour....",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-381f093a-6cec-45d0-9a99-d7844b316775.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
     },
     {
       "id": "35399f99759b",
@@ -2483,93 +2565,6 @@
         "包装"
       ],
       "_imageUrl": "https://www.foodnavigator.com/resizer/v2/FZDOJYH5VRBMNDNHZS6TRF4WDQ.jpg?auth=b57003e6a28753af99f939fe265ea2aee10baafab6d1f58187f93c126f737e4f&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "2d6415dbfbb4",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-14",
-      "title": "Japan Focus: Calbee’s Harvest Snaps, wacky food products, colours and flavour...",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/japan-focus-calbees-harvest-snaps-wacky-food-products-colours-and-flavour-trends/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "This edition features how Calbee is capturing the US snack market, quirky food innovations from Japan, and the latest trends for colours and flavours.",
-      "tags": [
-        "日本",
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ISUFI3F6LVE2TNC63OOSOTXXY4.jpg?auth=f2576f503a5b959fa1322766f96f0b049918ca20c2acd88c7383ce3671f3160e&smart=true&width=2944&height=1856"
-    },
-    {
-      "id": "a6385527640e",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-14",
-      "title": "Big brands shine: Our Top 10 APAC F&B brand stories from 2026",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/our-top-10-apac-fb-brand-stories-from-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "We reveal the top 10 most-read brands news from the APAC food and beverage industry in 2026",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/Z5ABVP6GABDSHJH7Y2NUBEQVT4.jpg?auth=cb15ec50067425fab790be669e2a1cd6289ca4d84046ec43cef62cedb977fdf3&smart=true&width=2122&height=1412"
-    },
-    {
-      "id": "a6f007efd585",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-14",
-      "title": "Scan it, savour it, save it: 2027’s packaging trends",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/smart-collectable-packaging-trends-transforming-food-and-beverage/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Smart, collectable packaging is a trend to watch, with interactive designs, reusable formats and sustainability driving innovation and brand loyalty",
-      "tags": [
-        "创新",
-        "包装"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/FZDOJYH5VRBMNDNHZS6TRF4WDQ.jpg?auth=b57003e6a28753af99f939fe265ea2aee10baafab6d1f58187f93c126f737e4f&smart=true&width=2121&height=1414"
-    },
-    {
-      "id": "31bc3b636258",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-14",
-      "title": "Japan Focus: Calbee’s Harvest Snaps, wacky food products, colours and flavour...",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/14/japan-focus-calbees-harvest-snaps-wacky-food-products-colours-and-flavour-trends/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "This edition features how Calbee is capturing the US snack market, quirky food innovations from Japan, and the latest trends for colours and flavours.",
-      "tags": [
-        "日本",
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/ISUFI3F6LVE2TNC63OOSOTXXY4.jpg?auth=f2576f503a5b959fa1322766f96f0b049918ca20c2acd88c7383ce3671f3160e&smart=true&width=2944&height=1856"
-    },
-    {
-      "id": "72e014effd7a",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-14",
-      "title": "Zenpack Designs Refillable Compacts Using Sustainable Materials For Boomii",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/zenpack-designs-refillable-compacts-using-sustainable-materials-for-boomii/",
-      "image": "📦",
-      "category": "",
-      "desc": "Designed by Zenpack, sustainable cosmetics brand Boomii launched with plastic-free, refillable packaging. The post Zenpack Designs Refillable Compacts Using Sustainable Materials For Boomii appeared first on DIELINE.",
-      "tags": [
-        "可持续",
-        "包装"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/BNS506JWRN27C51_3-scaled.jpg.webp"
     }
   ]
 }
