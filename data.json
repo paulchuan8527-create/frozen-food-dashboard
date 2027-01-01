@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-31",
-    "version": 1798689974,
+    "updated": "2027-01-01",
+    "version": 1798777435,
     "total": 150,
     "auto_generated": true,
     "sources": [
@@ -334,6 +334,89 @@
         "type": "工艺创新",
         "detail": "整只虾仁入馅的工业化量产技术，保水不碎"
       }
+    },
+    {
+      "id": "9337becac645",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-31",
+      "title": "Top Packaging Projects of 2026: Part 2",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/top-packaging-projects-of-2026-part-2.html",
+      "image": "📦",
+      "category": "",
+      "desc": "This is Part 2 of our Top Packaging Projects of 2026: the 50 projects from July to December that drew the strongest response from the POTW community on Instagram, ranked by engagement (likes, comments, shares and saves) as of 29 December 2026. If you missed it, Part 1 covers J...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/top-2026-part-2-thumb.jpg?fit=300%2C300&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "142415d24572",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-31",
+      "title": "NEPTUNE — Beer Packaging Design",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/neptune-beer-packaging-design.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Packaging design for NEPTUNE, a beer brand inspired by the Roman god of the sea. Classical engravings, refined typography, deep blue and warm ivory create a distinctive visual language that combines mythological heritage with contemporary aesthetics, positioning NEPTUNE as a p...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-b7b74b2b-b2ae-42ef-8369-11b0c187985e.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "8d6b96f6fd24",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-31",
+      "title": "Tepore — Heat-Reactive Personal & Home Fragrance Packaging",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/tepore-heat-reactive-personal-home-fragrance-packaging.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Tepore takes its name from the Italian word for a gentle warmth—the kind that stays behind after a touch. Designed as a unified personal and home fragrance brand, the packaging system translates fleeting human and domestic heat into a tactile visual language across glass fragr...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-8d605cb6-f08b-459c-832b-7a89cf77a5b6.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "0260ca78dbe9",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-31",
+      "title": "make.O — One-Minute Skin Prep in a Compact",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/make-o-one-minute-skin-prep-in-a-compact.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Designed for fast-paced urban routines, make.O is a beauty device that bridges the gap between skincare and makeup. Its one-minute rolling routine is designed to prepare the skin for a smoother makeup base. Users can add an ampoule only when needed. &#160; The plastic compact ...",
+      "tags": [],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-c5b5e20b-8bb6-4eaa-ac74-20843f46ce83.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
+    },
+    {
+      "id": "48874cbf68c1",
+      "type": "packaging",
+      "section": "packaging",
+      "sub": "report",
+      "date": "2026-12-31",
+      "title": "Linger — Botanical Infusions",
+      "source": "Packaging of the World",
+      "sourceUrl": "https://packagingoftheworld.com/2026/12/linger-botanical-infusions.html",
+      "image": "📦",
+      "category": "",
+      "desc": "Good things take their time. Literally. Linger is a botanical infusion brand built around a simple structural truth: different herbs need different amounts of time to steep, and the packaging itself shows you how long to wait. Rather than hiding brewing instructions in fine pr...",
+      "tags": [
+        "包装"
+      ],
+      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-f2abb0fe-3cbc-4217-93fd-26f8c8a86f18.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
     },
     {
       "id": "91cb8d456b9b",
@@ -2477,89 +2560,6 @@
         "创新"
       ],
       "_imageUrl": "https://www.beveragedaily.com/resizer/v2/5JGWNHBCFJGHDKQLAULSB3FHCI.jpg?auth=e4220287783ba45cd04b28503db71d3b5b3161e60c785f1cd86b42c9afd75cb7&smart=true&width=2000&height=1500"
-    },
-    {
-      "id": "82444149962a",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-15",
-      "title": "Mondelēz reveals high-tech secret behind latest Oreo launch",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/15/mondelez-unveils-christmas-oreos-powered-by-new-technology/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Mondelēz International brings Rudolph to Oreo for Christmas, combining nostalgia, festive snacking trends and digital innovation to drive excitement.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/DEFFJRMVLNFCRKWBLXXMLKTYWM.jpeg?auth=96f5adf22be425e51aecd1d51facaa8565b590b942ff13354e7654ad88fa613e&smart=true&width=1024&height=576"
-    },
-    {
-      "id": "a71db7eaa9c9",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-15",
-      "title": "PepsiCo abandons integration plans as leadership pressure mounts",
-      "source": "FoodNavigator-Asia",
-      "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/15/pepsico-rethinks-strategy-amid-ceo-uncertainty/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "PepsiCo’s efforts to revive its struggling North American business are taking a new turn as the company abandons plans to integrate its food and beverage distribution operations amid reports of a potential shakeup at the top.",
-      "tags": [],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/N5TNPQND6RAENIIOZJJX7O7GBI.jpg?auth=e8bfa1de9ddb4f26a8f52fc0a438ddbb1fb4430cbeb28d421c55d355cdf963ff&smart=true&width=800&height=533"
-    },
-    {
-      "id": "ad9c55fb9d90",
-      "type": "report",
-      "section": "data",
-      "sub": "report",
-      "date": "2026-12-15",
-      "title": "Mondelēz reveals high-tech secret behind latest Oreo launch",
-      "source": "FoodNavigator-USA",
-      "sourceUrl": "https://www.confectionerynews.com/Article/2026/12/15/mondelez-unveils-christmas-oreos-powered-by-new-technology/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "image": "📊",
-      "category": "",
-      "desc": "Mondelēz International brings Rudolph to Oreo for Christmas, combining nostalgia, festive snacking trends and digital innovation to drive excitement.",
-      "tags": [
-        "创新"
-      ],
-      "_imageUrl": "https://www.foodnavigator.com/resizer/v2/DEFFJRMVLNFCRKWBLXXMLKTYWM.jpeg?auth=96f5adf22be425e51aecd1d51facaa8565b590b942ff13354e7654ad88fa613e&smart=true&width=1024&height=576"
-    },
-    {
-      "id": "40119f55bdae",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-15",
-      "title": "Can You Design a Makeup Palette Using Paper? The AROS Group Just Did",
-      "source": "Dieline",
-      "sourceUrl": "https://thedieline.com/can-you-design-a-makeup-palette-using-paper-the-aros-group-just-did/",
-      "image": "📦",
-      "category": "",
-      "desc": "Using paper, a patent-pending hinge design, and a removable mirror, the aptly named “Paper Palette” promises to deliver a luxurious experience while being a superior sustainable alternative to conventional, multi-material (including plastic), and generally unrecyclable compact...",
-      "tags": [
-        "可持续"
-      ],
-      "_imageUrl": "https://thedieline.com/wp-content/uploads/2026/12/AROS-PP-11-scaled.jpg"
-    },
-    {
-      "id": "db2b925f5f61",
-      "type": "packaging",
-      "section": "packaging",
-      "sub": "report",
-      "date": "2026-12-15",
-      "title": "Hummey | Honey | Branding | Packaging Design",
-      "source": "Packaging of the World",
-      "sourceUrl": "https://packagingoftheworld.com/2026/12/hummey-honey-branding-packaging-design.html",
-      "image": "📦",
-      "category": "",
-      "desc": "Hummey is a contemporary honey brand that celebrates nature’s sweetest pleasures through a bold, playful, and youthful personality. Challenging the traditional perception of honey, the brand transforms an everyday essential into an exciting lifestyle product, bringing together...",
-      "tags": [
-        "包装"
-      ],
-      "_imageUrl": "https://i0.wp.com/packagingoftheworld.com/wp-content/uploads/2026/12/project-thumbnail-2527ee16-7c5e-4b53-9543-3e026ddbdc4d.jpg?fit=300%2C225&amp;quality=90&amp;ssl=1"
     }
   ]
 }
